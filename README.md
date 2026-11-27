@@ -1,58 +1,108 @@
-# Portuguese Brazilian Pack — 0.7.2 (experimental)
+<div align="center">
 
-Plugin independente, gratuito e parcial para português brasileiro, direcionado à IntelliJ IDEA **2026.3 / build 263.***. Não é afiliado à JetBrains. Funciona sem rede após a instalação; contém somente recursos de texto, sem bytecode ou dependências adicionais além da plataforma.
+# 🇧🇷 Portuguese Brazilian Pack
 
-**Publicador:** Abraao Wendel — [abraaowendel@protonmail.com](mailto:abraaowendel@protonmail.com). Projeto gratuito e de código aberto. Código próprio, documentação e ícone sob licença MIT, copyright © 2026 Abraao Wendel. Recursos derivados da JetBrains mantêm sua licença Apache 2.0 e atribuições.
+**Seu IntelliJ IDEA, mais perto do português brasileiro.**
 
-**Estado:** 10.311 traduções em 153 bundles. A 0.7.2 atualiza o nome, a descrição bilíngue, o publicador e a identificação da licença; mantém o ícone e as traduções anteriores. As versões 0.5.0 e 0.6.0 foram confirmadas como funcionais pelo usuário. Revisão humana e validação interativa completa da versão nova continuam pendentes. Veja [COVERAGE.md](COVERAGE.md).
+Pacote de idioma gratuito e de código aberto, com tradução parcial da interface para PT-BR.
 
-O mecanismo `com.intellij.languageBundle` é interno e reservado à JetBrains, segundo a [documentação oficial](https://plugins.jetbrains.com/docs/intellij/providing-translations.html). Portanto este experimento não tem garantia de compatibilidade nem de aceitação no Marketplace. A verificação binária não substitui teste visual e seleção de idioma.
+![Idioma](https://img.shields.io/badge/idioma-PT--BR-009739?style=flat-square)
+![IDE](https://img.shields.io/badge/IntelliJ_IDEA-2026.3-087CFA?style=flat-square)
+![Status](https://img.shields.io/badge/status-experimental-FFCC29?style=flat-square)
+![Licença](https://img.shields.io/badge/código_próprio-MIT-009739?style=flat-square)
 
-## Ícone
+[**Downloads**](https://github.com/abraaowendel/Portuguese-Brazilian-Pack/releases) · [**Reportar um problema**](https://github.com/abraaowendel/Portuguese-Brazilian-Pack/issues) · [**Contato**](mailto:abraaowendel@protonmail.com)
 
-![Ícone PT-BR](assets/branding/pluginIcon-80.png)
+</div>
 
-Balão de diálogo com cores do Brasil e letras PT. Os SVGs de 40 × 40 ficam em `src/main/resources/META-INF/pluginIcon.svg` e `pluginIcon_dark.svg`. Prévias e instruções de renderização estão em `assets/branding/`.
+---
 
-## Instalação e reversão
+## Sobre o projeto
 
-1. Na IDE, abra Settings → Plugins → engrenagem → Install Plugin from Disk.
-2. Selecione `dist/IntelliJ-PTBR-0.7.2.zip`, sem extrair o arquivo.
-3. Reinicie a IDE. O nome exibido é **Portuguese Brazilian Pack**; o ID continua `org.ptbr.independent.languagepack`.
-4. Em Appearance & Behavior → System Settings → Language and Region, procure Português (Brasil), selecione e reinicie se solicitado. O caminho e a disponibilidade do idioma precisam ser confirmados na IDE; a extensão é interna.
-5. Para reverter, selecione English e reinicie. Se a IDE não oferecer o idioma ou não iniciar corretamente, desative/remova o plugin em Plugins e reinicie. Não altere arquivos originais da instalação.
+O **Portuguese Brazilian Pack** aproxima a experiência do IntelliJ IDEA de quem prefere trabalhar em português brasileiro. A tradução abrange mensagens de menus, configurações, projetos, editor e ferramentas de desenvolvimento.
 
-Textos ausentes devem recorrer ao inglês da plataforma; esse comportamento ainda precisa de teste no mecanismo de localização da IDE. Não instale outros pacotes PT-BR ao mesmo tempo.
+Funciona **offline após a instalação** e contém recursos de texto e ícones, sem código executável próprio do plugin.
 
-## Compilar
+| Na versão 0.7.2 | Detalhes |
+| --- | --- |
+| Traduções | **10.311 mensagens** em 153 bundles de recursos |
+| Áreas contempladas | Interface, Java, Kotlin, Git, Maven, Gradle e depuração |
+| Plataforma alvo | IntelliJ IDEA **2026.3**, builds **263.*** |
+| Disponibilidade | Gratuito e de código aberto |
 
-Requisitos: Python 3.11+, Gradle Wrapper incluído e Java 25 para a build 263. O Java 21 padrão deste ambiente não serve para executar a IDE alvo. A primeira execução do Gradle precisa de rede para baixar as ferramentas; isso não se aplica ao uso do plugin instalado.
+> **Em desenvolvimento:** a tradução é parcial e alguns textos permanecem em inglês. A revisão humana completa e a validação de todos os fluxos da versão atual ainda estão pendentes.
+
+## Instalação
+
+1. Acesse [Releases](https://github.com/abraaowendel/Portuguese-Brazilian-Pack/releases) e, quando disponível, baixe o **ZIP instalável**: `IntelliJ-PTBR-0.7.2.zip`.
+2. No IntelliJ IDEA, abra **Settings → Plugins**.
+3. Clique na **engrenagem → Install Plugin from Disk…**.
+4. Selecione o ZIP **sem extrair** e reinicie a IDE.
+5. Em **Settings → Appearance & Behavior → System Settings → Language and Region**, procure **Português (Brasil)**. Se disponível, selecione o idioma e reinicie novamente.
+
+O caminho das configurações e a disponibilidade do idioma podem variar conforme a build. Evite instalar mais de um pacote PT-BR ao mesmo tempo.
+
+<details>
+<summary><strong>Como voltar ao inglês ou remover o pacote</strong></summary>
+
+Selecione **English** nas configurações de idioma e reinicie. Para remover o pacote, abra **Settings → Plugins**, localize **Portuguese Brazilian Pack** e escolha desativar ou desinstalar.
+
+Se a IDE não iniciar corretamente, remova o plugin pelo mecanismo de recuperação da IDE. Preserve os arquivos originais da instalação.
+
+</details>
+
+## Compatibilidade
+
+O projeto utiliza `com.intellij.languageBundle`, uma extensão interna que a [documentação da JetBrains](https://plugins.jetbrains.com/docs/intellij/providing-translations.html) reserva à própria JetBrains. Ela pode mudar entre versões da plataforma, e seu uso exige esclarecimento antes da publicação no Marketplace.
+
+As verificações de integridade e estrutura não substituem testes da interface. As versões 0.5.0 e 0.6.0 foram confirmadas como funcionais pelo usuário; a versão atual ainda precisa de validação interativa completa.
+
+Este é um projeto independente, sem afiliação ou endosso da JetBrains. **Não há aprovação do Marketplace confirmada.**
+
+## Contribua
+
+[Abra uma issue](https://github.com/abraaowendel/Portuguese-Brazilian-Pack/issues) com a versão e build da IDE, versão do plugin, texto exibido, contexto e sugestão de tradução. Capturas de tela devem estar sem dados privados.
+
+Consulte `translations/glossary.json` e preserve atalhos, nomes de APIs, marcações e parâmetros como `{0}` e `%s`. Atualize as fontes das traduções e regenere os recursos, mantendo o ledger sincronizado.
+
+<details>
+<summary><strong>Compilar e verificar o projeto</strong></summary>
+
+Requisitos: **Python 3.11+**, **Java 25** e o Gradle Wrapper incluído. A primeira execução do Gradle precisa de internet para obter as dependências.
+
+Exemplo no Windows, usando o runtime de uma instalação compatível da IDE:
 
 ```powershell
 $env:JAVA_HOME = 'C:\Program Files\JetBrains\IntelliJ IDEA\jbr'
 $env:GRADLE_USER_HOME = Join-Path (Get-Location) 'work\gradle-home'
 python -m unittest discover -s tests -v
 python tools/verify_release.py
-.\gradlew.bat --no-daemon buildPlugin verifyPluginStructure verifyPlugin '-PlocalIdePath=C:\Program Files\JetBrains\IntelliJ IDEA'
+.\gradlew.bat --no-daemon buildPlugin verifyPluginStructure '-PlocalIdePath=C:\Program Files\JetBrains\IntelliJ IDEA'
+```
+
+O ZIP compilado fica em `build/distributions/`. Ajuste os caminhos conforme sua instalação. Sem `localIdePath`, o Gradle tenta obter a versão da IDE definida pelo projeto.
+
+Para executar o Plugin Verifier e conferir a leitura dos recursos em Java:
+
+```powershell
+.\gradlew.bat --no-daemon verifyPlugin '-PlocalIdePath=C:\Program Files\JetBrains\IntelliJ IDEA'
 python tools/check_java.py --java "$env:JAVA_HOME\bin\java.exe"
 ```
 
-Sem `localIdePath`, o Gradle tenta obter IntelliJ IDEA 2026.3.0.1. O processo não compila fontes Java do plugin porque ele contém apenas recursos. A task `verifyTranslations` verifica recursos, hashes e ledger antes de `processResources`. A classe Java em `tools/` é apenas uma ferramenta de teste, não faz parte do plugin.
+A versão é centralizada em `gradle.properties`. O empacotamento alternativo `python tools/l10n.py build` funciona offline, mas não executa os validadores da JetBrains.
 
-Para gerar um ZIP determinístico offline, sem resolver o SDK, execute `python tools/l10n.py build`. Esse empacotador valida os recursos, mas não executa o validador de estrutura da JetBrains nem o Plugin Verifier. A versão é centralizada em `gradle.properties` e compartilhada pelos scripts e pelo build. O ZIP de entrega foi produzido com Gradle; os dois empacotadores têm metadados/nomes internos diferentes e não prometem equivalência binária entre si.
+</details>
 
-## Extrair e atualizar traduções
+<details>
+<summary><strong>Atualizar os recursos de tradução</strong></summary>
 
 ```powershell
 python tools/l10n.py extract 'C:\Program Files\JetBrains\IntelliJ IDEA' work/catalog.json
 python tools/fetch_upstream.py
-python tools/l10n.py report work/catalog.json src/main/resources reports/coverage.json
 python tools/l10n.py batches work/catalog.json src/main/resources work/batches --size 100
 ```
 
-O extrator lê JARs e preserva seus caminhos; não os modifica. `work/catalog.json` pode conter originais comerciais da instalação e **não é distribuído**. O downloader usa Git e URLs públicas fixadas em `upstream/lock.json`, não usa traduções de outros language packs. O snapshot público acompanha os fontes, permitindo conferir as traduções sem rede. Para nova revisão pública, atualize o lock de forma explícita e refaça a comparação com a build alvo; `master` sozinho não prova compatibilidade com 263.
-
-Edite lotes completos, consulte `translations/glossary.json`, preencha `translation` e use o valor de `review` exigido pelo importador, definido em `tools/import_batch.py`, somente depois de conferir a mensagem. Esse estado técnico não comprova revisão humana. Para registrar revisão humana, mantenha um registro separado com revisor, escopo e data, sem atribuí-lo retroativamente ao corpus inteiro.
+Edite mensagens inteiras nos lotes e confira o estado de revisão exigido por `tools/import_batch.py`. Depois, importe e valide:
 
 ```powershell
 python tools/import_batch.py work/catalog.json work/batches/batch-0000.json
@@ -61,14 +111,20 @@ python tools/verify_release.py
 python tools/review.py
 ```
 
-A importação rejeita fontes alterados, mensagens inválidas e origens não verificadas. `prepare_translations.py` reconstrói os bundles a partir de mensagens inteiras, frases inteiras revisadas e lotes incrementais. Não traduz por substituição de palavras. Entradas iguais ao inglês não contam como tradução. Os alertas terminológicos são sugestões, não decisões linguísticas automáticas.
+Use somente fontes públicas licenciadas e compatíveis com a build alvo. O catálogo extraído da instalação pode conter recursos comerciais e deve permanecer local, em `work/`. Não publique a instalação da IDE nem copie traduções de pacotes proprietários.
 
-Para reproduzir apenas o empacotamento das traduções fornecidas, o catálogo local não é necessário. Para regenerar/ampliar os recursos, é necessário extrair a instalação alvo novamente. Depois do build, `python tools/release.py` atualiza relatórios e monta os dois ZIPs de entrega.
+</details>
 
-O verificador binário pode resolver dependências transitivas da instalação pela rede. Para diagnóstico offline, `tools/run_verifier.py --java <java25> --cli <verifier-cli-1.411-all.jar> --ide <instalação>` usa o parâmetro oficial `-offline` e cache isolado em `work/verifier-offline`. Forneça o CLI já resolvido pelo Gradle. Falhas de resolução da instalação devem ser registradas, sem silenciar problemas para obter uma aprovação artificial.
+## Licença e autoria
 
-## Licenças
+Mantido por **Abraao Wendel** · [abraaowendel@protonmail.com](mailto:abraaowendel@protonmail.com)
 
-Código próprio, ferramentas, documentação e arte: MIT, copyright © 2026 Abraao Wendel. A distribuição oficial é gratuita; a licença MIT também permite uso comercial e redistribuição por terceiros, com preservação do aviso de copyright e da licença. Recursos originais públicos e traduções derivadas: Apache 2.0, com atribuições em [NOTICE](NOTICE) e texto integral em `licenses/Apache-2.0.txt`. O Gradle Wrapper também é Apache 2.0. Termos upstream de builds são preservados separadamente. O JAR antigo sem licença, originais comerciais locais, caches e a instalação da IDE não estão no ZIP de fontes.
+Código próprio, ferramentas, documentação e arte: **MIT**, copyright © 2026 Abraao Wendel. A distribuição oficial é gratuita; a licença também permite uso comercial e redistribuição, respeitados seus termos.
 
-Publicação no GitHub/Marketplace não foi realizada. A API interna, as licenças e a qualidade linguística exigem avaliação antes de uma publicação estável.
+Os recursos derivados da JetBrains mantêm a **licença Apache 2.0** e suas atribuições. Consulte `LICENSE`, `NOTICE` e `licenses/Apache-2.0.txt` nos fontes.
+
+---
+
+<div align="center">
+<sub>Free, open-source Brazilian Portuguese language pack for IntelliJ IDEA, providing partial UI translation.</sub>
+</div>
