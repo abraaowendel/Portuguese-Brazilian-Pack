@@ -1,0 +1,29 @@
+test_choice_selectors_and_format_styles (test_l10n.IntegrityTest.test_choice_selectors_and_format_styles) ... ok
+test_code_fragments_remain_exact (test_l10n.IntegrityTest.test_code_fragments_remain_exact) ... ok
+test_full_sentence_preserves_parameters_and_markup (test_l10n.IntegrityTest.test_full_sentence_preserves_parameters_and_markup) ... ok
+test_html_attribute_loss (test_l10n.IntegrityTest.test_html_attribute_loss) ... ok
+test_incremental_batch_rejects_stale_and_unsafe (test_l10n.IntegrityTest.test_incremental_batch_rejects_stale_and_unsafe) ... ok
+test_inspection_and_code_markers (test_l10n.IntegrityTest.test_inspection_and_code_markers) ... ok
+test_jar_extraction_ignores_other_language_packs (test_l10n.IntegrityTest.test_jar_extraction_ignores_other_language_packs) ... ok
+test_method_names_are_case_sensitive (test_l10n.IntegrityTest.test_method_names_are_case_sensitive) ... ok
+test_mnemonics (test_l10n.IntegrityTest.test_mnemonics) ... ok
+test_no_english_padding (test_l10n.IntegrityTest.test_no_english_padding) ... ok
+test_path_collisions (test_l10n.IntegrityTest.test_path_collisions) ... ok
+test_percentages_after_parameters_are_not_printf (test_l10n.IntegrityTest.test_percentages_after_parameters_are_not_printf) ... ok
+test_quoted_parameters_are_not_active (test_l10n.IntegrityTest.test_quoted_parameters_are_not_active) ... ok
+test_repeated_parameter_loss (test_l10n.IntegrityTest.test_repeated_parameter_loss) ... ok
+test_unicode_line_separator_is_part_of_value (test_l10n.IntegrityTest.test_unicode_line_separator_is_part_of_value) ... ok
+test_windows_environment_variable_is_not_printf (test_l10n.IntegrityTest.test_windows_environment_variable_is_not_printf) ... ok
+test_zip_reproducibility (test_l10n.IntegrityTest.test_zip_reproducibility) ... ok
+test_duplicates_after_unescaping (test_l10n.PropertiesTest.test_duplicates_after_unescaping) ... ok
+test_escaped_unicode_literal (test_l10n.PropertiesTest.test_escaped_unicode_literal) ... ok
+test_java_syntax (test_l10n.PropertiesTest.test_java_syntax) ... ok
+test_roundtrip (test_l10n.PropertiesTest.test_roundtrip) ... ok
+test_surrogate_pair (test_l10n.PropertiesTest.test_surrogate_pair) ... ok
+test_unterminated (test_l10n.PropertiesTest.test_unterminated) ... ok
+
+----------------------------------------------------------------------
+Ran 23 tests in 0.054s
+
+OK
+{"jars": 2, "bundles": 1, "errors": 0}

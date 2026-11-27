@@ -1,0 +1,18 @@
+.gradle/
+.idea/
+build/
+dist/
+work/
+legacy/
+intellij-ptbr/
+__pycache__/
+*.pyc
+.venv/
+
+# Internal working notes kept locally, outside the public repository.
+/AUDIT.md
+/PROGRESS.md
+/reports/history/*.md
+/AGENTS.md
+/.agents/
+/.codex/

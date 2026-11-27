@@ -1,0 +1,450 @@
+[
+  {
+    "path": "messages/ActionsBundle.properties",
+    "key": "action.WelcomeScreen.Branches.text",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/ActionsBundle.properties",
+    "key": "group.Internal.Editor.text",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/AnalysisBundle.properties",
+    "key": "inspection.export.results.capitalized.interface",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/AnalysisBundle.properties",
+    "key": "inspection.export.results.interface",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/ApplicationBundle.properties",
+    "key": "group.advanced.settings.editor",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/CodeInsightBundle.properties",
+    "key": "non.ascii.chars.inspection.option.characters.in.strings.checkbox",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/CodeInsightBundle.properties",
+    "key": "non.ascii.chars.inspection.option.mixed.languages.in.strings.checkbox",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/CodeStyleBundle.properties",
+    "key": "arrangement.settings.text.entry.type.interface",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/DiffBundle.properties",
+    "key": "diff.content.editor.content.title",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/EditorBundle.properties",
+    "key": "editor.accessible.name",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/EvaluationFeedbackMessagesBundle.properties",
+    "key": "evaluation.dialog.rating.block.label.1",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/GitBundle.properties",
+    "key": "action.Git.Branches.text",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/GitBundle.properties",
+    "key": "group.Git.Local.Branch.title",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/GitBundle.properties",
+    "key": "action.Git.Log.Show.Branches.text",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/GitBundle.properties",
+    "key": "stage.content.local",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/GitBundle.properties",
+    "key": "branches.branches",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/GitBundle.properties",
+    "key": "git.log.diff.handler.local.version.content.title",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/GitBundle.properties",
+    "key": "git.log.refGroup.local",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/GitTerminalBundle.properties",
+    "key": "push.arg2.name",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/GitTerminalBundle.properties",
+    "key": "pull.arg2.name",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/GitTerminalBundle.properties",
+    "key": "fetch.arg2.name",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/GitTerminalBundle.properties",
+    "key": "stash.branch.arg1.name",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/GitTerminalBundle.properties",
+    "key": "merge.arg1.name",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/GitTerminalBundle.properties",
+    "key": "option.track.arg1.name",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/GroovyBundle.properties",
+    "key": "groovy.term.interface",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/GroovyBundle.properties",
+    "key": "new.class.list.item.interface",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/GroovyBundle.properties",
+    "key": "attribute.descriptor.interface",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/GroovyBundle.properties",
+    "key": "attribute.descriptor.strings",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/IdeBundle.properties",
+    "key": "add.local.scope.action.text",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/IdeBundle.properties",
+    "key": "label.text.antialiasing.scope.editor",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/IdeBundle.properties",
+    "key": "go.to.class.kind.text.pluralized",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/IdeBundle.properties",
+    "key": "undo.command.local.name",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/IdeBundle.properties",
+    "key": "plugins.configurable.list.component.accessible.description.0.downloads",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/IdeBundle.properties",
+    "key": "label.plugin.0.downloads",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/IdeBundle.properties",
+    "key": "icon.nodes.interface.tooltip",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/IdeBundle.properties",
+    "key": "tab.title.editor.only",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/IdeBundle.properties",
+    "key": "plugin.group.editor",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/IdeBundle.properties",
+    "key": "title.region.oceania",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/IdeDeprecatedMessagesBundle.properties",
+    "key": "java.terms.interface",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/InspectionGadgetsBundle.properties",
+    "key": "interface.naming.convention.element.description",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/JavaBundle.properties",
+    "key": "inspection.unused.symbol.check.classes",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/JavaBundle.properties",
+    "key": "show.import.popup.for.classes",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/JavaPsiBundle.properties",
+    "key": "element.interface",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/JavaPsiBundle.properties",
+    "key": "local.class.preposition",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/JavaPsiBundle.properties",
+    "key": "node.interface.tooltip",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/JavaUiBundle.properties",
+    "key": "library.classes.node",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/KotlinBundle.properties",
+    "key": "action.new.file.dialog.interface.title",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/KotlinBundle.properties",
+    "key": "livetemplate.description.interface",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/KotlinBundle.properties",
+    "key": "text.interface",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/KotlinBundle.properties",
+    "key": "interface",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/KotlinBundle.properties",
+    "key": "predefined.configuration.strings",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/KotlinBundle.properties",
+    "key": "find.usages.interface",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/LanguageAndRegionBundle.properties",
+    "key": "title.region.oceania",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/MavenWizardBundle.properties",
+    "key": "maven.new.project.wizard.archetype.catalog.table.type.local",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/OptionsBundle.properties",
+    "key": "configurable.group.editor.settings.display.name",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/OptionsBundle.properties",
+    "key": "exportable.EditorSettings.presentable.name",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/RefactoringBundle.properties",
+    "key": "extractSuperInterface.interface",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/SSRBundle.properties",
+    "key": "predefined.configuration.classes",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/VcsBundle.properties",
+    "key": "diff.title.local",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/XDebuggerBundle.properties",
+    "key": "xdebugger.local.attach.button.name",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/XDebuggerBundle.properties",
+    "key": "debugger.session.tab.threads.title",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/XDebuggerBundle.properties",
+    "key": "scope.local",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/XDebuggerBundle.properties",
+    "key": "data.views.configurable.panel.title",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/XDebuggerBundle.properties",
+    "key": "debug.threads.and.frames.threads.tree.layout.option",
+    "issues": [
+      "unchanged"
+    ]
+  }
+]

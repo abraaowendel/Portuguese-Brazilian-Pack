@@ -1,0 +1,17 @@
+{
+  "events": [
+    {
+      "version": "0.5.0",
+      "date": "2026-11-27",
+      "statement": "funcional. continue",
+      "source": "user conversation"
+    },
+    {
+      "version": "0.6.0",
+      "date": "2026-11-27",
+      "statement": "funcional",
+      "source": "user conversation"
+    }
+  ],
+  "scope": "General functional confirmation; not a human linguistic review of the corpus."
+}

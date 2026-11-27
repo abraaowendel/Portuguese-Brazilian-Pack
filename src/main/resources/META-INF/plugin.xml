@@ -1,0 +1,25 @@
+<idea-plugin>
+  <id>org.ptbr.independent.languagepack</id>
+  <name>Portuguese Brazilian Pack</name>
+  <version>0.7.2</version>
+  <vendor email="abraaowendel@protonmail.com">Abraao Wendel</vendor>
+  <description><![CDATA[
+    <p>A free, independent language pack that translates the IntelliJ IDEA 2026.3 interface into Brazilian Portuguese.</p>
+    <p>Includes over 10,000 translated messages across menus, settings, projects, the editor, code inspections, Java, Kotlin, Git, Maven, Gradle, and debugging.</p>
+    <p>Localization is partial, so some text remains in English. Works offline after installation.</p>
+    <p>Experimental compatibility with builds 263.*. Translations have undergone AI review and automated integrity checks; comprehensive human review is still pending.</p>
+    <p>Currently relies on the internal com.intellij.languageBundle extension, which may change in future platform releases. Not affiliated with or endorsed by JetBrains.</p>
+    <hr/>
+    <p>Pacote de idioma gratuito e independente que traduz a interface do IntelliJ IDEA 2026.3 para português brasileiro.</p>
+    <p>Inclui mais de 10 mil mensagens traduzidas em menus, configurações, projetos, editor, inspeções de código, Java, Kotlin, Git, Maven, Gradle e depuração.</p>
+    <p>A tradução é parcial, e alguns textos permanecem em inglês. Funciona offline após a instalação.</p>
+    <p>Versão experimental para builds 263.*. As traduções passaram por revisão por IA e verificações automatizadas; a revisão humana completa ainda está pendente.</p>
+    <p>Utiliza atualmente a extensão interna com.intellij.languageBundle, sujeita a mudanças na plataforma. Projeto independente, sem vínculo ou endosso da JetBrains.</p>
+  ]]></description>
+  <change-notes><![CDATA[0.7.2: Updates the language pack name, bilingual description, publisher contact and MIT copyright notice. Nome e descrição atualizados; publicador Abraao Wendel; projeto gratuito.]]></change-notes>
+  <idea-version since-build="263" until-build="263.*"/>
+  <depends>com.intellij.modules.platform</depends>
+  <extensions defaultExtensionNs="com.intellij">
+    <languageBundle locale="pt-BR" displayName="Português (Brasil)"/>
+  </extensions>
+</idea-plugin>

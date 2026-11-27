@@ -1,0 +1,34 @@
+[
+  [
+    "messages/CoreBundle.properties",
+    "plugin.loading.error.short.ide.contains.conflicting.module"
+  ],
+  [
+    "messages/CoreBundle.properties",
+    "plugin.loading.error.long.ide.contains.conflicting.module"
+  ],
+  [
+    "messages/CoreBundle.properties",
+    "plugin.loading.error.short.marked.as.broken"
+  ],
+  [
+    "messages/CoreBundle.properties",
+    "plugin.loading.error.long.marked.as.broken"
+  ],
+  [
+    "messages/CoreBundle.properties",
+    "plugin.loading.error.long.package.prefix.conflict"
+  ],
+  [
+    "messages/JavaPsiBundle.properties",
+    "implicit.class.context.display"
+  ],
+  [
+    "org/apache/maven/messages/build.properties",
+    "buildNumber"
+  ],
+  [
+    "org/apache/maven/messages/build.properties",
+    "version"
+  ]
+]

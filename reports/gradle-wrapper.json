@@ -1,0 +1,6 @@
+{
+  "version": "9.2.1",
+  "wrapper_sha256": "423cb469ccc0ecc31f0e4e1c309976198ccb734cdcbb7029d4bda0f18f57e8d9",
+  "checksum_url": "https://services.gradle.org/distributions/gradle-9.2.1-wrapper.jar.sha256",
+  "match": true
+}

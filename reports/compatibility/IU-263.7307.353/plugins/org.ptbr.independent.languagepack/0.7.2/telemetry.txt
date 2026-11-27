@@ -1,0 +1,9 @@
+Plugin ID: org.ptbr.independent.languagepack
+Plugin Version: 0.7.2
+Descriptor parsed in: 257 ms
+Descriptor parsed (raw ms): 257
+Plugin size (bytes): 217007
+Verified classes in plugin artifact: 0
+Verification time: 29 s 964 ms
+Verification time (raw ms): 29964
+

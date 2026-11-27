@@ -1,0 +1,4776 @@
+{
+  "jars_examined": 2546,
+  "original": 76530,
+  "present": 3182,
+  "integrity_pass": 3071,
+  "conflicts": [
+    [
+      "messages/CoreBundle.properties",
+      "plugin.loading.error.short.ide.contains.conflicting.module"
+    ],
+    [
+      "messages/CoreBundle.properties",
+      "plugin.loading.error.long.ide.contains.conflicting.module"
+    ],
+    [
+      "messages/CoreBundle.properties",
+      "plugin.loading.error.short.marked.as.broken"
+    ],
+    [
+      "messages/CoreBundle.properties",
+      "plugin.loading.error.long.marked.as.broken"
+    ],
+    [
+      "messages/CoreBundle.properties",
+      "plugin.loading.error.long.package.prefix.conflict"
+    ],
+    [
+      "messages/JavaPsiBundle.properties",
+      "implicit.class.context.display"
+    ],
+    [
+      "org/apache/maven/messages/build.properties",
+      "buildNumber"
+    ],
+    [
+      "org/apache/maven/messages/build.properties",
+      "version"
+    ]
+  ],
+  "duplicates": [],
+  "problems": [
+    {
+      "path": "messages/ActionsBundle.properties",
+      "key": "action.$Cut.text",
+      "issues": [
+        "mnemonic-_"
+      ]
+    },
+    {
+      "path": "messages/ActionsBundle.properties",
+      "key": "action.$SelectAll.text",
+      "issues": [
+        "mnemonic-_"
+      ]
+    },
+    {
+      "path": "messages/ActionsBundle.properties",
+      "key": "action.CheckinFiles.text",
+      "issues": [
+        "mnemonic-_"
+      ]
+    },
+    {
+      "path": "messages/ActionsBundle.properties",
+      "key": "action.CloseAllEditors.text",
+      "issues": [
+        "mnemonic-_"
+      ]
+    },
+    {
+      "path": "messages/ActionsBundle.properties",
+      "key": "action.CloseAllEditorsButActive.text",
+      "issues": [
+        "mnemonic-_"
+      ]
+    },
+    {
+      "path": "messages/ActionsBundle.properties",
+      "key": "action.CloseProject.text",
+      "issues": [
+        "mnemonic-_"
+      ]
+    },
+    {
+      "path": "messages/ActionsBundle.properties",
+      "key": "action.CollapseAllRegions.text",
+      "issues": [
+        "mnemonic-_"
+      ]
+    },
+    {
+      "path": "messages/ActionsBundle.properties",
+      "key": "action.CompareTwoFiles.text",
+      "issues": [
+        "mnemonic-_"
+      ]
+    },
+    {
+      "path": "messages/ActionsBundle.properties",
+      "key": "action.Compile.text",
+      "issues": [
+        "mnemonic-_"
+      ]
+    },
+    {
+      "path": "messages/ActionsBundle.properties",
+      "key": "action.CompileDirty.text",
+      "issues": [
+        "mnemonic-_"
+      ]
+    },
+    {
+      "path": "messages/ActionsBundle.properties",
+      "key": "action.CopyReference.text",
+      "issues": [
+        "mnemonic-_"
+      ]
+    },
+    {
+      "path": "messages/ActionsBundle.properties",
+      "key": "action.CustomLayoutActionsGroup.Rename.text",
+      "issues": [
+        "mnemonic-_"
+      ]
+    },
+    {
+      "path": "messages/ActionsBundle.properties",
+      "key": "action.EditorToggleShowIndentLines.text",
+      "issues": [
+        "mnemonic-_"
+      ]
+    },
+    {
+      "path": "messages/ActionsBundle.properties",
+      "key": "action.EditorToggleShowLineNumbers.text",
+      "issues": [
+        "mnemonic-_"
+      ]
+    },
+    {
+      "path": "messages/ActionsBundle.properties",
+      "key": "action.EditorToggleShowWhitespaces.text",
+      "issues": [
+        "mnemonic-_"
+      ]
+    },
+    {
+      "path": "messages/ActionsBundle.properties",
+      "key": "action.Exit.text",
+      "issues": [
+        "mnemonic-_"
+      ]
+    },
+    {
+      "path": "messages/ActionsBundle.properties",
+      "key": "action.ExpandRegion.text",
+      "issues": [
+        "mnemonic-_"
+      ]
+    },
+    {
+      "path": "messages/ActionsBundle.properties",
+      "key": "action.FindNext.MainMenu.text",
+      "issues": [
+        "mnemonic-_"
+      ]
+    },
+    {
+      "path": "messages/ActionsBundle.properties",
+      "key": "action.FindPrevious.MainMenu.text",
+      "issues": [
+        "mnemonic-_"
+      ]
+    },
+    {
+      "path": "messages/ActionsBundle.properties",
+      "key": "action.FindUsages.text",
+      "issues": [
+        "mnemonic-_"
+      ]
+    },
+    {
+      "path": "messages/ActionsBundle.properties",
+      "key": "action.ForceStepInto.text",
+      "issues": [
+        "mnemonic-_"
+      ]
+    },
+    {
+      "path": "messages/ActionsBundle.properties",
+      "key": "action.ForceStepOver.text",
+      "issues": [
+        "mnemonic-_"
+      ]
+    },
+    {
+      "path": "messages/ActionsBundle.properties",
+      "key": "action.GotoTest.MainMenu.text",
+      "issues": [
+        "mnemonic-_"
+      ]
+    },
+    {
+      "path": "messages/ActionsBundle.properties",
+      "key": "action.HideAllWindows.text",
+      "issues": [
+        "mnemonic-_"
+      ]
+    },
+    {
+      "path": "messages/ActionsBundle.properties",
+      "key": "action.LightEditExitAction.text",
+      "issues": [
+        "mnemonic-&"
+      ]
+    },
+    {
+      "path": "messages/ActionsBundle.properties",
+      "key": "action.ModuleSettings.text",
+      "issues": [
+        "mnemonic-_"
+      ]
+    },
+    {
+      "path": "messages/ActionsBundle.properties",
+      "key": "action.NextOccurence.text",
+      "issues": [
+        "mnemonic-_"
+      ]
+    },
+    {
+      "path": "messages/ActionsBundle.properties",
+      "key": "action.NextTab.text",
+      "issues": [
+        "mnemonic-_"
+      ]
+    },
+    {
+      "path": "messages/ActionsBundle.properties",
+      "key": "action.OptimizeImports.text",
+      "issues": [
+        "mnemonic-_"
+      ]
+    },
+    {
+      "path": "messages/ActionsBundle.properties",
+      "key": "action.PreviousOccurence.text",
+      "issues": [
+        "mnemonic-_"
+      ]
+    },
+    {
+      "path": "messages/ActionsBundle.properties",
+      "key": "action.PreviousTab.text",
+      "issues": [
+        "mnemonic-_"
+      ]
+    },
+    {
+      "path": "messages/ActionsBundle.properties",
+      "key": "action.QuickImplementations.text",
+      "issues": [
+        "mnemonic-_"
+      ]
+    },
+    {
+      "path": "messages/ActionsBundle.properties",
+      "key": "action.QuickJavaDoc.text",
+      "issues": [
+        "mnemonic-_"
+      ]
+    },
+    {
+      "path": "messages/ActionsBundle.properties",
+      "key": "action.RecentFiles.text",
+      "issues": [
+        "mnemonic-_"
+      ]
+    },
+    {
+      "path": "messages/ActionsBundle.properties",
+      "key": "action.RecentFilesFallback.text",
+      "issues": [
+        "mnemonic-_"
+      ]
+    },
+    {
+      "path": "messages/ActionsBundle.properties",
+      "key": "action.Refresh.text",
+      "issues": [
+        "mnemonic-_"
+      ]
+    },
+    {
+      "path": "messages/ActionsBundle.properties",
+      "key": "action.ReplaceInPath.synonym1",
+      "issues": [
+        "mnemonic-_"
+      ]
+    },
+    {
+      "path": "messages/ActionsBundle.properties",
+      "key": "action.RunToCursor.text",
+      "issues": [
+        "mnemonic-_"
+      ]
+    },
+    {
+      "path": "messages/ActionsBundle.properties",
+      "key": "action.ShowExecutionPoint.text",
+      "issues": [
+        "mnemonic-_"
+      ]
+    },
+    {
+      "path": "messages/ActionsBundle.properties",
+      "key": "action.ShowFilePath.text",
+      "issues": [
+        "mnemonic-_"
+      ]
+    },
+    {
+      "path": "messages/ActionsBundle.properties",
+      "key": "action.SmartStepInto.text",
+      "issues": [
+        "mnemonic-_"
+      ]
+    },
+    {
+      "path": "messages/ActionsBundle.properties",
+      "key": "action.StepInto.text",
+      "issues": [
+        "mnemonic-_"
+      ]
+    },
+    {
+      "path": "messages/ActionsBundle.properties",
+      "key": "action.StepOut.text",
+      "issues": [
+        "mnemonic-_"
+      ]
+    },
+    {
+      "path": "messages/ActionsBundle.properties",
+      "key": "action.StepOver.text",
+      "issues": [
+        "mnemonic-_"
+      ]
+    },
+    {
+      "path": "messages/ActionsBundle.properties",
+      "key": "action.SwitchCoverage.text",
+      "issues": [
+        "mnemonic-_"
+      ]
+    },
+    {
+      "path": "messages/ActionsBundle.properties",
+      "key": "action.TW.CloseAllTabs.text",
+      "issues": [
+        "mnemonic-_"
+      ]
+    },
+    {
+      "path": "messages/ActionsBundle.properties",
+      "key": "action.TW.CloseOtherTabs.text",
+      "issues": [
+        "mnemonic-_"
+      ]
+    },
+    {
+      "path": "messages/ActionsBundle.properties",
+      "key": "action.TW.Unsplit.text",
+      "issues": [
+        "mnemonic-_"
+      ]
+    },
+    {
+      "path": "messages/ActionsBundle.properties",
+      "key": "action.ToggleBookmark.text",
+      "issues": [
+        "mnemonic-_"
+      ]
+    },
+    {
+      "path": "messages/ActionsBundle.properties",
+      "key": "action.Unsplit.text",
+      "issues": [
+        "mnemonic-_"
+      ]
+    },
+    {
+      "path": "messages/ActionsBundle.properties",
+      "key": "action.UnsplitAll.text",
+      "issues": [
+        "mnemonic-_"
+      ]
+    },
+    {
+      "path": "messages/ActionsBundle.properties",
+      "key": "action.Vcs.ShowTabbedFileHistory.text",
+      "issues": [
+        "mnemonic-_"
+      ]
+    },
+    {
+      "path": "messages/ActionsBundle.properties",
+      "key": "group.AnalyzeMenu.text",
+      "issues": [
+        "mnemonic-_"
+      ]
+    },
+    {
+      "path": "messages/ActionsBundle.properties",
+      "key": "group.CodeCompletionGroup.text",
+      "issues": [
+        "mnemonic-_"
+      ]
+    },
+    {
+      "path": "messages/ActionsBundle.properties",
+      "key": "group.EditBookmarksGroup.text",
+      "issues": [
+        "mnemonic-_"
+      ]
+    },
+    {
+      "path": "messages/ActionsBundle.properties",
+      "key": "group.RunMenu.text",
+      "issues": [
+        "mnemonic-_"
+      ]
+    },
+    {
+      "path": "messages/ActionsBundle.properties",
+      "key": "group.reopen.mac.text",
+      "issues": [
+        "mnemonic-_"
+      ]
+    },
+    {
+      "path": "messages/ApplicationBundle.properties",
+      "key": "button.remove",
+      "issues": [
+        "mnemonic-&"
+      ]
+    },
+    {
+      "path": "messages/ApplicationBundle.properties",
+      "key": "editorsearch.replace.all.action.text",
+      "issues": [
+        "mnemonic-&"
+      ]
+    },
+    {
+      "path": "messages/ApplicationBundle.properties",
+      "key": "light.edit.action.recentFile.text",
+      "issues": [
+        "mnemonic-_"
+      ]
+    },
+    {
+      "path": "messages/ApplicationBundle.properties",
+      "key": "light.edit.reload.action",
+      "issues": [
+        "mnemonic-&"
+      ]
+    },
+    {
+      "path": "messages/BookmarkBundle.properties",
+      "key": "bookmark.add.action.text",
+      "issues": [
+        "mnemonic-_"
+      ]
+    },
+    {
+      "path": "messages/BookmarkBundle.properties",
+      "key": "bookmark.delete.action.text",
+      "issues": [
+        "mnemonic-_"
+      ]
+    },
+    {
+      "path": "messages/CommonBundle.properties",
+      "key": "button.continue",
+      "issues": [
+        "mnemonic-&"
+      ]
+    },
+    {
+      "path": "messages/CommonBundle.properties",
+      "key": "button.yes.for.all",
+      "issues": [
+        "mnemonic-&"
+      ]
+    },
+    {
+      "path": "messages/ConfigurationStoreBundle.properties",
+      "key": "export.components.list.action.select.all",
+      "issues": [
+        "mnemonic-&"
+      ]
+    },
+    {
+      "path": "messages/ConfigurationStoreBundle.properties",
+      "key": "export.components.list.action.select.none",
+      "issues": [
+        "mnemonic-&"
+      ]
+    },
+    {
+      "path": "messages/EditorBundle.properties",
+      "key": "export.to.html.options.show.line.numbers.checkbox",
+      "issues": [
+        "mnemonic-&"
+      ]
+    },
+    {
+      "path": "messages/EditorBundle.properties",
+      "key": "print.apply.button",
+      "issues": [
+        "mnemonic-&"
+      ]
+    },
+    {
+      "path": "messages/ExecutionBundle.properties",
+      "key": "default.runner.start.action.text",
+      "issues": [
+        "mnemonic-&"
+      ]
+    },
+    {
+      "path": "messages/FindBundle.properties",
+      "key": "find.popup.replace.all.button",
+      "issues": [
+        "mnemonic-&"
+      ]
+    },
+    {
+      "path": "messages/FindBundle.properties",
+      "key": "find.replace.all.action",
+      "issues": [
+        "mnemonic-&"
+      ]
+    },
+    {
+      "path": "messages/IdeBundle.properties",
+      "key": "action.restore.windows",
+      "issues": [
+        "mnemonic-_"
+      ]
+    },
+    {
+      "path": "messages/IdeBundle.properties",
+      "key": "action.select.none",
+      "issues": [
+        "mnemonic-&"
+      ]
+    },
+    {
+      "path": "messages/IdeBundle.properties",
+      "key": "button.move.down",
+      "issues": [
+        "mnemonic-&"
+      ]
+    },
+    {
+      "path": "messages/IdeBundle.properties",
+      "key": "button.move.up",
+      "issues": [
+        "mnemonic-&"
+      ]
+    },
+    {
+      "path": "messages/IdeBundle.properties",
+      "key": "button.new.frame",
+      "issues": [
+        "mnemonic-&"
+      ]
+    },
+    {
+      "path": "messages/IdeBundle.properties",
+      "key": "checkbox.enable.live.templates",
+      "issues": [
+        "mnemonic-&"
+      ]
+    },
+    {
+      "path": "messages/IdeBundle.properties",
+      "key": "copy.reference",
+      "issues": [
+        "mnemonic-&"
+      ]
+    },
+    {
+      "path": "messages/IdeBundle.properties",
+      "key": "copy.references",
+      "issues": [
+        "mnemonic-&"
+      ]
+    },
+    {
+      "path": "messages/IdeBundle.properties",
+      "key": "copy.relative.path",
+      "issues": [
+        "mnemonic-&"
+      ]
+    },
+    {
+      "path": "messages/IdeBundle.properties",
+      "key": "prompt.open.project.or.attach.button.new.window",
+      "issues": [
+        "mnemonic-&"
+      ]
+    },
+    {
+      "path": "messages/IdeDeprecatedMessagesBundle.properties",
+      "key": "action.bookmark.toggle",
+      "issues": [
+        "mnemonic-_"
+      ]
+    },
+    {
+      "path": "messages/IdeDeprecatedMessagesBundle.properties",
+      "key": "rename.variables",
+      "issues": [
+        "mnemonic-&"
+      ]
+    },
+    {
+      "path": "messages/JavaDebuggerBundle.properties",
+      "key": "label.debugger.general.configurable.evaluate.finally.never",
+      "issues": [
+        "mnemonic-&"
+      ]
+    },
+    {
+      "path": "messages/JavaRefactoringBundle.properties",
+      "key": "rename.tests",
+      "issues": [
+        "mnemonic-&"
+      ]
+    },
+    {
+      "path": "messages/JavaRefactoringBundle.properties",
+      "key": "rename.variables",
+      "issues": [
+        "mnemonic-&"
+      ]
+    },
+    {
+      "path": "messages/JavaRefactoringBundle.properties",
+      "key": "wrap.return.value.inner.class.name",
+      "issues": [
+        "mnemonic-&"
+      ]
+    },
+    {
+      "path": "messages/JavaUiBundle.properties",
+      "key": "button.add2",
+      "issues": [
+        "mnemonic-&"
+      ]
+    },
+    {
+      "path": "messages/JavaUiBundle.properties",
+      "key": "checkbox.annotations",
+      "issues": [
+        "mnemonic-&"
+      ]
+    },
+    {
+      "path": "messages/JavaUiBundle.properties",
+      "key": "checkbox.download.sources",
+      "issues": [
+        "mnemonic-&"
+      ]
+    },
+    {
+      "path": "messages/JavaUiBundle.properties",
+      "key": "projects.settings.wizard.expert.decorator.separator.title",
+      "issues": [
+        "mnemonic-&"
+      ]
+    },
+    {
+      "path": "messages/LocalHistoryBundle.properties",
+      "key": "group.LocalHistory.text",
+      "issues": [
+        "mnemonic-_"
+      ]
+    },
+    {
+      "path": "messages/MavenConfigurableBundle.properties",
+      "key": "maven.run.configuration.properties.name",
+      "issues": [
+        "mnemonic-&"
+      ]
+    },
+    {
+      "path": "messages/MavenConfigurableBundle.properties",
+      "key": "maven.run.configuration.user.settings.name",
+      "issues": [
+        "mnemonic-&"
+      ]
+    },
+    {
+      "path": "messages/MavenConfigurableBundle.properties",
+      "key": "maven.settings.working.directory",
+      "issues": [
+        "mnemonic-&"
+      ]
+    },
+    {
+      "path": "messages/OptionsBundle.properties",
+      "key": "options.apply.button",
+      "issues": [
+        "mnemonic-&"
+      ]
+    },
+    {
+      "path": "messages/ProjectConceptBundle.properties",
+      "key": "action.close.project.text",
+      "issues": [
+        "mnemonic-_"
+      ]
+    },
+    {
+      "path": "messages/RefactoringBundle.properties",
+      "key": "cancel.button",
+      "issues": [
+        "mnemonic-&"
+      ]
+    },
+    {
+      "path": "messages/RefactoringBundle.properties",
+      "key": "rename.directory.title",
+      "issues": [
+        "mnemonic-&"
+      ]
+    },
+    {
+      "path": "messages/RefactoringBundle.properties",
+      "key": "rename.module.title",
+      "issues": [
+        "mnemonic-&"
+      ]
+    },
+    {
+      "path": "messages/RefactoringBundle.properties",
+      "key": "rename.project.handler.title",
+      "issues": [
+        "mnemonic-&"
+      ]
+    },
+    {
+      "path": "messages/RefactoringBundle.properties",
+      "key": "select.all.button",
+      "issues": [
+        "mnemonic-&"
+      ]
+    },
+    {
+      "path": "messages/SpringBootRunBundle.properties",
+      "key": "spring.boot.application.run.configuration.environment.section",
+      "issues": [
+        "mnemonic-&"
+      ]
+    },
+    {
+      "path": "messages/UIBundle.properties",
+      "key": "row.move.down",
+      "issues": [
+        "mnemonic-&"
+      ]
+    },
+    {
+      "path": "messages/UIBundle.properties",
+      "key": "row.move.up",
+      "issues": [
+        "mnemonic-&"
+      ]
+    },
+    {
+      "path": "messages/UIBundle.properties",
+      "key": "row.remove",
+      "issues": [
+        "mnemonic-&"
+      ]
+    },
+    {
+      "path": "messages/VcsBundle.properties",
+      "key": "checkin.commit.checks.failed.cancel.button",
+      "issues": [
+        "mnemonic-&"
+      ]
+    },
+    {
+      "path": "messages/VcsBundle.properties",
+      "key": "vcs.generic.name.with.mnemonic",
+      "issues": [
+        "mnemonic-_"
+      ]
+    },
+    {
+      "path": "messages/XDebuggerBundle.properties",
+      "key": "xbreakpoints.enabled.label",
+      "issues": [
+        "mnemonic-&"
+      ]
+    },
+    {
+      "path": "messages/XDebuggerBundle.properties",
+      "key": "xdebugger.button.evaluate",
+      "issues": [
+        "mnemonic-&"
+      ]
+    }
+  ],
+  "modules": [
+    {
+      "path": "messages/AcpRuntimeBundle.properties",
+      "original": 12,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/ActionsBundle.properties",
+      "original": 2709,
+      "present": 349,
+      "integrity_pass": 292
+    },
+    {
+      "path": "messages/ActionsDeprecatedMessagesBundle.properties",
+      "original": 10,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/AgentCommitMessageBundle.properties",
+      "original": 1,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/AgentCommitMessageSettingsBundle.properties",
+      "original": 18,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/AgentExternalEditorBundle.properties",
+      "original": 2,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/AgentHooksBundle.properties",
+      "original": 16,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/AgentJ2kBundle.properties",
+      "original": 19,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/AgentLaunchBundle.properties",
+      "original": 32,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/AgentPromptBundle.properties",
+      "original": 375,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/AgentPromptContextBundle.properties",
+      "original": 11,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/AgentPromptScreenCaptureBundle.properties",
+      "original": 16,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/AgentPromptSuggestionsBundle.properties",
+      "original": 50,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/AgentPromptTestRunnerBundle.properties",
+      "original": 10,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/AgentPromptVcsBundle.properties",
+      "original": 5,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/AgentPromptVcsFrontendBundle.properties",
+      "original": 19,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/AgentSessionActionsBundle.properties",
+      "original": 64,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/AgentSessionPresetBundle.properties",
+      "original": 52,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/AgentSessionTerminalBundle.properties",
+      "original": 9,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/AgentSkillsBundle.properties",
+      "original": 72,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/AgentThreadViewBundle.properties",
+      "original": 131,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/AgentThreadsBundle.properties",
+      "original": 893,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/AgentVcsCommitBundle.properties",
+      "original": 50,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/AgentVcsMergeBundle.properties",
+      "original": 17,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/AgentsNextEditBundle.properties",
+      "original": 66,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/AgreementsBundle.properties",
+      "original": 14,
+      "present": 3,
+      "integrity_pass": 3
+    },
+    {
+      "path": "messages/AirAcpBrowserAuthBundle.properties",
+      "original": 4,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/AirAcpBundle.properties",
+      "original": 95,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/AirAcpDebugBundle.properties",
+      "original": 432,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/AirAcpFrontendBundle.properties",
+      "original": 45,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/AirAgentsBundle.properties",
+      "original": 76,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/AirAhpBundle.properties",
+      "original": 9,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/AirAiAssistantBundle.properties",
+      "original": 31,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/AirAvailabilityBundle.properties",
+      "original": 11,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/AirByokAnthropicBundle.properties",
+      "original": 5,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/AirByokAzureBundle.properties",
+      "original": 6,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/AirByokBedrockBundle.properties",
+      "original": 9,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/AirByokGeminiBundle.properties",
+      "original": 5,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/AirByokOpenAiBundle.properties",
+      "original": 7,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/AirByokOpenRouterBundle.properties",
+      "original": 11,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/AirByokVertexBundle.properties",
+      "original": 16,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/AirControlBoardBundle.properties",
+      "original": 10,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/AirCoreBundle.properties",
+      "original": 10,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/AirGenUiAppsBundle.properties",
+      "original": 36,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/AirGenUiBundle.properties",
+      "original": 100,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/AirIdeServicesGovernanceBundle.properties",
+      "original": 11,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/AirLlmApiBundle.properties",
+      "original": 19,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/AirLlmBundle.properties",
+      "original": 179,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/AirMcpBundle.properties",
+      "original": 10,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/AirMcpConfigBundle.properties",
+      "original": 10,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/AirMcpProxyBundle.properties",
+      "original": 31,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/AirMcpSettingsBundle.properties",
+      "original": 40,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/AirMobileControlBundle.properties",
+      "original": 161,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/AirMobileHostBundle.properties",
+      "original": 29,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/AirNesAcpBundle.properties",
+      "original": 7,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/AirProfilersBundle.properties",
+      "original": 2,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/AirPromptComposerBundle.properties",
+      "original": 94,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/AirSessionFolderBundle.properties",
+      "original": 3,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/AirSessionMcpBundle.properties",
+      "original": 36,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/AirSessionPreferencesBundle.properties",
+      "original": 52,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/AirSessionUiBundle.properties",
+      "original": 24,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/AirUiShowcaseBundle.properties",
+      "original": 1170,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/AirWorkflowsBundle.properties",
+      "original": 385,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/AirWorktreeBackendBundle.properties",
+      "original": 31,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/AirWorktreeBundle.properties",
+      "original": 175,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/AirWorktreeCommitBundle.properties",
+      "original": 70,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/AnalysisBundle.properties",
+      "original": 245,
+      "present": 19,
+      "integrity_pass": 19
+    },
+    {
+      "path": "messages/Angular2Bundle.properties",
+      "original": 412,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/AopBundle.properties",
+      "original": 57,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/AppServersCommonBundle.properties",
+      "original": 65,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/AppServersIntegrationBundle.properties",
+      "original": 153,
+      "present": 10,
+      "integrity_pass": 10
+    },
+    {
+      "path": "messages/AppServersViewBundle.properties",
+      "original": 13,
+      "present": 1,
+      "integrity_pass": 1
+    },
+    {
+      "path": "messages/ApplicationBundle.properties",
+      "original": 947,
+      "present": 100,
+      "integrity_pass": 96
+    },
+    {
+      "path": "messages/AquaCoreJsBundle.properties",
+      "original": 8,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/AquaRunnersCypressBundle.properties",
+      "original": 3,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/AquaRunnersPlaywrightBundle.properties",
+      "original": 3,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/AsyncBundle.properties",
+      "original": 22,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/BVBundle.properties",
+      "original": 24,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/BVInspectionBundle.properties",
+      "original": 8,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/BackendNextEditBundle.properties",
+      "original": 220,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/BookmarkBundle.properties",
+      "original": 73,
+      "present": 20,
+      "integrity_pass": 18
+    },
+    {
+      "path": "messages/BootstrapBundle.properties",
+      "original": 56,
+      "present": 7,
+      "integrity_pass": 7
+    },
+    {
+      "path": "messages/BuildBundle.properties",
+      "original": 11,
+      "present": 3,
+      "integrity_pass": 3
+    },
+    {
+      "path": "messages/BuiltInServerBundle.properties",
+      "original": 12,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/BytecodeViewerBundle.properties",
+      "original": 9,
+      "present": 1,
+      "integrity_pass": 1
+    },
+    {
+      "path": "messages/CMakeAgentBundle.properties",
+      "original": 6,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/CdiBundle.properties",
+      "original": 32,
+      "present": 1,
+      "integrity_pass": 1
+    },
+    {
+      "path": "messages/CdiInspectionBundle.properties",
+      "original": 74,
+      "present": 1,
+      "integrity_pass": 1
+    },
+    {
+      "path": "messages/ChartBundle.properties",
+      "original": 151,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/ChartsGotplBundle.properties",
+      "original": 21,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/ClaudeThreadsBundle.properties",
+      "original": 9,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/ClientPluginsBundle.properties",
+      "original": 45,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/CloudBundle.properties",
+      "original": 50,
+      "present": 5,
+      "integrity_pass": 5
+    },
+    {
+      "path": "messages/CloudCompletionBundle.properties",
+      "original": 25,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/CloudGitBundle.properties",
+      "original": 15,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/CloudsBundle.properties",
+      "original": 21,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/CodeEngineBundle.properties",
+      "original": 8,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/CodeInsightBundle.properties",
+      "original": 559,
+      "present": 59,
+      "integrity_pass": 59
+    },
+    {
+      "path": "messages/CodeNotesApiBundle.properties",
+      "original": 2,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/CodeNotesDataBackendApiBundle.properties",
+      "original": 6,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/CodeNotesUiBundle.properties",
+      "original": 62,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/CodeStyleBundle.properties",
+      "original": 110,
+      "present": 10,
+      "integrity_pass": 10
+    },
+    {
+      "path": "messages/CodeVisionBundle.properties",
+      "original": 33,
+      "present": 4,
+      "integrity_pass": 4
+    },
+    {
+      "path": "messages/CodeWithMeJavaPluginBundle.properties",
+      "original": 3,
+      "present": 1,
+      "integrity_pass": 1
+    },
+    {
+      "path": "messages/CodeWithMeUnattendedHostBundle.properties",
+      "original": 35,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/CollaborationToolsBundle.properties",
+      "original": 214,
+      "present": 16,
+      "integrity_pass": 16
+    },
+    {
+      "path": "messages/CommandMonitorBundle.properties",
+      "original": 14,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/CommercialBundle.properties",
+      "original": 19,
+      "present": 2,
+      "integrity_pass": 2
+    },
+    {
+      "path": "messages/CommitMessageCompletionBundle.properties",
+      "original": 23,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/CommonBundle.properties",
+      "original": 89,
+      "present": 58,
+      "integrity_pass": 56
+    },
+    {
+      "path": "messages/CommonFeedbackMessagesBundle.properties",
+      "original": 44,
+      "present": 8,
+      "integrity_pass": 8
+    },
+    {
+      "path": "messages/CommonNextEditBundle.properties",
+      "original": 13,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/CommonProfilerBundle.properties",
+      "original": 251,
+      "present": 27,
+      "integrity_pass": 27
+    },
+    {
+      "path": "messages/CommonQuickFixBundle.properties",
+      "original": 28,
+      "present": 1,
+      "integrity_pass": 1
+    },
+    {
+      "path": "messages/CompletionBundle.properties",
+      "original": 1,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/ComposeIdeAndroidBundle.properties",
+      "original": 1,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/ComposeIdeBundle.properties",
+      "original": 78,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/ComposeProjectWizardBundle.properties",
+      "original": 6,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/ConfigurationScriptBundle.properties",
+      "original": 1,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/ConfigurationStoreBundle.properties",
+      "original": 49,
+      "present": 5,
+      "integrity_pass": 3
+    },
+    {
+      "path": "messages/ConsoleViewBundle.properties",
+      "original": 6,
+      "present": 1,
+      "integrity_pass": 1
+    },
+    {
+      "path": "messages/CopyrightBundle.properties",
+      "original": 85,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/CoreBundle.properties",
+      "original": 153,
+      "present": 11,
+      "integrity_pass": 11
+    },
+    {
+      "path": "messages/CoreDeprecatedMessagesBundle.properties",
+      "original": 32,
+      "present": 3,
+      "integrity_pass": 3
+    },
+    {
+      "path": "messages/CoverageBundle.properties",
+      "original": 106,
+      "present": 17,
+      "integrity_pass": 17
+    },
+    {
+      "path": "messages/CoverageMcpBundle.properties",
+      "original": 5,
+      "present": 1,
+      "integrity_pass": 1
+    },
+    {
+      "path": "messages/CredentialStoreBundle.properties",
+      "original": 50,
+      "present": 2,
+      "integrity_pass": 2
+    },
+    {
+      "path": "messages/CronBundle.properties",
+      "original": 8,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/CsatFeedbackMessagesBundle.properties",
+      "original": 11,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/CssBundle.properties",
+      "original": 403,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/DaemonBundle.properties",
+      "original": 60,
+      "present": 4,
+      "integrity_pass": 4
+    },
+    {
+      "path": "messages/DaemonClientBundle.properties",
+      "original": 3,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/DaemonConnectionBundle.properties",
+      "original": 208,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/DaemonDeploymentBundle.properties",
+      "original": 34,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/DaemonFrontendSplitBundle.properties",
+      "original": 13,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/DaemonSshPromptBundle.properties",
+      "original": 14,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/DaemonWorkspacesBundle.properties",
+      "original": 7,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/DapBundle.properties",
+      "original": 42,
+      "present": 3,
+      "integrity_pass": 3
+    },
+    {
+      "path": "messages/DataGridBundle.properties",
+      "original": 481,
+      "present": 63,
+      "integrity_pass": 63
+    },
+    {
+      "path": "messages/DataGridChartBundle.properties",
+      "original": 3,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/DatabaseAiToolsBundle.properties",
+      "original": 50,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/DatabaseAirExtensionsBundle.properties",
+      "original": 38,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/DatabaseAirWelcomeBundle.properties",
+      "original": 1,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/DatabaseBundle.properties",
+      "original": 3456,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/DatabaseCommonBundle.properties",
+      "original": 6,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/DatabaseDynamicBundle.properties",
+      "original": 515,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/DatabaseMcpBundle.properties",
+      "original": 20,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/DatabaseProductivityFeatures.properties",
+      "original": 11,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/DataframeBundle.properties",
+      "original": 3,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/DebuggerCollectionVisualizerBundle.properties",
+      "original": 2,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/DebuggerCollectionVisualizerFrontendBundle.properties",
+      "original": 1,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/DebuggerMcpBundle.properties",
+      "original": 30,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/DeclarativeBundle.properties",
+      "original": 8,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/DemoFeedbackMessagesBundle.properties",
+      "original": 27,
+      "present": 1,
+      "integrity_pass": 1
+    },
+    {
+      "path": "messages/DependencyUpdaterBundle.properties",
+      "original": 1,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/DesignerBundle.properties",
+      "original": 42,
+      "present": 12,
+      "integrity_pass": 12
+    },
+    {
+      "path": "messages/DevCodeInsightBundle.properties",
+      "original": 0,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/DevCoreBundle.properties",
+      "original": 108,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/DevDfaAnalysisBundle.properties",
+      "original": 25,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/DevLeakDetectionBundle.properties",
+      "original": 17,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/DevPluginLoadingBundle.properties",
+      "original": 15,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/DevPsiViewerBundle.properties",
+      "original": 20,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/DfaBundle.properties",
+      "original": 4,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/DiagnosticBundle.properties",
+      "original": 167,
+      "present": 15,
+      "integrity_pass": 15
+    },
+    {
+      "path": "messages/DiagnosticsBundle.properties",
+      "original": 13,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/DiagramBundle.properties",
+      "original": 371,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/DiagramJavaBundle.properties",
+      "original": 75,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/DiagramsUiBundle.properties",
+      "original": 22,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/DiffBundle.properties",
+      "original": 317,
+      "present": 44,
+      "integrity_pass": 44
+    },
+    {
+      "path": "messages/DockerAgentBundle.properties",
+      "original": 92,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/DockerBundle.properties",
+      "original": 994,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/DockerComposeBundle.properties",
+      "original": 98,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/DockerGatewayBundle.properties",
+      "original": 177,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/DockerGatewayJsonBundle.properties",
+      "original": 3,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/DockerKubernetesBundle.properties",
+      "original": 3,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/DupLocatorBundle.properties",
+      "original": 44,
+      "present": 2,
+      "integrity_pass": 2
+    },
+    {
+      "path": "messages/DuplicatesBundle.properties",
+      "original": 25,
+      "present": 1,
+      "integrity_pass": 1
+    },
+    {
+      "path": "messages/DvcsBundle.properties",
+      "original": 122,
+      "present": 12,
+      "integrity_pass": 12
+    },
+    {
+      "path": "messages/EAPFeedbackMessagesBundle.properties",
+      "original": 4,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/EclipseBundle.properties",
+      "original": 63,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/EditorBundle.properties",
+      "original": 177,
+      "present": 32,
+      "integrity_pass": 30
+    },
+    {
+      "path": "messages/EditorConfigBundle.properties",
+      "original": 194,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/EjbBundle.properties",
+      "original": 237,
+      "present": 7,
+      "integrity_pass": 7
+    },
+    {
+      "path": "messages/ElBundle.properties",
+      "original": 9,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/ElevationBundle.properties",
+      "original": 20,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/EmojiCategoriesBundle.properties",
+      "original": 9,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/EmojipickerBundle.properties",
+      "original": 6,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/EslintBundle.properties",
+      "original": 46,
+      "present": 4,
+      "integrity_pass": 4
+    },
+    {
+      "path": "messages/EvaluationFeedbackMessagesBundle.properties",
+      "original": 13,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/ExecutionBundle.properties",
+      "original": 670,
+      "present": 102,
+      "integrity_pass": 101
+    },
+    {
+      "path": "messages/ExternalProcessAuthHelperBundle.properties",
+      "original": 11,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/ExternalSystemBundle.properties",
+      "original": 194,
+      "present": 22,
+      "integrity_pass": 22
+    },
+    {
+      "path": "messages/FeaturePromoBundle.properties",
+      "original": 27,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/FeatureStatisticsBundle.properties",
+      "original": 136,
+      "present": 23,
+      "integrity_pass": 23
+    },
+    {
+      "path": "messages/FeatureSuggesterBundle.properties",
+      "original": 37,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/FeedbackBundle.properties",
+      "original": 33,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/FileTypesBundle.properties",
+      "original": 63,
+      "present": 3,
+      "integrity_pass": 3
+    },
+    {
+      "path": "messages/FindBundle.properties",
+      "original": 175,
+      "present": 35,
+      "integrity_pass": 33
+    },
+    {
+      "path": "messages/FlywayBundle.properties",
+      "original": 107,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/FrameworksDataBundle.properties",
+      "original": 4,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/FrontMatterBundle.properties",
+      "original": 1,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/FrontendDebuggerImplBundle.properties",
+      "original": 4,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/FrontendNextEditBundle.properties",
+      "original": 78,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/FullLineBundle.properties",
+      "original": 80,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/GatewayBundle.properties",
+      "original": 379,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/GenUiSwingBundle.properties",
+      "original": 17,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/GeneralFeedbackMessagesBundle.properties",
+      "original": 6,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/GitBundle.properties",
+      "original": 1854,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/GitFrontendBundle.properties",
+      "original": 4,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/GitLabBundle.properties",
+      "original": 235,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/GitLabDeprecatedMessagesBundle.properties",
+      "original": 6,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/GitLessonsBundle.properties",
+      "original": 144,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/GitTerminalBundle.properties",
+      "original": 46,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/GithubBundle.properties",
+      "original": 342,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/GithubUltimateBundle.properties",
+      "original": 71,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/GithubVariablesDescription.properties",
+      "original": 39,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/GitlabUltimateBundle.properties",
+      "original": 14,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/GitlabUltimateFeaturesFrontendBundle.properties",
+      "original": 9,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/GitlabUltimateFeaturesSharedBundle.properties",
+      "original": 1,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/GradleBundle.properties",
+      "original": 301,
+      "present": 18,
+      "integrity_pass": 18
+    },
+    {
+      "path": "messages/GradleCmdBundle.properties",
+      "original": 67,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/GradleDeprecatedMessagesBundle.properties",
+      "original": 1,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/GradleDocumentationBundle.properties",
+      "original": 48,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/GradleFeedbackBundle.properties",
+      "original": 28,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/GradleInspectionBundle.properties",
+      "original": 66,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/GradleIntegrationBundle.properties",
+      "original": 1,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/GradleJpsBundle.properties",
+      "original": 5,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/GradleUmlBundle.properties",
+      "original": 6,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/GraphBundle.properties",
+      "original": 82,
+      "present": 9,
+      "integrity_pass": 9
+    },
+    {
+      "path": "messages/GrazieBundle.properties",
+      "original": 152,
+      "present": 17,
+      "integrity_pass": 17
+    },
+    {
+      "path": "messages/GraziePluginBundle.properties",
+      "original": 6,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/GridCsvBundle.properties",
+      "original": 8,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/GroovyBundle.properties",
+      "original": 1155,
+      "present": 38,
+      "integrity_pass": 38
+    },
+    {
+      "path": "messages/GroovyDeprecatedMessagesBundle.properties",
+      "original": 1,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/GroovyIntentionsBundle.properties",
+      "original": 150,
+      "present": 2,
+      "integrity_pass": 2
+    },
+    {
+      "path": "messages/GroovyJpsBundle.properties",
+      "original": 20,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/GroovyLiveTemplates.properties",
+      "original": 1,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/GroovyRefactoringBundle.properties",
+      "original": 109,
+      "present": 1,
+      "integrity_pass": 1
+    },
+    {
+      "path": "messages/GrpcBundle.properties",
+      "original": 32,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/HibernateBundle.properties",
+      "original": 68,
+      "present": 1,
+      "integrity_pass": 1
+    },
+    {
+      "path": "messages/HtmlToolsBundle.properties",
+      "original": 42,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/HttpClientExecutorBundle.properties",
+      "original": 87,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/HttpRequestLangBundle.properties",
+      "original": 5,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/IdeBundle.properties",
+      "original": 3072,
+      "present": 479,
+      "integrity_pass": 469
+    },
+    {
+      "path": "messages/IdeCoreBundle.properties",
+      "original": 147,
+      "present": 28,
+      "integrity_pass": 28
+    },
+    {
+      "path": "messages/IdeDeprecatedMessagesBundle.properties",
+      "original": 328,
+      "present": 39,
+      "integrity_pass": 37
+    },
+    {
+      "path": "messages/IdeUiInspectorBundle.properties",
+      "original": 35,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/IdeUtilIoBundle.properties",
+      "original": 11,
+      "present": 1,
+      "integrity_pass": 1
+    },
+    {
+      "path": "messages/IdeaAsyncProfilerBundle.properties",
+      "original": 1,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/IdeaDecompilerBundle.properties",
+      "original": 14,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/IjentBundle.properties",
+      "original": 2,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/IjentImplBundle.properties",
+      "original": 40,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/IjentSshUiBundle.properties",
+      "original": 22,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/ImagesBundle.properties",
+      "original": 84,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/ImportSettingsBundle.properties",
+      "original": 93,
+      "present": 22,
+      "integrity_pass": 22
+    },
+    {
+      "path": "messages/IndexingBundle.properties",
+      "original": 59,
+      "present": 5,
+      "integrity_pass": 5
+    },
+    {
+      "path": "messages/InlineCompletionBundle.properties",
+      "original": 4,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/InlineCompletionMessageBundle.properties",
+      "original": 2,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/InspectionGadgetsBundle.properties",
+      "original": 2512,
+      "present": 16,
+      "integrity_pass": 16
+    },
+    {
+      "path": "messages/InspectionKtsBundle.properties",
+      "original": 28,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/InspectionKtsMcpBundle.properties",
+      "original": 8,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/InspectionsBundle.properties",
+      "original": 308,
+      "present": 37,
+      "integrity_pass": 37
+    },
+    {
+      "path": "messages/InspectionsDeprecatedMessagesBundle.properties",
+      "original": 3,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/IntelliLangBundle.properties",
+      "original": 117,
+      "present": 16,
+      "integrity_pass": 16
+    },
+    {
+      "path": "messages/IntentionPowerPackBundle.properties",
+      "original": 151,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/InternalActionsBundle.properties",
+      "original": 1,
+      "present": 1,
+      "integrity_pass": 1
+    },
+    {
+      "path": "messages/J2EEBundle.properties",
+      "original": 267,
+      "present": 14,
+      "integrity_pass": 14
+    },
+    {
+      "path": "messages/JSDebuggerBundle.properties",
+      "original": 197,
+      "present": 14,
+      "integrity_pass": 14
+    },
+    {
+      "path": "messages/JSDebuggerWipBackendBundle.properties",
+      "original": 5,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/JSHintBundle.properties",
+      "original": 127,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/JUnitBundle.properties",
+      "original": 197,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/JakartaDataBundle.properties",
+      "original": 9,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/JavaAnalysisBundle.properties",
+      "original": 629,
+      "present": 7,
+      "integrity_pass": 7
+    },
+    {
+      "path": "messages/JavaBundle.properties",
+      "original": 2016,
+      "present": 61,
+      "integrity_pass": 61
+    },
+    {
+      "path": "messages/JavaCompilationErrorBundle.properties",
+      "original": 498,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/JavaCompilerBundle.properties",
+      "original": 322,
+      "present": 34,
+      "integrity_pass": 34
+    },
+    {
+      "path": "messages/JavaCoverageBundle.properties",
+      "original": 40,
+      "present": 3,
+      "integrity_pass": 3
+    },
+    {
+      "path": "messages/JavaDebuggerBundle.properties",
+      "original": 575,
+      "present": 33,
+      "integrity_pass": 32
+    },
+    {
+      "path": "messages/JavaDebuggerImplFrontendBundle.properties",
+      "original": 0,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/JavaDebuggerSharedBundle.properties",
+      "original": 15,
+      "present": 2,
+      "integrity_pass": 2
+    },
+    {
+      "path": "messages/JavaDevBundle.properties",
+      "original": 19,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/JavaDuplicatesBundle.properties",
+      "original": 3,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/JavaErrorBundle.properties",
+      "original": 176,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/JavaFXBundle.properties",
+      "original": 158,
+      "present": 5,
+      "integrity_pass": 5
+    },
+    {
+      "path": "messages/JavaFXCommonBundle.properties",
+      "original": 6,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/JavaFXJpsBundle.properties",
+      "original": 5,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/JavaFrontbackBundle.properties",
+      "original": 104,
+      "present": 6,
+      "integrity_pass": 6
+    },
+    {
+      "path": "messages/JavaFxCssBundle.properties",
+      "original": 11,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/JavaI18nBundle.properties",
+      "original": 104,
+      "present": 5,
+      "integrity_pass": 5
+    },
+    {
+      "path": "messages/JavaIndexingBundle.properties",
+      "original": 2,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/JavaJamBundle.properties",
+      "original": 12,
+      "present": 1,
+      "integrity_pass": 1
+    },
+    {
+      "path": "messages/JavaLessonsBundle.properties",
+      "original": 97,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/JavaLogpointsInspectionBundle.properties",
+      "original": 3,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/JavaOptionBundle.properties",
+      "original": 37,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/JavaPsiBundle.properties",
+      "original": 302,
+      "present": 21,
+      "integrity_pass": 21
+    },
+    {
+      "path": "messages/JavaRefactoringBundle.properties",
+      "original": 829,
+      "present": 44,
+      "integrity_pass": 41
+    },
+    {
+      "path": "messages/JavaScriptBundle.properties",
+      "original": 2792,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/JavaScriptCoreBundle.properties",
+      "original": 57,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/JavaScriptIntentionBundle.properties",
+      "original": 109,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/JavaScriptParserBundle.properties",
+      "original": 133,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/JavaScriptSpellcheckBundle.properties",
+      "original": 1,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/JavaScriptStorybookBundle.properties",
+      "original": 9,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/JavaStartersBundle.properties",
+      "original": 69,
+      "present": 6,
+      "integrity_pass": 6
+    },
+    {
+      "path": "messages/JavaStructureViewBundle.properties",
+      "original": 6,
+      "present": 1,
+      "integrity_pass": 1
+    },
+    {
+      "path": "messages/JavaSyntaxBundle.properties",
+      "original": 178,
+      "present": 2,
+      "integrity_pass": 2
+    },
+    {
+      "path": "messages/JavaTerminalBundle.properties",
+      "original": 19,
+      "present": 3,
+      "integrity_pass": 3
+    },
+    {
+      "path": "messages/JavaUiBundle.properties",
+      "original": 713,
+      "present": 68,
+      "integrity_pass": 64
+    },
+    {
+      "path": "messages/JavaeeJpsBundle.properties",
+      "original": 5,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/JavaeeMavenBundle.properties",
+      "original": 1,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/JavaeeMessagingBundle.properties",
+      "original": 0,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/JavascriptDebuggerFrontendBundle.properties",
+      "original": 4,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/JavascriptDebuggerSharedBundle.properties",
+      "original": 20,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/JcefBundle.properties",
+      "original": 32,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/JetBrainsAcademyWelcomeScreenBundle.properties",
+      "original": 18,
+      "present": 2,
+      "integrity_pass": 2
+    },
+    {
+      "path": "messages/JpaBundle.properties",
+      "original": 248,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/JpaHighlightingBundle.properties",
+      "original": 60,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/JpaKotlinBundle.properties",
+      "original": 20,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/JpaModelBundle.properties",
+      "original": 839,
+      "present": 83,
+      "integrity_pass": 83
+    },
+    {
+      "path": "messages/JpaQlBundle.properties",
+      "original": 31,
+      "present": 2,
+      "integrity_pass": 2
+    },
+    {
+      "path": "messages/JpsBuildBundle.properties",
+      "original": 114,
+      "present": 1,
+      "integrity_pass": 1
+    },
+    {
+      "path": "messages/JsLessonsBundle.properties",
+      "original": 63,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/JsTestBundle.properties",
+      "original": 6,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/JsonBundle.properties",
+      "original": 236,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/JsonPathBundle.properties",
+      "original": 48,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/JunieChroniclesBundle.properties",
+      "original": 6,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/JunieCoreBundle.properties",
+      "original": 28,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/JunieRpcBundle.properties",
+      "original": 20,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/JvmAnalysisBundle.properties",
+      "original": 226,
+      "present": 5,
+      "integrity_pass": 5
+    },
+    {
+      "path": "messages/JvmDebuggerMcpBundle.properties",
+      "original": 34,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/JvmDfaAnalysisBundle.properties",
+      "original": 85,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/K2HighlightingBundle.properties",
+      "original": 15,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/KarmaBundle.properties",
+      "original": 30,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/KeyMapBundle.properties",
+      "original": 88,
+      "present": 18,
+      "integrity_pass": 18
+    },
+    {
+      "path": "messages/KonanBundle.properties",
+      "original": 1,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/KonanDebugBundle.properties",
+      "original": 3,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/KotlinBaseAnalysisBundle.properties",
+      "original": 4,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/KotlinBaseCodeInsightBundle.properties",
+      "original": 20,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/KotlinBaseCompilerConfigurationUiBundle.properties",
+      "original": 52,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/KotlinBaseFacetBundle.properties",
+      "original": 1,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/KotlinBaseInjectionBundle.properties",
+      "original": 3,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/KotlinBasePlatformsBundle.properties",
+      "original": 1,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/KotlinBasePluginBundle.properties",
+      "original": 22,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/KotlinBaseProjectStructureBundle.properties",
+      "original": 11,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/KotlinBasePsiBundle.properties",
+      "original": 2,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/KotlinBaseScriptingBundle.properties",
+      "original": 115,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/KotlinBundle.properties",
+      "original": 2936,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/KotlinCodeInsightBundle.properties",
+      "original": 12,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/KotlinCompletionImplK2Bundle.properties",
+      "original": 3,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/KotlinDebuggerCoreBundle.properties",
+      "original": 41,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/KotlinDebuggerCoroutinesBundle.properties",
+      "original": 24,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/KotlinDebuggerEvaluationBundle.properties",
+      "original": 24,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/KotlinDebuggerFeedbackSurveyBundle.properties",
+      "original": 13,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/KotlinDevBundle.properties",
+      "original": 1,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/KotlinFormatterMinimalBundle.properties",
+      "original": 3,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/KotlinGradleCodeInsightCommonBundle.properties",
+      "original": 14,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/KotlinGradleScriptingBundle.properties",
+      "original": 17,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/KotlinGroovyBundle.properties",
+      "original": 2,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/KotlinIdeaCoreBundle.properties",
+      "original": 10,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/KotlinIdeaGradleBundle.properties",
+      "original": 33,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/KotlinInternalBundle.properties",
+      "original": 10,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/KotlinJ2kBundle.properties",
+      "original": 24,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/KotlinJUnitBundle.properties",
+      "original": 1,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/KotlinJavaGradleBundle.properties",
+      "original": 3,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/KotlinJavascriptBundle.properties",
+      "original": 17,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/KotlinJpsBundle.properties",
+      "original": 10,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/KotlinJsr223Bundle.properties",
+      "original": 3,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/KotlinJvmBundle.properties",
+      "original": 37,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/KotlinJvmDecompilerBundle.properties",
+      "original": 6,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/KotlinJvmDecompilerDeprecatedMessagesBundle.properties",
+      "original": 1,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/KotlinK2RefactoringsBundle.properties",
+      "original": 3,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/KotlinLessonsBundle.properties",
+      "original": 14,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/KotlinLineMarkersBundle.properties",
+      "original": 10,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/KotlinLiveTemplatesBundle.properties",
+      "original": 7,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/KotlinLogpointsInspectionBundle.properties",
+      "original": 2,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/KotlinMavenBundle.properties",
+      "original": 50,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/KotlinMigrationBundle.properties",
+      "original": 14,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/KotlinMlCompletionBundle.properties",
+      "original": 1,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/KotlinMppBundle.properties",
+      "original": 18,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/KotlinNativeBundle.properties",
+      "original": 2,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/KotlinNewProjectWizardBundle.properties",
+      "original": 160,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/KotlinNewProjectWizardUIBundle.properties",
+      "original": 33,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/KotlinParcelizeBundle.properties",
+      "original": 8,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/KotlinPluginUpdaterBundle.properties",
+      "original": 22,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/KotlinPostfixTemplatesBundle.properties",
+      "original": 11,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/KotlinPreferencesBundle.properties",
+      "original": 4,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/KotlinProjectConfigurationBundle.properties",
+      "original": 91,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/KotlinReferenceIndexBundle.properties",
+      "original": 11,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/KotlinRunConfigurationsBundle.properties",
+      "original": 16,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/KotlinScratchBundle.properties",
+      "original": 27,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/KotlinStyleBundle.properties",
+      "original": 1,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/KtorStarterBundle.properties",
+      "original": 149,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/KubernetesBundle.properties",
+      "original": 974,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/KubernetesFrontendBundle.properties",
+      "original": 15,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/LESSBundle.properties",
+      "original": 41,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/LLMInstallerBundle.properties",
+      "original": 120,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/LLMJupyterInstallerBundle.properties",
+      "original": 4,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/LLMPyCharmCommunityInstallerBundle.properties",
+      "original": 10,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/LangBundle.properties",
+      "original": 610,
+      "present": 80,
+      "integrity_pass": 80
+    },
+    {
+      "path": "messages/LangCoreBundle.properties",
+      "original": 7,
+      "present": 1,
+      "integrity_pass": 1
+    },
+    {
+      "path": "messages/LanguageAndRegionBundle.properties",
+      "original": 16,
+      "present": 2,
+      "integrity_pass": 2
+    },
+    {
+      "path": "messages/LearnBundle.properties",
+      "original": 107,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/LessonsBundle.properties",
+      "original": 295,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/LicenseBundle.properties",
+      "original": 306,
+      "present": 27,
+      "integrity_pass": 27
+    },
+    {
+      "path": "messages/LightExtensionsBundle.properties",
+      "original": 56,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/LineProfilerBundle.properties",
+      "original": 15,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/LiquibaseBundle.properties",
+      "original": 357,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/LocalHistoryBundle.properties",
+      "original": 91,
+      "present": 5,
+      "integrity_pass": 4
+    },
+    {
+      "path": "messages/LocalLaunchBundle.properties",
+      "original": 24,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/LocalizationFeedbackMessagesBundle.properties",
+      "original": 36,
+      "present": 5,
+      "integrity_pass": 5
+    },
+    {
+      "path": "messages/LogCaptureBundle.properties",
+      "original": 4,
+      "present": 1,
+      "integrity_pass": 1
+    },
+    {
+      "path": "messages/LombokBundle.properties",
+      "original": 214,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/LombokKotlinBundle.properties",
+      "original": 3,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/LspBundle.properties",
+      "original": 45,
+      "present": 3,
+      "integrity_pass": 3
+    },
+    {
+      "path": "messages/LspUiBundle.properties",
+      "original": 41,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/MLInlineCompletionBundle.properties",
+      "original": 91,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/MacroBundle.properties",
+      "original": 7,
+      "present": 1,
+      "integrity_pass": 1
+    },
+    {
+      "path": "messages/ManifestBundle.properties",
+      "original": 19,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/MarkdownBundle.properties",
+      "original": 381,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/MarkdownFigmaAdvertiserBundle.properties",
+      "original": 2,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/MarkdownImagesBundle.properties",
+      "original": 21,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/MavenConfigurableBundle.properties",
+      "original": 173,
+      "present": 26,
+      "integrity_pass": 23
+    },
+    {
+      "path": "messages/MavenConsoleBundle.properties",
+      "original": 2,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/MavenDomBundle.properties",
+      "original": 93,
+      "present": 16,
+      "integrity_pass": 16
+    },
+    {
+      "path": "messages/MavenExtBundle.properties",
+      "original": 8,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/MavenFeedbackBundle.properties",
+      "original": 21,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/MavenIndicesBundle.properties",
+      "original": 13,
+      "present": 4,
+      "integrity_pass": 4
+    },
+    {
+      "path": "messages/MavenJpsBundle.properties",
+      "original": 7,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/MavenProjectBundle.properties",
+      "original": 247,
+      "present": 24,
+      "integrity_pass": 24
+    },
+    {
+      "path": "messages/MavenRunnerBundle.properties",
+      "original": 107,
+      "present": 10,
+      "integrity_pass": 10
+    },
+    {
+      "path": "messages/MavenSyncBundle.properties",
+      "original": 99,
+      "present": 6,
+      "integrity_pass": 6
+    },
+    {
+      "path": "messages/MavenTasksBundle.properties",
+      "original": 15,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/MavenWizardBundle.properties",
+      "original": 53,
+      "present": 9,
+      "integrity_pass": 9
+    },
+    {
+      "path": "messages/McpServerBundle.properties",
+      "original": 231,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/MdnBundle.properties",
+      "original": 52,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/MermaidBundle.properties",
+      "original": 104,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/MicronautBundle.properties",
+      "original": 100,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/MicronautELBundle.properties",
+      "original": 20,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/MicroservicesBundle.properties",
+      "original": 124,
+      "present": 7,
+      "integrity_pass": 7
+    },
+    {
+      "path": "messages/MicroservicesConfigBundle.properties",
+      "original": 16,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/MicroservicesDebuggerDataBundle.properties",
+      "original": 1,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/MicroservicesJvmBundle.properties",
+      "original": 69,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/MicroservicesJvmUrlBundle.properties",
+      "original": 3,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/MicroservicesUiBundle.properties",
+      "original": 37,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/ModalCommitBundle.properties",
+      "original": 2,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/MongoJSBundle.properties",
+      "original": 4,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/NavBarFrontendBundle.properties",
+      "original": 28,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/NewUiOnboardingBundle.properties",
+      "original": 29,
+      "present": 4,
+      "integrity_pass": 4
+    },
+    {
+      "path": "messages/NewUsersOnboardingBundle.properties",
+      "original": 11,
+      "present": 1,
+      "integrity_pass": 1
+    },
+    {
+      "path": "messages/NextEditAgentDelegationCommonBundle.properties",
+      "original": 1,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/NextEditAgentDelegationFrontendBundle.properties",
+      "original": 8,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/NextJsBundle.properties",
+      "original": 3,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/NodeJSBundle.properties",
+      "original": 366,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/NonModalWelcomeScreenBundle.properties",
+      "original": 32,
+      "present": 9,
+      "integrity_pass": 9
+    },
+    {
+      "path": "messages/OptionsBundle.properties",
+      "original": 555,
+      "present": 28,
+      "integrity_pass": 27
+    },
+    {
+      "path": "messages/PackageCheckerBundle.properties",
+      "original": 96,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/ParallelStacksBundle.properties",
+      "original": 22,
+      "present": 2,
+      "integrity_pass": 2
+    },
+    {
+      "path": "messages/PerformanceTestingBundle.properties",
+      "original": 76,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/PersistenceAnalysisBundle.properties",
+      "original": 16,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/PersistenceBundle.properties",
+      "original": 12,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/PersistenceDatasourceConfigBundle.properties",
+      "original": 2,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/PersistenceDatasourceYamlConfigBundle.properties",
+      "original": 2,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/PlatformEditorBundle.properties",
+      "original": 29,
+      "present": 2,
+      "integrity_pass": 2
+    },
+    {
+      "path": "messages/PlatformFrontendSplitBaseBundle.properties",
+      "original": 24,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/PlatformFrontendSplitBundle.properties",
+      "original": 229,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/PlatformFrontendSplitConnectionBundle.properties",
+      "original": 46,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/PlatformInternalBundle.properties",
+      "original": 45,
+      "present": 8,
+      "integrity_pass": 8
+    },
+    {
+      "path": "messages/PlatformSplitBundle.properties",
+      "original": 59,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/PlatformSplitConnectionBundle.properties",
+      "original": 82,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/PluginFreezeBundle.properties",
+      "original": 9,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/PluginPageFeedbackMessagesBundle.properties",
+      "original": 13,
+      "present": 1,
+      "integrity_pass": 1
+    },
+    {
+      "path": "messages/PolySymbolsBundle.properties",
+      "original": 21,
+      "present": 4,
+      "integrity_pass": 4
+    },
+    {
+      "path": "messages/PostCssBundle.properties",
+      "original": 39,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/PrattBundle.properties",
+      "original": 3,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/PrettierBundle.properties",
+      "original": 52,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/ProblemsViewBundle.properties",
+      "original": 14,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/ProcessHandshakeBundle.properties",
+      "original": 2,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/ProjectBundle.properties",
+      "original": 281,
+      "present": 31,
+      "integrity_pass": 31
+    },
+    {
+      "path": "messages/ProjectConceptBundle.properties",
+      "original": 40,
+      "present": 19,
+      "integrity_pass": 18
+    },
+    {
+      "path": "messages/ProjectModelBundle.properties",
+      "original": 27,
+      "present": 3,
+      "integrity_pass": 3
+    },
+    {
+      "path": "messages/ProjectViewBundle.properties",
+      "original": 1,
+      "present": 1,
+      "integrity_pass": 1
+    },
+    {
+      "path": "messages/PropertiesBundle.properties",
+      "original": 148,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/QodanaBundle.properties",
+      "original": 501,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/QodanaRustBundle.properties",
+      "original": 2,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/QuarkusBundle.properties",
+      "original": 102,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/QuickFixBundle.properties",
+      "original": 376,
+      "present": 15,
+      "integrity_pass": 15
+    },
+    {
+      "path": "messages/RSBundle.properties",
+      "original": 25,
+      "present": 1,
+      "integrity_pass": 1
+    },
+    {
+      "path": "messages/RdClientBundle.properties",
+      "original": 31,
+      "present": 3,
+      "integrity_pass": 3
+    },
+    {
+      "path": "messages/RdPlatformBundle.properties",
+      "original": 15,
+      "present": 2,
+      "integrity_pass": 2
+    },
+    {
+      "path": "messages/RdSurveyFeedbackBundle.properties",
+      "original": 37,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/RdUiBundle.properties",
+      "original": 15,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/ReBundle.properties",
+      "original": 98,
+      "present": 10,
+      "integrity_pass": 10
+    },
+    {
+      "path": "messages/ReactBundle.properties",
+      "original": 52,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/ReactFrontendBundle.properties",
+      "original": 1,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/ReactNativeDebuggerBundle.properties",
+      "original": 30,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/RefactorJBundle.properties",
+      "original": 40,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/RefactorXBundle.properties",
+      "original": 158,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/RefactoringBundle.properties",
+      "original": 523,
+      "present": 56,
+      "integrity_pass": 51
+    },
+    {
+      "path": "messages/RegExpBundle.properties",
+      "original": 321,
+      "present": 3,
+      "integrity_pass": 3
+    },
+    {
+      "path": "messages/RelaxngBundle.properties",
+      "original": 83,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/RemoteBundle.properties",
+      "original": 5,
+      "present": 2,
+      "integrity_pass": 2
+    },
+    {
+      "path": "messages/RemoteControllerBundle.properties",
+      "original": 0,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/RemoteCredentialStoreBundle.properties",
+      "original": 6,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/RemoteDevCliBundle.properties",
+      "original": 10,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/RemoteDevUtilBundle.properties",
+      "original": 28,
+      "present": 3,
+      "integrity_pass": 3
+    },
+    {
+      "path": "messages/RemoteDevelopmentServerBundle.properties",
+      "original": 0,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/RemoteSdkBundle.properties",
+      "original": 189,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/RestClientBundle.properties",
+      "original": 636,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/RetrofitBundle.properties",
+      "original": 2,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/RetrofitMinimalBundle.properties",
+      "original": 1,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/RiderContribBundle.properties",
+      "original": 6,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/RiderDiagramBundle.properties",
+      "original": 54,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/RmlBundle.properties",
+      "original": 136,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/RuntimeBundle.properties",
+      "original": 17,
+      "present": 2,
+      "integrity_pass": 2
+    },
+    {
+      "path": "messages/SASSBundle.properties",
+      "original": 82,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/SSRBundle.properties",
+      "original": 293,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/ScriptDebuggerBundle.properties",
+      "original": 6,
+      "present": 1,
+      "integrity_pass": 1
+    },
+    {
+      "path": "messages/SecurityProblemsViewBundle.properties",
+      "original": 6,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/SessionNotesBundle.properties",
+      "original": 13,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/SessionNotesUiBundle.properties",
+      "original": 83,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/SettingsSyncBundle.properties",
+      "original": 149,
+      "present": 18,
+      "integrity_pass": 18
+    },
+    {
+      "path": "messages/SettingsSyncJbaBundle.properties",
+      "original": 39,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/ShBundle.properties",
+      "original": 482,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/SharedIndexesBundle.properties",
+      "original": 91,
+      "present": 5,
+      "integrity_pass": 5
+    },
+    {
+      "path": "messages/SmRunnerBundle.properties",
+      "original": 48,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/SpecBundle.properties",
+      "original": 5,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/SpecMcpBundle.properties",
+      "original": 1,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/SpellCheckerBundle.properties",
+      "original": 61,
+      "present": 5,
+      "integrity_pass": 5
+    },
+    {
+      "path": "messages/SplitBackendBundle.properties",
+      "original": 164,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/SpringAopBundle.properties",
+      "original": 16,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/SpringApiBundle.properties",
+      "original": 45,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/SpringBootApiBundle.properties",
+      "original": 135,
+      "present": 3,
+      "integrity_pass": 3
+    },
+    {
+      "path": "messages/SpringBootDataBundle.properties",
+      "original": 9,
+      "present": 2,
+      "integrity_pass": 2
+    },
+    {
+      "path": "messages/SpringBootInitializrBundle.properties",
+      "original": 8,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/SpringBootMvcBundle.properties",
+      "original": 32,
+      "present": 3,
+      "integrity_pass": 3
+    },
+    {
+      "path": "messages/SpringBootRunBundle.properties",
+      "original": 108,
+      "present": 3,
+      "integrity_pass": 2
+    },
+    {
+      "path": "messages/SpringBootRunSharedBundle.properties",
+      "original": 24,
+      "present": 3,
+      "integrity_pass": 3
+    },
+    {
+      "path": "messages/SpringBundle.properties",
+      "original": 500,
+      "present": 35,
+      "integrity_pass": 35
+    },
+    {
+      "path": "messages/SpringCloudBundle.properties",
+      "original": 6,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/SpringCloudStreamBundle.properties",
+      "original": 26,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/SpringCoreFreeBundle.properties",
+      "original": 1,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/SpringCoreSharedBundle.properties",
+      "original": 1,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/SpringCronBundle.properties",
+      "original": 2,
+      "present": 1,
+      "integrity_pass": 1
+    },
+    {
+      "path": "messages/SpringDataBundle.properties",
+      "original": 64,
+      "present": 4,
+      "integrity_pass": 4
+    },
+    {
+      "path": "messages/SpringDataMongodbBundle.properties",
+      "original": 9,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/SpringELBundle.properties",
+      "original": 25,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/SpringEclipseBundle.properties",
+      "original": 7,
+      "present": 1,
+      "integrity_pass": 1
+    },
+    {
+      "path": "messages/SpringGraphBundle.properties",
+      "original": 41,
+      "present": 2,
+      "integrity_pass": 2
+    },
+    {
+      "path": "messages/SpringKotlinBundle.properties",
+      "original": 21,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/SpringMessagingBundle.properties",
+      "original": 4,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/SpringModulithBundle.properties",
+      "original": 25,
+      "present": 2,
+      "integrity_pass": 2
+    },
+    {
+      "path": "messages/SpringMvcBundle.properties",
+      "original": 138,
+      "present": 3,
+      "integrity_pass": 3
+    },
+    {
+      "path": "messages/SpringPersistenceIntegrationBundle.properties",
+      "original": 1,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/SpringProductivityFeatures.properties",
+      "original": 6,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/SpringSecurityBundle.properties",
+      "original": 47,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/SqlBundle.properties",
+      "original": 793,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/SshApiBundle.properties",
+      "original": 7,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/SshBundle.properties",
+      "original": 187,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/StationBackendSplitBundle.properties",
+      "original": 6,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/StationBundle.properties",
+      "original": 15,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/StationFrontendBundle.properties",
+      "original": 24,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/StationFrontendSplitBundle.properties",
+      "original": 13,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/StationRecentFilesBundle.properties",
+      "original": 4,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/StatisticsBundle.properties",
+      "original": 47,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/StructureViewBundle.properties",
+      "original": 16,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/StyledComponentsBundle.properties",
+      "original": 5,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/StylelintBundle.properties",
+      "original": 20,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/SwaggerBundle.properties",
+      "original": 233,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/SyntaxRuntimeBundle.properties",
+      "original": 13,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/TailwindCssBundle.properties",
+      "original": 11,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/TaskApiBundle.properties",
+      "original": 18,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/TaskBundle.properties",
+      "original": 246,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/TerminalBundle.properties",
+      "original": 225,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/TerminalCompletionBundle.properties",
+      "original": 24,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/TerminalDeprecatedMessagesBundle.properties",
+      "original": 1,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/TestRunnerBundle.properties",
+      "original": 48,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/TestngBundle.properties",
+      "original": 107,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/TextMateBundle.properties",
+      "original": 14,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/ThreadGuiBundle.properties",
+      "original": 724,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/ThreadGuiDebugBundle.properties",
+      "original": 30,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/ThreadGuiHtmlBundle.properties",
+      "original": 7,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/ThreadGuiImageBundle.properties",
+      "original": 37,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/ThreadGuiMcpRenderBundle.properties",
+      "original": 6,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/ThreadGuiTerminalBundle.properties",
+      "original": 2,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/ThymeleafBundle.properties",
+      "original": 18,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/TodoBundle.properties",
+      "original": 4,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/TomcatBundle.properties",
+      "original": 47,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/TomlBundle.properties",
+      "original": 9,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/ToolsBundle.properties",
+      "original": 38,
+      "present": 4,
+      "integrity_pass": 4
+    },
+    {
+      "path": "messages/TraceConsentBundle.properties",
+      "original": 24,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/TrialPromotionBundle.properties",
+      "original": 49,
+      "present": 6,
+      "integrity_pass": 6
+    },
+    {
+      "path": "messages/TsLintBundle.properties",
+      "original": 19,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/TypeMigrationBundle.properties",
+      "original": 14,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/TypeScriptCompilerBundle.properties",
+      "original": 3,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/TypoFixingBundle.properties",
+      "original": 1,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/UIBundle.properties",
+      "original": 318,
+      "present": 86,
+      "integrity_pass": 83
+    },
+    {
+      "path": "messages/UiDfaBundle.properties",
+      "original": 37,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/UiDfaJavaBundle.properties",
+      "original": 24,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/UltimateFeaturesBundle.properties",
+      "original": 5,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/UltimatePluginBundle.properties",
+      "original": 2,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/UltimateProfilerBundle.properties",
+      "original": 243,
+      "present": 13,
+      "integrity_pass": 13
+    },
+    {
+      "path": "messages/UmlMavenBundle.properties",
+      "original": 11,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/UpgradeFeedbackMessagesBundle.properties",
+      "original": 23,
+      "present": 1,
+      "integrity_pass": 1
+    },
+    {
+      "path": "messages/UsageViewBundle.properties",
+      "original": 152,
+      "present": 13,
+      "integrity_pass": 13
+    },
+    {
+      "path": "messages/UtilBundle.properties",
+      "original": 31,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/UtilUiBundle.properties",
+      "original": 5,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/VMOptionsBundle.properties",
+      "original": 112,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/VcsBackendSplitBundle.properties",
+      "original": 0,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/VcsBundle.properties",
+      "original": 1248,
+      "present": 157,
+      "integrity_pass": 155
+    },
+    {
+      "path": "messages/VcsFrontendBundle.properties",
+      "original": 5,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/VcsFrontendSplitBundle.properties",
+      "original": 3,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/VcsLogBundle.properties",
+      "original": 303,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/VcsProductivityFeatures.properties",
+      "original": 6,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/ViteBundle.properties",
+      "original": 20,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/VueBundle.properties",
+      "original": 103,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/VueDeprecatedMessagesBundle.properties",
+      "original": 2,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/WDBundle.properties",
+      "original": 801,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/WSLBundle.properties",
+      "original": 3,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/WSUtilsBundle.properties",
+      "original": 7,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/WebBundle.properties",
+      "original": 54,
+      "present": 1,
+      "integrity_pass": 1
+    },
+    {
+      "path": "messages/WebCoreBundle.properties",
+      "original": 10,
+      "present": 2,
+      "integrity_pass": 2
+    },
+    {
+      "path": "messages/WebMavenBundle.properties",
+      "original": 3,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/WebpackBundle.properties",
+      "original": 4,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/WorkspaceModelIdeBundle.properties",
+      "original": 6,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/WorkspaceModelJpsBundle.properties",
+      "original": 2,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/WslSatisfactionFeedbackBundle.properties",
+      "original": 41,
+      "present": 1,
+      "integrity_pass": 1
+    },
+    {
+      "path": "messages/WysiwygBundle.properties",
+      "original": 72,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/XDebuggerBundle.properties",
+      "original": 324,
+      "present": 54,
+      "integrity_pass": 52
+    },
+    {
+      "path": "messages/XDebuggerImplBundle.properties",
+      "original": 32,
+      "present": 6,
+      "integrity_pass": 6
+    },
+    {
+      "path": "messages/XDebuggerUiBundle.properties",
+      "original": 56,
+      "present": 6,
+      "integrity_pass": 6
+    },
+    {
+      "path": "messages/XLogpointBackendBundle.properties",
+      "original": 12,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/XLogpointFrontendBundle.properties",
+      "original": 8,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/XLogpointSharedBundle.properties",
+      "original": 3,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/XPathBundle.properties",
+      "original": 337,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/XmlAnalysisBundle.properties",
+      "original": 73,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/XmlAnalysisImplBundle.properties",
+      "original": 19,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/XmlBeansBundle.properties",
+      "original": 44,
+      "present": 1,
+      "integrity_pass": 1
+    },
+    {
+      "path": "messages/XmlBundle.properties",
+      "original": 125,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/XmlCoreBundle.properties",
+      "original": 25,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/XmlDomBundle.properties",
+      "original": 38,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/XmlDuplicatesBundle.properties",
+      "original": 2,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/XmlDuplicatesDetectionBundle.properties",
+      "original": 4,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/XmlEmmetBundle.properties",
+      "original": 28,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/XmlParserBundle.properties",
+      "original": 27,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/XmlPsiBundle.properties",
+      "original": 37,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/XmlSyntaxBundle.properties",
+      "original": 20,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/XmlUiBundle.properties",
+      "original": 37,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/YAMLBundle.properties",
+      "original": 102,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/YamlHelmBundle.properties",
+      "original": 3,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/YamlSyntaxBundle.properties",
+      "original": 4,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/searchEverywhereFrontendBundle.properties",
+      "original": 6,
+      "present": 1,
+      "integrity_pass": 1
+    },
+    {
+      "path": "messages/searchEverywhereMlBundle.properties",
+      "original": 3,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/searchEverywhereMlCoreBundle.properties",
+      "original": 7,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/searchEverywhereMlTyposBundle.properties",
+      "original": 5,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "org/apache/maven/messages/build.properties",
+      "original": 3,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "org/jetbrains/kotlin/org/apache/maven/messages/build.properties",
+      "original": 5,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "org/openjdk/jmc/common/messages/internal/messages.properties",
+      "original": 102,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "org/openjdk/jmc/flightrecorder/jdk/messages/internal/messages.properties",
+      "original": 462,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "org/openjdk/jmc/flightrecorder/messages/internal/messages.properties",
+      "original": 21,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "org/openjdk/jmc/flightrecorder/stacktrace/messages/internal/messages.properties",
+      "original": 5,
+      "present": 0,
+      "integrity_pass": 0
+    }
+  ]
+}

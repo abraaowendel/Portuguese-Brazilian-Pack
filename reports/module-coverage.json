@@ -1,0 +1,570 @@
+{
+  "DatabaseTools": {
+    "original": 4894,
+    "translated": 0
+  },
+  "Groovy": {
+    "original": 1435,
+    "translated": 452
+  },
+  "JPA": {
+    "original": 328,
+    "translated": 0
+  },
+  "JavaEE": {
+    "original": 1538,
+    "translated": 0
+  },
+  "JavaeeWeb": {
+    "original": 57,
+    "translated": 0
+  },
+  "Kotlin": {
+    "original": 4082,
+    "translated": 691
+  },
+  "Platform": {
+    "original": 18571,
+    "translated": 6057
+  },
+  "Spring": {
+    "original": 664,
+    "translated": 0
+  },
+  "air-plugin": {
+    "original": 6582,
+    "translated": 0
+  },
+  "android-gradle-declarative-lang-ide": {
+    "original": 8,
+    "translated": 0
+  },
+  "angular-plugin": {
+    "original": 412,
+    "translated": 0
+  },
+  "aopCommon": {
+    "original": 57,
+    "translated": 0
+  },
+  "charts-plugin": {
+    "original": 154,
+    "translated": 0
+  },
+  "clouds-docker-gateway": {
+    "original": 180,
+    "translated": 0
+  },
+  "clouds-docker-impl": {
+    "original": 1187,
+    "translated": 0
+  },
+  "clouds-kubernetes": {
+    "original": 1010,
+    "translated": 0
+  },
+  "compose-ide-plugin": {
+    "original": 79,
+    "translated": 0
+  },
+  "configurationScript": {
+    "original": 1,
+    "translated": 0
+  },
+  "copyright": {
+    "original": 85,
+    "translated": 0
+  },
+  "cron": {
+    "original": 8,
+    "translated": 0
+  },
+  "css-plugin": {
+    "original": 403,
+    "translated": 0
+  },
+  "debugger-collections-visualizer": {
+    "original": 3,
+    "translated": 0
+  },
+  "debuggerMcp": {
+    "original": 30,
+    "translated": 0
+  },
+  "dev": {
+    "original": 198,
+    "translated": 4
+  },
+  "dfa-analysis-plugin": {
+    "original": 307,
+    "translated": 0
+  },
+  "eclipse": {
+    "original": 63,
+    "translated": 0
+  },
+  "editorconfig-plugin": {
+    "original": 194,
+    "translated": 0
+  },
+  "featuresTrainer": {
+    "original": 583,
+    "translated": 0
+  },
+  "flyway": {
+    "original": 107,
+    "translated": 0
+  },
+  "fullLine": {
+    "original": 784,
+    "translated": 0
+  },
+  "gateway-plugin": {
+    "original": 379,
+    "translated": 0
+  },
+  "gradle-java-plugin": {
+    "original": 5,
+    "translated": 2
+  },
+  "gradle-plugin": {
+    "original": 483,
+    "translated": 104
+  },
+  "grazie": {
+    "original": 158,
+    "translated": 0
+  },
+  "grid-plugin": {
+    "original": 492,
+    "translated": 0
+  },
+  "groovy-live-templates": {
+    "original": 1,
+    "translated": 0
+  },
+  "hibernate": {
+    "original": 68,
+    "translated": 0
+  },
+  "html-tools": {
+    "original": 42,
+    "translated": 0
+  },
+  "indexing-shared": {
+    "original": 91,
+    "translated": 0
+  },
+  "java": {
+    "original": 11141,
+    "translated": 1999
+  },
+  "java-byteCodeViewer": {
+    "original": 9,
+    "translated": 0
+  },
+  "java-coverage": {
+    "original": 40,
+    "translated": 0
+  },
+  "java-coverageMcp": {
+    "original": 5,
+    "translated": 0
+  },
+  "java-decompiler": {
+    "original": 14,
+    "translated": 0
+  },
+  "java-i18n": {
+    "original": 104,
+    "translated": 0
+  },
+  "javaFX": {
+    "original": 180,
+    "translated": 0
+  },
+  "javaee-app-servers-impl": {
+    "original": 78,
+    "translated": 0
+  },
+  "javaee-appServers-tomcat": {
+    "original": 47,
+    "translated": 0
+  },
+  "javaee-beanValidation": {
+    "original": 32,
+    "translated": 0
+  },
+  "javaee-cdi": {
+    "original": 106,
+    "translated": 0
+  },
+  "javaee-el-core": {
+    "original": 9,
+    "translated": 0
+  },
+  "javaee-extensions": {
+    "original": 0,
+    "translated": 0
+  },
+  "javaee-jakarta-data": {
+    "original": 9,
+    "translated": 0
+  },
+  "javaee-jax-rs": {
+    "original": 32,
+    "translated": 0
+  },
+  "javaee-persistence-impl": {
+    "original": 32,
+    "translated": 0
+  },
+  "javaee-reverseEngineering": {
+    "original": 98,
+    "translated": 0
+  },
+  "javascript-debugger": {
+    "original": 256,
+    "translated": 0
+  },
+  "javascript-eslint": {
+    "original": 46,
+    "translated": 0
+  },
+  "javascript-intentions": {
+    "original": 109,
+    "translated": 0
+  },
+  "javascript-jshint": {
+    "original": 127,
+    "translated": 0
+  },
+  "javascript-plugin": {
+    "original": 3078,
+    "translated": 0
+  },
+  "jcef-plugin": {
+    "original": 32,
+    "translated": 9
+  },
+  "json": {
+    "original": 236,
+    "translated": 0
+  },
+  "jsonpath": {
+    "original": 48,
+    "translated": 0
+  },
+  "junit": {
+    "original": 197,
+    "translated": 0
+  },
+  "karma": {
+    "original": 30,
+    "translated": 0
+  },
+  "ktor": {
+    "original": 149,
+    "translated": 0
+  },
+  "less": {
+    "original": 41,
+    "translated": 0
+  },
+  "liquibase": {
+    "original": 357,
+    "translated": 0
+  },
+  "lombok": {
+    "original": 214,
+    "translated": 0
+  },
+  "lsp-ui-plugin": {
+    "original": 41,
+    "translated": 0
+  },
+  "markdown": {
+    "original": 405,
+    "translated": 0
+  },
+  "maven-plugin": {
+    "original": 820,
+    "translated": 258
+  },
+  "mcpserver-plugin": {
+    "original": 231,
+    "translated": 0
+  },
+  "mermaid": {
+    "original": 104,
+    "translated": 0
+  },
+  "micronaut": {
+    "original": 120,
+    "translated": 0
+  },
+  "microservices-jvm": {
+    "original": 88,
+    "translated": 0
+  },
+  "microservices-plugin": {
+    "original": 59,
+    "translated": 0
+  },
+  "nextjs": {
+    "original": 3,
+    "translated": 0
+  },
+  "nodeJS": {
+    "original": 366,
+    "translated": 0
+  },
+  "packageChecker": {
+    "original": 96,
+    "translated": 0
+  },
+  "performanceTesting": {
+    "original": 124,
+    "translated": 0
+  },
+  "platform-daemon-plugin": {
+    "original": 279,
+    "translated": 0
+  },
+  "platform-execution-serviceView-plugin": {
+    "original": 21,
+    "translated": 8
+  },
+  "platform-images": {
+    "original": 84,
+    "translated": 0
+  },
+  "platform-navbar-plugin": {
+    "original": 28,
+    "translated": 13
+  },
+  "platform-problemView-plugin": {
+    "original": 20,
+    "translated": 6
+  },
+  "platform-ssh-plugin": {
+    "original": 216,
+    "translated": 0
+  },
+  "platform-structuralSearch-plugin": {
+    "original": 293,
+    "translated": 57
+  },
+  "platform-structureView-plugin": {
+    "original": 16,
+    "translated": 6
+  },
+  "platform-tasks-plugin": {
+    "original": 264,
+    "translated": 72
+  },
+  "platform-testRunner-plugin": {
+    "original": 96,
+    "translated": 20
+  },
+  "platform-todo-plugin": {
+    "original": 4,
+    "translated": 2
+  },
+  "platform-vcs-plugin": {
+    "original": 317,
+    "translated": 92
+  },
+  "postcss-plugin": {
+    "original": 39,
+    "translated": 0
+  },
+  "prettierJS": {
+    "original": 52,
+    "translated": 0
+  },
+  "profiler-lineProfiler": {
+    "original": 15,
+    "translated": 0
+  },
+  "properties": {
+    "original": 148,
+    "translated": 0
+  },
+  "qodana": {
+    "original": 539,
+    "translated": 0
+  },
+  "quarkus": {
+    "original": 102,
+    "translated": 0
+  },
+  "react-plugin": {
+    "original": 53,
+    "translated": 0
+  },
+  "remdev-plugin": {
+    "original": 739,
+    "translated": 0
+  },
+  "remote-dev-server": {
+    "original": 0,
+    "translated": 0
+  },
+  "remoteRun": {
+    "original": 189,
+    "translated": 0
+  },
+  "restClient": {
+    "original": 761,
+    "translated": 0
+  },
+  "sass-plugin": {
+    "original": 82,
+    "translated": 0
+  },
+  "searchEverywhereMl": {
+    "original": 15,
+    "translated": 0
+  },
+  "settingsSync": {
+    "original": 39,
+    "translated": 0
+  },
+  "sh-plugin": {
+    "original": 482,
+    "translated": 0
+  },
+  "spring-boot-cloud": {
+    "original": 32,
+    "translated": 0
+  },
+  "spring-boot-initializr": {
+    "original": 8,
+    "translated": 0
+  },
+  "spring-boot-plugin": {
+    "original": 310,
+    "translated": 0
+  },
+  "spring-data-plugin": {
+    "original": 73,
+    "translated": 0
+  },
+  "spring-messaging": {
+    "original": 4,
+    "translated": 0
+  },
+  "spring-modulith": {
+    "original": 25,
+    "translated": 0
+  },
+  "spring-mvc-plugin": {
+    "original": 138,
+    "translated": 0
+  },
+  "spring-security": {
+    "original": 47,
+    "translated": 0
+  },
+  "station-plugin": {
+    "original": 62,
+    "translated": 0
+  },
+  "styled-components": {
+    "original": 5,
+    "translated": 0
+  },
+  "stylelint": {
+    "original": 20,
+    "translated": 0
+  },
+  "swagger": {
+    "original": 233,
+    "translated": 0
+  },
+  "tailwindcss": {
+    "original": 11,
+    "translated": 0
+  },
+  "terminal": {
+    "original": 226,
+    "translated": 0
+  },
+  "testng": {
+    "original": 107,
+    "translated": 0
+  },
+  "textmate-plugin": {
+    "original": 14,
+    "translated": 0
+  },
+  "thymeleaf-plugin": {
+    "original": 18,
+    "translated": 0
+  },
+  "toml": {
+    "original": 9,
+    "translated": 0
+  },
+  "tslint": {
+    "original": 19,
+    "translated": 0
+  },
+  "ultimate-plugin": {
+    "original": 2,
+    "translated": 0
+  },
+  "uml": {
+    "original": 517,
+    "translated": 0
+  },
+  "vcs-git": {
+    "original": 1904,
+    "translated": 459
+  },
+  "vcs-git-commit-modal": {
+    "original": 2,
+    "translated": 0
+  },
+  "vcs-github": {
+    "original": 452,
+    "translated": 0
+  },
+  "vcs-gitlab": {
+    "original": 265,
+    "translated": 0
+  },
+  "vitejs": {
+    "original": 20,
+    "translated": 0
+  },
+  "vuejs-plugin": {
+    "original": 105,
+    "translated": 0
+  },
+  "webDeployment": {
+    "original": 801,
+    "translated": 0
+  },
+  "webpack": {
+    "original": 4,
+    "translated": 0
+  },
+  "xml-plugin": {
+    "original": 564,
+    "translated": 0
+  },
+  "xml-refactoring": {
+    "original": 158,
+    "translated": 0
+  },
+  "xpath": {
+    "original": 337,
+    "translated": 0
+  },
+  "yaml": {
+    "original": 109,
+    "translated": 0
+  }
+}

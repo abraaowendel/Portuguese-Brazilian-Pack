@@ -1,0 +1,29 @@
+Portuguese Brazilian Pack is a free, independent Brazilian Portuguese language pack.
+Publisher: Abraao Wendel <abraaowendel@protonmail.com>.
+Copyright (c) 2026 Abraao Wendel (original project code, documentation and artwork).
+It is not affiliated with or endorsed by JetBrains.
+
+New tooling and documentation: MIT (see LICENSE).
+Original PT-BR speech-bubble SVG artwork and its rendered previews: MIT.
+English source resources and derived Portuguese resources: Apache License 2.0
+(see licenses/Apache-2.0.txt and upstream/NOTICE.txt).
+This software includes resources from IntelliJ IDEA.
+Copyright (C) JetBrains s.r.o. and contributors.
+https://www.jetbrains.com/idea/
+
+Portuguese resources are modified/translated versions, reviewed by AI in 2026.
+No human review or runtime certification is claimed. The 0.4.0 artifact lacked
+a license; it is excluded from this source distribution. Short legacy phrases
+were reassessed and corrected against independently verified public originals;
+this notice does not relicense the original 0.4.0 archive.
+
+upstream/lock.json pins the public commit, source paths, URLs and SHA-256 hashes.
+upstream/LICENSE.txt contains upstream open-source BUILD terms; it is preserved
+for transparency and is not represented as the Apache license text.
+No commercial JetBrains bundles or third-party language packs are redistributed.
+IntelliJ IDEA and JetBrains are trademarks of JetBrains s.r.o.
+
+Gradle Wrapper scripts and JAR: Copyright Gradle, Inc. and contributors.
+Licensed under Apache License 2.0; official distribution and wrapper checksums
+are recorded in gradle/wrapper/gradle-wrapper.properties and
+reports/gradle-wrapper.json. Source: https://github.com/gradle/gradle/tree/v9.2.1

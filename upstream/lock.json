@@ -1,0 +1,930 @@
+{
+  "commit": "4fcd028215e968194411c34e105d80e0d3361b73",
+  "resources": [
+    {
+      "path": "java/codeserver/highlighting/resources/messages/JavaCompilationErrorBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/java/codeserver/highlighting/resources/messages/JavaCompilationErrorBundle.properties",
+      "sha256": "5d97790b512ec68d79402c67ed9860ffc015f596defc9f183ebe7ef83a82ef1a"
+    },
+    {
+      "path": "java/compiler/openapi/resources/messages/JavaCompilerBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/java/compiler/openapi/resources/messages/JavaCompilerBundle.properties",
+      "sha256": "8d19ca1824b9b92c0ecaa162b55fc672ebece24a62baa05ab167c9060ed9a7a5"
+    },
+    {
+      "path": "java/debugger/frontend/resources/messages/JavaDebuggerImplFrontendBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/java/debugger/frontend/resources/messages/JavaDebuggerImplFrontendBundle.properties",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "java/debugger/impl/resources/messages/KotlinDebuggerFeedbackSurveyBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/java/debugger/impl/resources/messages/KotlinDebuggerFeedbackSurveyBundle.properties",
+      "sha256": "80c794f971dab6c60e65f3c8a82985d84918277c2247215fe0eaa1ee83232ea7"
+    },
+    {
+      "path": "java/debugger/openapi/resources/messages/JavaDebuggerBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/java/debugger/openapi/resources/messages/JavaDebuggerBundle.properties",
+      "sha256": "2895e22cdd291767eafbd7959f030eeff3c65eeb9b2baf94d79f5373ef615f77"
+    },
+    {
+      "path": "java/debugger/shared/resources/messages/JavaDebuggerSharedBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/java/debugger/shared/resources/messages/JavaDebuggerSharedBundle.properties",
+      "sha256": "0652b0b0a014682b9d7bbf39c767a7fe123334d09045b47baef331bf1335e465"
+    },
+    {
+      "path": "java/execution/impl/resources/messages/VMOptionsBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/java/execution/impl/resources/messages/VMOptionsBundle.properties",
+      "sha256": "407a5bfe83178a43a772c0e5daa169c13ec85cae22302269ec42ca117e89e87f"
+    },
+    {
+      "path": "java/idea-ui/resources/messages/JavaStartersBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/java/idea-ui/resources/messages/JavaStartersBundle.properties",
+      "sha256": "15384243dd3bbd20eeb3d46564bcd2775b136d0122c254fb9cc6a73c25e71185"
+    },
+    {
+      "path": "java/idea-ui/resources/messages/JavaUiBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/java/idea-ui/resources/messages/JavaUiBundle.properties",
+      "sha256": "445eea729b3c6a1ffc71af044b8f37a30c7221da9aa47be41fce862e9f51ec58"
+    },
+    {
+      "path": "java/java-analysis-api/resources/messages/JavaAnalysisBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/java/java-analysis-api/resources/messages/JavaAnalysisBundle.properties",
+      "sha256": "b9ce34aaec74203ac70149b66ea117a396eb131123a25fa1ea5ffbf4f22a87f2"
+    },
+    {
+      "path": "java/java-analysis-impl/resources/messages/InspectionGadgetsBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/java/java-analysis-impl/resources/messages/InspectionGadgetsBundle.properties",
+      "sha256": "e72075d61aab41352a6d88aaa8576c8243c5abcf33ee458733263d10051790ea"
+    },
+    {
+      "path": "java/java-analysis-impl/resources/messages/MicroservicesJvmUrlBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/java/java-analysis-impl/resources/messages/MicroservicesJvmUrlBundle.properties",
+      "sha256": "b9598741d22c394bad7ac4bebb3b123cb9b9ba99dfe04820a7f84f648208b4e6"
+    },
+    {
+      "path": "java/java-analysis-impl/resources/messages/QuickFixBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/java/java-analysis-impl/resources/messages/QuickFixBundle.properties",
+      "sha256": "84e885c91b4084ba386cdd278b2a822e170e87ebf3ca0eb95b10d1e270421432"
+    },
+    {
+      "path": "java/java-features-trainer/resources/messages/JavaLessonsBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/java/java-features-trainer/resources/messages/JavaLessonsBundle.properties",
+      "sha256": "96f671c79deaa50eae98afcebfe3e9bba64c4c4fed8301d349d437527ee48c59"
+    },
+    {
+      "path": "java/java-frontback-impl/resource/messages/JavaFrontbackBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/java/java-frontback-impl/resource/messages/JavaFrontbackBundle.properties",
+      "sha256": "c20ab7be12c7ef19f391baca44807845121b3b3d8cf0fec2703340c8098ec716"
+    },
+    {
+      "path": "java/java-frontback-psi-api/resources/messages/JavaOptionBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/java/java-frontback-psi-api/resources/messages/JavaOptionBundle.properties",
+      "sha256": "bc42b529d60c9a33688fdc90e3ee88cae389d29040aebe3f7013998ac4e09876"
+    },
+    {
+      "path": "java/java-frontback-psi-api/resources/messages/JavaPsiBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/java/java-frontback-psi-api/resources/messages/JavaPsiBundle.properties",
+      "sha256": "d722f1b261c1884650c5bcea6c02a74f6d9de709d782b10cc19ffdff983b2d82"
+    },
+    {
+      "path": "java/java-impl/resources/messages/IntentionPowerPackBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/java/java-impl/resources/messages/IntentionPowerPackBundle.properties",
+      "sha256": "826b2857b8fc74a1c2064fa762a927520b630754a890854e953fb9bdecfaffbc"
+    },
+    {
+      "path": "java/java-impl/resources/messages/RefactorJBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/java/java-impl/resources/messages/RefactorJBundle.properties",
+      "sha256": "53998f0dde6e3ddf56cd7184752b1a03a3877633df4fd250d85d445b9a13507e"
+    },
+    {
+      "path": "java/java-indexing-api/resources/messages/JavaIndexingBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/java/java-indexing-api/resources/messages/JavaIndexingBundle.properties",
+      "sha256": "851ddd7294e1e1881371cccdc4d0080d66dadeb870b6c4c54d7383758b1569a3"
+    },
+    {
+      "path": "java/java-psi-impl/resources/messages/JavaErrorBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/java/java-psi-impl/resources/messages/JavaErrorBundle.properties",
+      "sha256": "3874d7a63b6f3923181e95598ba725a49437142aade1954812b36c04bdafb086"
+    },
+    {
+      "path": "java/java-runtime/resources/messages/RuntimeBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/java/java-runtime/resources/messages/RuntimeBundle.properties",
+      "sha256": "2d94f6f9bf449b63e04f65a3ebf43091130808d036dca27a3e2e1b0e99e3c8f0"
+    },
+    {
+      "path": "java/java-structure-view/resources/messages/JavaStructureViewBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/java/java-structure-view/resources/messages/JavaStructureViewBundle.properties",
+      "sha256": "f55f6723dcfee1406e1487e606ac278c05e5dfc3218957a52ab8542f6ca7e58e"
+    },
+    {
+      "path": "java/java-syntax/resources/messages/JavaSyntaxBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/java/java-syntax/resources/messages/JavaSyntaxBundle.properties",
+      "sha256": "a34ebacf38f94602199dd6f323d4a6b385621b84ea464daa2c55e63a6b5ffd6d"
+    },
+    {
+      "path": "java/manifest/resources/messages/ManifestBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/java/manifest/resources/messages/ManifestBundle.properties",
+      "sha256": "f9564594952bd394298e4e94f496b3a9eed3151a54ef81f53737ea8ad051cc42"
+    },
+    {
+      "path": "java/openapi/resources/messages/JavaBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/java/openapi/resources/messages/JavaBundle.properties",
+      "sha256": "f6cb0ea2cab275ccd26fe0ffca3d2e014460c6f2764e14e91453eb36ee4e09f4"
+    },
+    {
+      "path": "java/openapi/resources/messages/JavaRefactoringBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/java/openapi/resources/messages/JavaRefactoringBundle.properties",
+      "sha256": "9e43fe0c0828662da9a6ef0d70a4dc4132cbf02404a1fa8b23f1533fd3e80988"
+    },
+    {
+      "path": "java/plugin/resources/messages/JavaPluginBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/java/plugin/resources/messages/JavaPluginBundle.properties",
+      "sha256": "30c395950b6b8d85ef6c0caea5ae367f6f37ada0574e61e14e199a261b370214"
+    },
+    {
+      "path": "java/terminal/shared/resources/messages/JavaTerminalBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/java/terminal/shared/resources/messages/JavaTerminalBundle.properties",
+      "sha256": "f104e6b793dcb1289399cbc8fee2cfc2e25dbd3a77965a8547dd233ba771fbdd"
+    },
+    {
+      "path": "java/typeMigration/resources/messages/TypeMigrationBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/java/typeMigration/resources/messages/TypeMigrationBundle.properties",
+      "sha256": "e1f8bed04b5490bcde387b78320e7b61ebb049c85ece00fcee90b2eef199697c"
+    },
+    {
+      "path": "platform/analysis-api/resources/messages/AnalysisBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/platform/analysis-api/resources/messages/AnalysisBundle.properties",
+      "sha256": "5834700b7cd04b68a0f81eebeeda8cd196ec2cae954fb19be5f2352507a8fc60"
+    },
+    {
+      "path": "platform/analysis-api/resources/messages/CommonQuickFixBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/platform/analysis-api/resources/messages/CommonQuickFixBundle.properties",
+      "sha256": "cef42678d91c135d5cb4882998097f24cce25d077a121837f74a4130b5e0be81"
+    },
+    {
+      "path": "platform/analysis-api/resources/messages/InspectionsBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/platform/analysis-api/resources/messages/InspectionsBundle.properties",
+      "sha256": "1214fe5f836011f56c053860796f13f9bdeab783133b628f030ef5da7d344e97"
+    },
+    {
+      "path": "platform/analysis-api/resources/messages/InspectionsDeprecatedMessagesBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/platform/analysis-api/resources/messages/InspectionsDeprecatedMessagesBundle.properties",
+      "sha256": "5a864ab47c9c85549dd108f2cfe8c88d61acb0ec443eda23386cea6603654f37"
+    },
+    {
+      "path": "platform/analysis-impl/resources/messages/FindBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/platform/analysis-impl/resources/messages/FindBundle.properties",
+      "sha256": "a632693b6539bbcd6e514d1d973a7f543911c1008185d26a4a042ab6e2b8163f"
+    },
+    {
+      "path": "platform/buildView/resources/messages/BuildBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/platform/buildView/resources/messages/BuildBundle.properties",
+      "sha256": "e50a965a8ddfa45744582309bfe02ca1bf094853a80913317d2861b1a773c240"
+    },
+    {
+      "path": "platform/built-in-server-api/resources/messages/BuiltInServerBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/platform/built-in-server-api/resources/messages/BuiltInServerBundle.properties",
+      "sha256": "7af8c898bbd0a3c2de70ce6546056551cad6b61075b6adb2f0e5ece817a689f6"
+    },
+    {
+      "path": "platform/code-style-api/resources/messages/CodeStyleBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/platform/code-style-api/resources/messages/CodeStyleBundle.properties",
+      "sha256": "5d6906d93e54c678c5d40c0fa1aecc8ac263b7b04bf6b47557afb30c4ca751f0"
+    },
+    {
+      "path": "platform/collaboration-tools/shared/resources/messages/CollaborationToolsBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/platform/collaboration-tools/shared/resources/messages/CollaborationToolsBundle.properties",
+      "sha256": "b9359be1b1daba3259f997028a846126141342690ac0b8ce382051605d58a278"
+    },
+    {
+      "path": "platform/configuration-store-impl/resources/messages/ConfigurationStoreBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/platform/configuration-store-impl/resources/messages/ConfigurationStoreBundle.properties",
+      "sha256": "e77c59c5e1e3e08906cf24c3fda2131ee41ce56dc1b45b5c71d6f3e50759a222"
+    },
+    {
+      "path": "platform/consoleView/resources/messages/ConsoleViewBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/platform/consoleView/resources/messages/ConsoleViewBundle.properties",
+      "sha256": "1c996a1284c0b74252fb1ca73bd1269bf5c01ea0bf819a0c6e2038f358efb1cf"
+    },
+    {
+      "path": "platform/core-api/resources/messages/CoreBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/platform/core-api/resources/messages/CoreBundle.properties",
+      "sha256": "8f7f239af756ef315fc9f721271b8778ac1095d80992e43642672b52c04c9dc3"
+    },
+    {
+      "path": "platform/core-api/resources/messages/CoreDeprecatedMessagesBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/platform/core-api/resources/messages/CoreDeprecatedMessagesBundle.properties",
+      "sha256": "19ce1360bc14a816593bf801c85d1135757f24bbeb24e4da771e2b07a2e1a481"
+    },
+    {
+      "path": "platform/credential-store-impl/resources/messages/CredentialStoreBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/platform/credential-store-impl/resources/messages/CredentialStoreBundle.properties",
+      "sha256": "f98e79c80e639290a0913de61a8e0008fdd6facb2901e802b3a2e3341d1cacab"
+    },
+    {
+      "path": "platform/diff-api/resources/messages/DiffBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/platform/diff-api/resources/messages/DiffBundle.properties",
+      "sha256": "4015ec0565df7990f14a99c5f98b2634e471e894110278cef3fa9bc9a86969bd"
+    },
+    {
+      "path": "platform/duplicates-analysis/resources/messages/DupLocatorBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/platform/duplicates-analysis/resources/messages/DupLocatorBundle.properties",
+      "sha256": "af0f7abc9ad64bc5f887823a6cf949f741a7b1656d37c2790bdfb86309e738f2"
+    },
+    {
+      "path": "platform/dvcs-api/resources/messages/VcsProductivityFeatures.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/platform/dvcs-api/resources/messages/VcsProductivityFeatures.properties",
+      "sha256": "b32a53b6e48d76d096787724fbabec22c8e67f1f0be94bd9c05f0383609266ee"
+    },
+    {
+      "path": "platform/dvcs-impl/shared/resources/messages/DvcsBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/platform/dvcs-impl/shared/resources/messages/DvcsBundle.properties",
+      "sha256": "6b7e4c0e29943f57a358c950a1c1b7bbbfa2b9f633a09a169ae4c11ae04bdff4"
+    },
+    {
+      "path": "platform/editor-ui-api/resources/messages/PlatformEditorBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/platform/editor-ui-api/resources/messages/PlatformEditorBundle.properties",
+      "sha256": "b0fb9cabf1e0db404e386d5b7c59b28e8e044085705ded34de400aef4ebf0564"
+    },
+    {
+      "path": "platform/execution-impl/resources/messages/ToolsBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/platform/execution-impl/resources/messages/ToolsBundle.properties",
+      "sha256": "146f0df10641f79247072bfb491ebe9ecdf2d7e9b1966228cd794263c1a376eb"
+    },
+    {
+      "path": "platform/execution-process-elevation/resources/messages/ElevationBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/platform/execution-process-elevation/resources/messages/ElevationBundle.properties",
+      "sha256": "e062c606156b076e0fcab16025363041a979c9c4c9337c03bd60836272205dec"
+    },
+    {
+      "path": "platform/execution/resources/messages/ExecutionBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/platform/execution/resources/messages/ExecutionBundle.properties",
+      "sha256": "0fb81b71f9724fcf21f6522b46767a612326ac58792049215413c3e6f63b9a11"
+    },
+    {
+      "path": "platform/external-process-auth-helper/resources/messages/ExternalProcessAuthHelperBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/platform/external-process-auth-helper/resources/messages/ExternalProcessAuthHelperBundle.properties",
+      "sha256": "d0abff4bbf8e3dd4ce1a462ae308938a78c4e7b5d70cc1153b3c8b7a8ba46bf0"
+    },
+    {
+      "path": "platform/external-system-api/dependency-updater/resources/messages/DependencyUpdaterBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/platform/external-system-api/dependency-updater/resources/messages/DependencyUpdaterBundle.properties",
+      "sha256": "b881f0308f671a386bbff634463996bb3685d6901fe185e5529ed2baa0916962"
+    },
+    {
+      "path": "platform/external-system-api/resources/messages/ExternalSystemBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/platform/external-system-api/resources/messages/ExternalSystemBundle.properties",
+      "sha256": "493c32e3a96ad552e985f58c3bf7699bd3b7276adb4d7a8c4fc8ee45d66cb2f6"
+    },
+    {
+      "path": "platform/feedback/resources/messages/CommonFeedbackMessagesBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/platform/feedback/resources/messages/CommonFeedbackMessagesBundle.properties",
+      "sha256": "b82423197a4ae01c0e5c2d704aaaaecd648e7eebbeeb6ce9bddcd681ccfd295f"
+    },
+    {
+      "path": "platform/feedback/resources/messages/CsatFeedbackMessagesBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/platform/feedback/resources/messages/CsatFeedbackMessagesBundle.properties",
+      "sha256": "1a4c861799fe2421b41e09ce4ebe21320062a8978273370fcdb2ed0139e36ba7"
+    },
+    {
+      "path": "platform/feedback/resources/messages/DemoFeedbackMessagesBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/platform/feedback/resources/messages/DemoFeedbackMessagesBundle.properties",
+      "sha256": "f1b31ae344badc47882fd5c1af5acd8245b5e755f1f29537b0c2cd7541af04ce"
+    },
+    {
+      "path": "platform/feedback/resources/messages/EAPFeedbackMessagesBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/platform/feedback/resources/messages/EAPFeedbackMessagesBundle.properties",
+      "sha256": "bba0842cdfdb05a1fac5ce14a6355e9e983ff281e47c4eac7cc1218beb0bd9e4"
+    },
+    {
+      "path": "platform/feedback/resources/messages/EvaluationFeedbackMessagesBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/platform/feedback/resources/messages/EvaluationFeedbackMessagesBundle.properties",
+      "sha256": "b033c05efb52ccb819bae539e70abcd502c64fa4e0e7b9316f01d14d27a02527"
+    },
+    {
+      "path": "platform/feedback/resources/messages/GeneralFeedbackMessagesBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/platform/feedback/resources/messages/GeneralFeedbackMessagesBundle.properties",
+      "sha256": "dece81140576e4d2231a3ea124f83faf280615f6bccd8c4998c23880ee283ee0"
+    },
+    {
+      "path": "platform/feedback/resources/messages/LocalizationFeedbackMessagesBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/platform/feedback/resources/messages/LocalizationFeedbackMessagesBundle.properties",
+      "sha256": "f97ce1441a9b4761d12962b88d6fb63f7674c0c5e6e6bb0513985d1be662b600"
+    },
+    {
+      "path": "platform/feedback/resources/messages/PluginPageFeedbackMessagesBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/platform/feedback/resources/messages/PluginPageFeedbackMessagesBundle.properties",
+      "sha256": "1a1375416be08dcc30e77024d4591303fb3ccb34fbf96482b9e943e172532513"
+    },
+    {
+      "path": "platform/feedback/resources/messages/UpgradeFeedbackMessagesBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/platform/feedback/resources/messages/UpgradeFeedbackMessagesBundle.properties",
+      "sha256": "12e7008719084e20ea887301baa495469deb28257080f1c9f9f48f38f9c64af5"
+    },
+    {
+      "path": "platform/feedback/resources/messages/WslSatisfactionFeedbackBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/platform/feedback/resources/messages/WslSatisfactionFeedbackBundle.properties",
+      "sha256": "41f7f4bbe9938d656ba7cabe41e6181f7509cc1a3f84e6285d1af40ad4b38cbb"
+    },
+    {
+      "path": "platform/ide-core/resources/messages/ApplicationBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/platform/ide-core/resources/messages/ApplicationBundle.properties",
+      "sha256": "4afe2e7a9f7da0d4d057e1ab20ecef785288db46b0b649534e20a33099a786f3"
+    },
+    {
+      "path": "platform/ide-core/resources/messages/CommonBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/platform/ide-core/resources/messages/CommonBundle.properties",
+      "sha256": "7caeba606e42e79cd9a89381169b12e7b4b91e0d4e8c40013715ee3e0e152b02"
+    },
+    {
+      "path": "platform/ide-core/resources/messages/IdeCoreBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/platform/ide-core/resources/messages/IdeCoreBundle.properties",
+      "sha256": "26877c269024b11c064380e565b10bdde6ed2933f5807410caf41e90a7c29121"
+    },
+    {
+      "path": "platform/ide-core/resources/messages/IdeDeprecatedMessagesBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/platform/ide-core/resources/messages/IdeDeprecatedMessagesBundle.properties",
+      "sha256": "d30dff7e8008b4bbb8f0cf38aa1299fdc2f8ffb1d30bd82e4726b22ae8fdbe3f"
+    },
+    {
+      "path": "platform/ide-core/resources/messages/OptionsBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/platform/ide-core/resources/messages/OptionsBundle.properties",
+      "sha256": "07fe7ad67d1b07cbc6405854bf7e240157390899f2737c98be8a195b8ca89a27"
+    },
+    {
+      "path": "platform/ide-core/resources/messages/ProjectBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/platform/ide-core/resources/messages/ProjectBundle.properties",
+      "sha256": "e9f55d94860155a4cc937228fc4fda1d9e9ef1857ae18973f2ae59ed7b27f15e"
+    },
+    {
+      "path": "platform/ijent/ui/resources/messages/IjentImplBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/platform/ijent/ui/resources/messages/IjentImplBundle.properties",
+      "sha256": "a0995da2843973bce73bec3e46c7e047602e65394a9676c5cc01fbffa3eb7d8a"
+    },
+    {
+      "path": "platform/indexing-api/resources/messages/IndexingBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/platform/indexing-api/resources/messages/IndexingBundle.properties",
+      "sha256": "ea1b76691eb1c21507650d02160c0ccfb2e527e0f921aa10b55ea9450449499b"
+    },
+    {
+      "path": "platform/indexing-impl/backend/resources/messages/IndexingBackendBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/platform/indexing-impl/backend/resources/messages/IndexingBackendBundle.properties",
+      "sha256": "d1a25d76b300dab611db4e70d27732d766a4440c2b133c99f5a3eb6de5e7d253"
+    },
+    {
+      "path": "platform/inline-completion/shared/resources/messages/InlineCompletionBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/platform/inline-completion/shared/resources/messages/InlineCompletionBundle.properties",
+      "sha256": "44c73e40a16530003fe439650087f5274b9d07f232bf860bc3f6b6e22bd900a2"
+    },
+    {
+      "path": "platform/jewel/int-ui/int-ui-standalone/src/main/resources/messages/JewelIntUIBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/platform/jewel/int-ui/int-ui-standalone/src/main/resources/messages/JewelIntUIBundle.properties",
+      "sha256": "46286bc323a98cdbe452b065528cc542601825694c1720904a65a168ab11628a"
+    },
+    {
+      "path": "platform/lang-api/resources/messages/BookmarkBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/platform/lang-api/resources/messages/BookmarkBundle.properties",
+      "sha256": "c590d96c8265180728dff029bb188fc5d5fc3173388b647ece787d0a7296d0bd"
+    },
+    {
+      "path": "platform/lang-api/resources/messages/CodeInsightBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/platform/lang-api/resources/messages/CodeInsightBundle.properties",
+      "sha256": "9de17734df0ee2d1eb1df79cd2e94c29b396ac2cfbdaf93921c47025b5fb8565"
+    },
+    {
+      "path": "platform/lang-api/resources/messages/DaemonBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/platform/lang-api/resources/messages/DaemonBundle.properties",
+      "sha256": "79913055f0ec74b29fbe97580d0c29c71ca01f8db2fef29bab5bd4faf0c5b92b"
+    },
+    {
+      "path": "platform/lang-api/resources/messages/LangBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/platform/lang-api/resources/messages/LangBundle.properties",
+      "sha256": "b608c5a226a2f148150c8036f5be083c0ba9ff40a08ca61305c60be5fbbe56d2"
+    },
+    {
+      "path": "platform/lang-api/resources/messages/MicroservicesBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/platform/lang-api/resources/messages/MicroservicesBundle.properties",
+      "sha256": "b58988887087235c8a4f589b60f71f438584a76645b2877fe7985d945077e6d0"
+    },
+    {
+      "path": "platform/lang-api/resources/messages/TypoFixingBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/platform/lang-api/resources/messages/TypoFixingBundle.properties",
+      "sha256": "6d7541bf299bfc6d58c9d90116745b1c3187a881512686b0f2ef2d06122683b5"
+    },
+    {
+      "path": "platform/lang-core/resources/messages/LangCoreBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/platform/lang-core/resources/messages/LangCoreBundle.properties",
+      "sha256": "85f6f9b57467b542c51cf0c6077344f91f0c49b7b6c7e320cf75c1f7c6072b91"
+    },
+    {
+      "path": "platform/lang-impl/resources/messages/CodeVisionBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/platform/lang-impl/resources/messages/CodeVisionBundle.properties",
+      "sha256": "d4d626c47e5ce57231e015671217627c01b625dfdb7c6fdf70858db259a1d146"
+    },
+    {
+      "path": "platform/lang-impl/resources/messages/CompletionBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/platform/lang-impl/resources/messages/CompletionBundle.properties",
+      "sha256": "e39519010c91088e97d326c0778a1b445cb8f318aa998e22ef8ea8ea452792bb"
+    },
+    {
+      "path": "platform/lsp/resources/messages/LspBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/platform/lsp/resources/messages/LspBundle.properties",
+      "sha256": "5e7af76a23dbf1e04b5548b468459e173fe24cf51f55d0480d7c671bed8a9513"
+    },
+    {
+      "path": "platform/lvcs-impl/resources/messages/LocalHistoryBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/platform/lvcs-impl/resources/messages/LocalHistoryBundle.properties",
+      "sha256": "542ba718f19d96b5976134d40d49d689f6098128108a99d1936a5151de683b4d"
+    },
+    {
+      "path": "platform/macro/resources/messages/MacroBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/platform/macro/resources/messages/MacroBundle.properties",
+      "sha256": "b9d818e95e01995fc9afaa92b47c13abf8b2b814ed3f2393df21b9fc8f19db4a"
+    },
+    {
+      "path": "platform/navbar/frontend/resources/messages/NavBarFrontendBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/platform/navbar/frontend/resources/messages/NavBarFrontendBundle.properties",
+      "sha256": "83691357295bd9db9f787266706dc23ed879c2b95092ba5ec0a71bbbfbb9c039"
+    },
+    {
+      "path": "platform/new-ui-onboarding/resources/messages/NewUiOnboardingBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/platform/new-ui-onboarding/resources/messages/NewUiOnboardingBundle.properties",
+      "sha256": "47850073112dd1f915b2e62e7a3b87b0e525a743b19ff96684eefdf56361d331"
+    },
+    {
+      "path": "platform/new-users-onboarding/resources/messages/NewUsersOnboardingBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/platform/new-users-onboarding/resources/messages/NewUsersOnboardingBundle.properties",
+      "sha256": "53476acd14044fbc729d4179f346771bf72b1190047e97da2cb79c8ccce3e50c"
+    },
+    {
+      "path": "platform/non-modal-welcome-screen/resources/messages/NonModalWelcomeScreenBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/platform/non-modal-welcome-screen/resources/messages/NonModalWelcomeScreenBundle.properties",
+      "sha256": "d20ceb91bd52fe3ed8cf47a7136577d047b46612e538e4f0c8c5eb3659c712b6"
+    },
+    {
+      "path": "platform/platform-api/resources/messages/EditorBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/platform/platform-api/resources/messages/EditorBundle.properties",
+      "sha256": "a05f41a9f5e2fd935de25fe51baa00c9435e24d6f17cd6e2f235ddfeebb7f8e6"
+    },
+    {
+      "path": "platform/platform-api/resources/messages/FeatureStatisticsBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/platform/platform-api/resources/messages/FeatureStatisticsBundle.properties",
+      "sha256": "2e5b8158f11bf60f9cfc35178de6beee2baf61f0bfb359c1e34b8b7b2704ce67"
+    },
+    {
+      "path": "platform/platform-api/resources/messages/IdeBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/platform/platform-api/resources/messages/IdeBundle.properties",
+      "sha256": "88dcfa7304717b1d7abc1933ad591ccee7d64280c41cbb1d3b9a081168c2e795"
+    },
+    {
+      "path": "platform/platform-api/resources/messages/KeyMapBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/platform/platform-api/resources/messages/KeyMapBundle.properties",
+      "sha256": "a30059fcfc10e0872dac4f56def787883d7f5dffad6812197cdba425fb688d0b"
+    },
+    {
+      "path": "platform/platform-api/resources/messages/LanguageAndRegionBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/platform/platform-api/resources/messages/LanguageAndRegionBundle.properties",
+      "sha256": "9dfdc226cc7b8d54e7098da2cb66e30fb58888cbc8b7b9ea8354160ea11c32bd"
+    },
+    {
+      "path": "platform/platform-api/resources/messages/ProjectConceptBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/platform/platform-api/resources/messages/ProjectConceptBundle.properties",
+      "sha256": "6ff3baee4cac0a70466dffecd515ae32ff40ae87ea1a44af3f877933ba54798a"
+    },
+    {
+      "path": "platform/platform-api/resources/messages/UIBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/platform/platform-api/resources/messages/UIBundle.properties",
+      "sha256": "6ad85cec33785cbdc06925ab3595557f4803e494305000f74f4d5c8373c18d71"
+    },
+    {
+      "path": "platform/platform-impl/internal/resources/messages/PlatformInternalBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/platform/platform-impl/internal/resources/messages/PlatformInternalBundle.properties",
+      "sha256": "43ba7a9e990857ce0201a8d2d3a3393984022e7621f5c7e30e92df3d6af0cdcc"
+    },
+    {
+      "path": "platform/platform-impl/learn-ide/resources/messages/JetBrainsAcademyWelcomeScreenBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/platform/platform-impl/learn-ide/resources/messages/JetBrainsAcademyWelcomeScreenBundle.properties",
+      "sha256": "18351ea4ad6219e90978c72aea9f0c1602d2954fb84c3862633bc304b35d509e"
+    },
+    {
+      "path": "platform/platform-impl/registry-ui/resources/messages/RegistryUiBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/platform/platform-impl/registry-ui/resources/messages/RegistryUiBundle.properties",
+      "sha256": "aa93c7797b7c3bcf7c0a7489fccf5b15a0c0f0420e73ba0d4d04bfbb4096ed3b"
+    },
+    {
+      "path": "platform/platform-impl/resources/messages/AgreementsBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/platform/platform-impl/resources/messages/AgreementsBundle.properties",
+      "sha256": "32f72de64c7da5c64bae40a59da438b5528a4e6c6c3963d6cc48bb1a135c10aa"
+    },
+    {
+      "path": "platform/platform-impl/resources/messages/AgreementsBundle_ja.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/platform/platform-impl/resources/messages/AgreementsBundle_ja.properties",
+      "sha256": "86d49b7bec84ac84238d63b75c59763a82bddd1021bbe7b4fcf1c35b95557997"
+    },
+    {
+      "path": "platform/platform-impl/resources/messages/AgreementsBundle_ko.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/platform/platform-impl/resources/messages/AgreementsBundle_ko.properties",
+      "sha256": "e187ff966b0bdd10ede1c719085d3415d6d3082e50981c7cc51ec9aa9347b74d"
+    },
+    {
+      "path": "platform/platform-impl/resources/messages/AgreementsBundle_zh_CN.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/platform/platform-impl/resources/messages/AgreementsBundle_zh_CN.properties",
+      "sha256": "49b55006452c4d719ef62356f64ead67e262826eb447ec5a81730c4df1485adf"
+    },
+    {
+      "path": "platform/platform-impl/resources/messages/DiagnosticBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/platform/platform-impl/resources/messages/DiagnosticBundle.properties",
+      "sha256": "6deca8ced212d926f1e73c637100582bb9cdf5524fb354c44cfe43eb4f8c87d0"
+    },
+    {
+      "path": "platform/platform-impl/resources/messages/FeaturePromoBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/platform/platform-impl/resources/messages/FeaturePromoBundle.properties",
+      "sha256": "986f4d0a76d80890a46a64f04cfd5ffd179bb40eb69dee3df87fc82eac8d291b"
+    },
+    {
+      "path": "platform/platform-impl/resources/messages/FileTypesBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/platform/platform-impl/resources/messages/FileTypesBundle.properties",
+      "sha256": "b96b3f05aba9524d2ff77d1e52d49c44d4966a12959495469a3e0f21fdb0d404"
+    },
+    {
+      "path": "platform/platform-impl/resources/messages/InternalActionsBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/platform/platform-impl/resources/messages/InternalActionsBundle.properties",
+      "sha256": "15807305d29c94f9dc2e3e2405face0ab4a9c5dbca833d848385f56c5bdbf178"
+    },
+    {
+      "path": "platform/platform-impl/resources/messages/ProcessHandshakeBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/platform/platform-impl/resources/messages/ProcessHandshakeBundle.properties",
+      "sha256": "697dd578b8a4ee7f444c16e677ceecd57f844dd57f1667aec34a04978ca8faa0"
+    },
+    {
+      "path": "platform/platform-impl/resources/messages/WSLBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/platform/platform-impl/resources/messages/WSLBundle.properties",
+      "sha256": "bb622085dd6fd339b0eee07f09a22ddf2c38ec76abd1463d5dde54b883ec184f"
+    },
+    {
+      "path": "platform/platform-impl/resources/messages/WorkspaceModelIdeBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/platform/platform-impl/resources/messages/WorkspaceModelIdeBundle.properties",
+      "sha256": "ffb4d99c76e5a7895af7f891348902b32a15c346a2c43b8b9cab5d51e78dd40e"
+    },
+    {
+      "path": "platform/platform-impl/scripting/resources/messages/IdeScriptingBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/platform/platform-impl/scripting/resources/messages/IdeScriptingBundle.properties",
+      "sha256": "301da5c6c7a75e67589744cf59490cf1ed2695eed080f5c80da37a1a30eb758e"
+    },
+    {
+      "path": "platform/platform-impl/ui-inspector/resources/messages/IdeUiInspectorBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/platform/platform-impl/ui-inspector/resources/messages/IdeUiInspectorBundle.properties",
+      "sha256": "a81dc91c5b07b9c839ffbacb01e08434a4049d9526caa5af59ed41795d5a45fb"
+    },
+    {
+      "path": "platform/platform-resources-en/src/messages/ActionsBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/platform/platform-resources-en/src/messages/ActionsBundle.properties",
+      "sha256": "4743af3bfea1a07e7dcbbbd4014a16df4badb2764a0d461bdbb529a60025b0a2"
+    },
+    {
+      "path": "platform/platform-resources-en/src/messages/ActionsDeprecatedMessagesBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/platform/platform-resources-en/src/messages/ActionsDeprecatedMessagesBundle.properties",
+      "sha256": "3e90f7fa387c152492486a02a815123cf8e10299c4b18fdc688256bf05b4f338"
+    },
+    {
+      "path": "platform/platform-util-io/resources/messages/IdeUtilIoBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/platform/platform-util-io/resources/messages/IdeUtilIoBundle.properties",
+      "sha256": "0c71e2392e9f9a93e6c0856dc6a203aa494d3da65e94c2711df164573582f71a"
+    },
+    {
+      "path": "platform/polySymbols/shared/resources/messages/PolySymbolsBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/platform/polySymbols/shared/resources/messages/PolySymbolsBundle.properties",
+      "sha256": "90aaa0b47d365e5e18b41a96308c4f70251df8b4503107c286393adee0b6e918"
+    },
+    {
+      "path": "platform/pratt/resources/messages/PrattBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/platform/pratt/resources/messages/PrattBundle.properties",
+      "sha256": "6bf0704b79b309a31324f9b0e1dd3bccf216fe3ad29575077d7b4b6bf089469f"
+    },
+    {
+      "path": "platform/problemsView/security/backend/resources/messages/SecurityProblemsViewBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/platform/problemsView/security/backend/resources/messages/SecurityProblemsViewBundle.properties",
+      "sha256": "f74a4933d9505b17af66bf94498ec0709caf9a33247f828f62b07939e1a247f3"
+    },
+    {
+      "path": "platform/problemsView/ui/resources/messages/ProblemsViewBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/platform/problemsView/ui/resources/messages/ProblemsViewBundle.properties",
+      "sha256": "c60f632498ab62d8e7633c96f861f23c3033d3589adb47491c4515a5c8cc3e82"
+    },
+    {
+      "path": "platform/projectModel-api/resources/messages/ProjectModelBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/platform/projectModel-api/resources/messages/ProjectModelBundle.properties",
+      "sha256": "39125c7ac293e715532276bcf7cf9c79308c77d7a75ab396ac2d545d050a1812"
+    },
+    {
+      "path": "platform/projectView/shared/resources/messages/ProjectViewBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/platform/projectView/shared/resources/messages/ProjectViewBundle.properties",
+      "sha256": "ca6f6fe838d3456db0a5221e49bf1a53b68a472b2be97387c923b45d0777b632"
+    },
+    {
+      "path": "platform/refactoring/resources/messages/RefactoringBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/platform/refactoring/resources/messages/RefactoringBundle.properties",
+      "sha256": "56ae7077cb74fd2f51168870b643f49f4ade2fa3a89ec0df046fd47ad2261dee"
+    },
+    {
+      "path": "platform/remote-core/resources/messages/RemoteBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/platform/remote-core/resources/messages/RemoteBundle.properties",
+      "sha256": "15e4d538842a7eeffdeb5620f306897927ae25073155b73a10ba609618e6b39d"
+    },
+    {
+      "path": "platform/remote-servers/api/resources/messages/CloudBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/platform/remote-servers/api/resources/messages/CloudBundle.properties",
+      "sha256": "56751633a82bf722fa5e7e4e50c550c376eafe6f5ec07aa7fc0101c93c1fea39"
+    },
+    {
+      "path": "platform/remote-servers/clouds/resources/messages/CloudsBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/platform/remote-servers/clouds/resources/messages/CloudsBundle.properties",
+      "sha256": "73eebcb4b0b728d07dd27d74ec66b5b73843f513f58c3fc3ad4e063af66a41aa"
+    },
+    {
+      "path": "platform/remoteDev-util/resources/messages/RemoteDevUtilBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/platform/remoteDev-util/resources/messages/RemoteDevUtilBundle.properties",
+      "sha256": "7638d2742337a2adf7d383133c33f30c7954c2c31314150e842a9db007be0319"
+    },
+    {
+      "path": "platform/script-debugger/backend/resources/messages/ScriptDebuggerBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/platform/script-debugger/backend/resources/messages/ScriptDebuggerBundle.properties",
+      "sha256": "57eab9347d4e424b07f182e5bb2630df18d890fd8db25b1080c3f46ddeec0bd1"
+    },
+    {
+      "path": "platform/searchEverywhere/frontend/resources/messages/searchEverywhereFrontendBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/platform/searchEverywhere/frontend/resources/messages/searchEverywhereFrontendBundle.properties",
+      "sha256": "dcc2693d71ce5b75ffbbd9176b35b4c64a8fa0af3965a823d242dd62a33a6e51"
+    },
+    {
+      "path": "platform/service-container/resources/messages/BootstrapBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/platform/service-container/resources/messages/BootstrapBundle.properties",
+      "sha256": "7584ccfd9406f47f280b32567649c01927f22cd71ae5c90acff048bff29b4a49"
+    },
+    {
+      "path": "platform/settings-sync-core/resources/messages/SettingsSyncBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/platform/settings-sync-core/resources/messages/SettingsSyncBundle.properties",
+      "sha256": "85e46839a7bc85892eb6dac6a2fba15f7a7ab2f8c4ffa9fff5b4d2bcebf7cf82"
+    },
+    {
+      "path": "platform/settings.v2/shared/resources/messages/SettingsV2Bundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/platform/settings.v2/shared/resources/messages/SettingsV2Bundle.properties",
+      "sha256": "f7fb5dc70b51431489c01d36719e06c2039dd6435d227665ce19ddbfca494640"
+    },
+    {
+      "path": "platform/smRunner/resources/messages/SmRunnerBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/platform/smRunner/resources/messages/SmRunnerBundle.properties",
+      "sha256": "2c37ec3c2f483c2fcacf8df4e414ae011ed82ed442c6f341ad54277dbca2d17e"
+    },
+    {
+      "path": "platform/smart-update/resources/messages/SmartUpdateBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/platform/smart-update/resources/messages/SmartUpdateBundle.properties",
+      "sha256": "52f078df237819bb5f4ed907680048389e6550b5ef799c84ad60140ff9946234"
+    },
+    {
+      "path": "platform/statistics/resources/messages/StatisticsBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/platform/statistics/resources/messages/StatisticsBundle.properties",
+      "sha256": "93d466cf8ff6e057d3ca04cec50f2e19cd8618603678e2aa8d1070d708c76ba8"
+    },
+    {
+      "path": "platform/structuralsearch/resources/messages/SSRBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/platform/structuralsearch/resources/messages/SSRBundle.properties",
+      "sha256": "50391e95b749d347c75b9d947c850a01e932073acdbe227e4c833a7eec8ce174"
+    },
+    {
+      "path": "platform/structure-view-impl/resources/messages/StructureViewBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/platform/structure-view-impl/resources/messages/StructureViewBundle.properties",
+      "sha256": "3e46298080e992cfe72f25342d5c789e2db9d19f1f348a4ffae6bb9cce0b3076"
+    },
+    {
+      "path": "platform/syntax/syntax-util/resources/messages/SyntaxRuntimeBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/platform/syntax/syntax-util/resources/messages/SyntaxRuntimeBundle.properties",
+      "sha256": "1253471a5d27799a3a0cccb02b47e1eeec50c95ab91dae591f866967c22c6077"
+    },
+    {
+      "path": "platform/tasks-platform-api/resources/messages/TaskApiBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/platform/tasks-platform-api/resources/messages/TaskApiBundle.properties",
+      "sha256": "6c4e7a0f623496cfcb19d3a2e5184530941e91bdbf9b864a7f2dee4d813ea41d"
+    },
+    {
+      "path": "platform/tasks-platform-impl/resources/messages/TaskBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/platform/tasks-platform-impl/resources/messages/TaskBundle.properties",
+      "sha256": "03e1638bb41cd8c3b0fcf6e1d62432290748737d98e30ec8c909765db01b708a"
+    },
+    {
+      "path": "platform/terminal/resources/messages/PlatformTerminalBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/platform/terminal/resources/messages/PlatformTerminalBundle.properties",
+      "sha256": "d11a421ac15feeda9405672c0f0b3c4bf8f62bd7404aecb9762f734ccfd27cd8"
+    },
+    {
+      "path": "platform/todo/resources/messages/TodoBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/platform/todo/resources/messages/TodoBundle.properties",
+      "sha256": "a2c67e24e71e06b028504cf4ee57b980314ab1118e068a7a5f3a26286de36ea2"
+    },
+    {
+      "path": "platform/tracing-ide/resources/messages/TracingBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/platform/tracing-ide/resources/messages/TracingBundle.properties",
+      "sha256": "5326de530c0d4329b78c81854271c18dcd54d6f884f5f85126fb5680582909ac"
+    },
+    {
+      "path": "platform/ui.jcef/resources/messages/JcefBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/platform/ui.jcef/resources/messages/JcefBundle.properties",
+      "sha256": "ac5a39d4201f63894cedbfd946777531c6f7131984f69ad146845bcf179776d2"
+    },
+    {
+      "path": "platform/usageView/resources/messages/UsageViewBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/platform/usageView/resources/messages/UsageViewBundle.properties",
+      "sha256": "b780968d7577d074440b027989b45d642e74b088875a3194436c43146f022afe"
+    },
+    {
+      "path": "platform/util/resources/messages/UtilBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/platform/util/resources/messages/UtilBundle.properties",
+      "sha256": "a301340bdd38374a3f29223f76517d37adcd20d9bf91d39453b002334cd4ddbe"
+    },
+    {
+      "path": "platform/util/ui/resources/messages/UtilUiBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/platform/util/ui/resources/messages/UtilUiBundle.properties",
+      "sha256": "0be75c32ed9165a8562202e05c7ed48a45a0b6be595f86140479c7e0f7981ece"
+    },
+    {
+      "path": "platform/vcs-api/vcs-api-core/resources/messages/VcsBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/platform/vcs-api/vcs-api-core/resources/messages/VcsBundle.properties",
+      "sha256": "210614c8182f83b4f55044e048294748b3212845e671795e4955b62caf4f4efc"
+    },
+    {
+      "path": "platform/vcs-log/impl/resources/messages/VcsLogBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/platform/vcs-log/impl/resources/messages/VcsLogBundle.properties",
+      "sha256": "38596a6dc0ce6cfdf8313e85e7b06b0ae7fb0518cac49164764639807a351002"
+    },
+    {
+      "path": "platform/whatsNew/resources/messages/WhatsNewBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/platform/whatsNew/resources/messages/WhatsNewBundle.properties",
+      "sha256": "7b9975cb15fd424a4e29ec00e92abbe65d3a7b887bb2af013c1303b7f3051f4d"
+    },
+    {
+      "path": "platform/workspace/jps/resources/messages/WorkspaceModelJpsBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/platform/workspace/jps/resources/messages/WorkspaceModelJpsBundle.properties",
+      "sha256": "98051b9b6d8905f37c6c37995e0af4f8641c918da2406362e74a64e1d489941c"
+    },
+    {
+      "path": "platform/xdebugger-api/resources/messages/XDebuggerBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/platform/xdebugger-api/resources/messages/XDebuggerBundle.properties",
+      "sha256": "e9dad786e9e9d4f878aa81a4cee5358dab4557ced3a60c6a9dadd87aa4db9b58"
+    },
+    {
+      "path": "platform/xdebugger-impl/frontend/resources/messages/FrontendDebuggerImplBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/platform/xdebugger-impl/frontend/resources/messages/FrontendDebuggerImplBundle.properties",
+      "sha256": "e175443be024836cf565cbbbf8625044737177868cd564373fe278691f9fbf5e"
+    },
+    {
+      "path": "platform/xdebugger-impl/resources/messages/XDebuggerImplBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/platform/xdebugger-impl/resources/messages/XDebuggerImplBundle.properties",
+      "sha256": "9901d3b09d16509e7851414c56600ac6ac3ea01e4bf7d0405a06d753aca3100e"
+    },
+    {
+      "path": "platform/xdebugger-impl/ui/resources/messages/XDebuggerUiBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/platform/xdebugger-impl/ui/resources/messages/XDebuggerUiBundle.properties",
+      "sha256": "60ab1d20aec9f8e8a0b10b97788409b12c0ba69043c4e99040c2e8051f513f72"
+    },
+    {
+      "path": "plugins/git4idea/frontend/resources/messages/GitFrontendBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/plugins/git4idea/frontend/resources/messages/GitFrontendBundle.properties",
+      "sha256": "734dde76c198ff13dad94b431d2b1027241d9e15dae491005f354928d5a924d6"
+    },
+    {
+      "path": "plugins/git4idea/shared/resources/messages/GitBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/plugins/git4idea/shared/resources/messages/GitBundle.properties",
+      "sha256": "6bd2f68a1344afbdf8079ecc985772b737736418732f6bc339fc96e1e980ab40"
+    },
+    {
+      "path": "plugins/git4idea/terminal/resources/messages/GitTerminalBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/plugins/git4idea/terminal/resources/messages/GitTerminalBundle.properties",
+      "sha256": "68d5e7fb5b99289506c2882e501f29757e004e62ead38446718fcfa8d2fad213"
+    },
+    {
+      "path": "plugins/gradle/codeInsight/resources/messages/GradleInspectionBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/plugins/gradle/codeInsight/resources/messages/GradleInspectionBundle.properties",
+      "sha256": "6307a9c43f4a43b8ab441bfd1b715da1f861eae8cbbecb375cdee5c0952b50d2"
+    },
+    {
+      "path": "plugins/gradle/jps-plugin/resources/messages/GradleJpsBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/plugins/gradle/jps-plugin/resources/messages/GradleJpsBundle.properties",
+      "sha256": "428402ef66fbea2f3cbe284349a5736280777074ccb0fb70dd162c1330843d9e"
+    },
+    {
+      "path": "plugins/gradle/resources/messages/GradleBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/plugins/gradle/resources/messages/GradleBundle.properties",
+      "sha256": "b84756018b3371ed0d752ea5c3e5c6075bde385dc2d491d346ded9502c52b402"
+    },
+    {
+      "path": "plugins/gradle/resources/messages/GradleDeprecatedMessagesBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/plugins/gradle/resources/messages/GradleDeprecatedMessagesBundle.properties",
+      "sha256": "5ff373fad1ff74b3cc9d738e6be1a0ec1362484c5605a7a14f19b1f7ca5d3adc"
+    },
+    {
+      "path": "plugins/gradle/resources/messages/GradleDocumentationBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/plugins/gradle/resources/messages/GradleDocumentationBundle.properties",
+      "sha256": "c660d3ced2fe0da8a5718a40ad0e248e244923af29b867c8ea90e7a977e8e829"
+    },
+    {
+      "path": "plugins/gradle/settings/resources/messages/GradleCmdBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/plugins/gradle/settings/resources/messages/GradleCmdBundle.properties",
+      "sha256": "c0b08e643b8e5aac9d30d430b215f162b401aec302ecce1093871f308caaf38d"
+    },
+    {
+      "path": "plugins/groovy/groovy-psi/resources/messages/GroovyBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/plugins/groovy/groovy-psi/resources/messages/GroovyBundle.properties",
+      "sha256": "5471a117031005360afa0adcde20ab676699eeeb9f5a8c68865577242ea57292"
+    },
+    {
+      "path": "plugins/groovy/groovy-psi/resources/messages/GroovyDeprecatedMessagesBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/plugins/groovy/groovy-psi/resources/messages/GroovyDeprecatedMessagesBundle.properties",
+      "sha256": "cc5d97f22a3358de161de9d38322a4bc308bdd7b586c9d93eb253abb2081c7d6"
+    },
+    {
+      "path": "plugins/groovy/groovy-psi/resources/messages/GroovyIntentionsBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/plugins/groovy/groovy-psi/resources/messages/GroovyIntentionsBundle.properties",
+      "sha256": "7c7530c5e9d5d8cd4a2f1771f5969f7f5ebe107dfb3837032046392b1cfa7aad"
+    },
+    {
+      "path": "plugins/groovy/jps-plugin/resources/messages/GroovyJpsBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/plugins/groovy/jps-plugin/resources/messages/GroovyJpsBundle.properties",
+      "sha256": "986ff90529ee7d228061ddc1824649fe4cc0f370a50fb0434f26c4b40b98abff"
+    },
+    {
+      "path": "plugins/groovy/resources/messages/GroovyRefactoringBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/plugins/groovy/resources/messages/GroovyRefactoringBundle.properties",
+      "sha256": "6e6cc9b7080a1babfcef21e47e56f89e3e65a3404442e99d469f04cffed90581"
+    },
+    {
+      "path": "plugins/kotlin/base/resources/resources-en/messages/KotlinBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/plugins/kotlin/base/resources/resources-en/messages/KotlinBundle.properties",
+      "sha256": "1c0ee3c75d530e0e1ee85d75887fd233541feb695d3af5ecf21e08166357ef46"
+    },
+    {
+      "path": "plugins/maven/jps/resources/messages/MavenJpsBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/plugins/maven/jps/resources/messages/MavenJpsBundle.properties",
+      "sha256": "f33ddf49d8bb9de6223f4ca4b149fbb0718c6008819a8ea0ec567c91695be509"
+    },
+    {
+      "path": "plugins/maven/src/main/resources/messages/MavenConfigurableBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/plugins/maven/src/main/resources/messages/MavenConfigurableBundle.properties",
+      "sha256": "9cf4a776ddea82488f2533d6e834b5286a87ec88304738cca34273a4b557b215"
+    },
+    {
+      "path": "plugins/maven/src/main/resources/messages/MavenConsoleBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/plugins/maven/src/main/resources/messages/MavenConsoleBundle.properties",
+      "sha256": "f43551554c655ce47ba586a7a5365576451ac0ad10d75d037c9a5794d609ce72"
+    },
+    {
+      "path": "plugins/maven/src/main/resources/messages/MavenDomBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/plugins/maven/src/main/resources/messages/MavenDomBundle.properties",
+      "sha256": "226de20561fac5fe3e8cbcf753fbbd156ea2e3bb1393268c009f3279215c9a90"
+    },
+    {
+      "path": "plugins/maven/src/main/resources/messages/MavenIndicesBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/plugins/maven/src/main/resources/messages/MavenIndicesBundle.properties",
+      "sha256": "13a6fe65bd28cc2b54bfd24bf4c78f09fcd04b3d57570564991be75da8cd17b6"
+    },
+    {
+      "path": "plugins/maven/src/main/resources/messages/MavenProjectBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/plugins/maven/src/main/resources/messages/MavenProjectBundle.properties",
+      "sha256": "4b2efb81a7fd05780ce3649c4a42ad3ed7ab3936db4fc085ccc67d07dd9a7707"
+    },
+    {
+      "path": "plugins/maven/src/main/resources/messages/MavenRunnerBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/plugins/maven/src/main/resources/messages/MavenRunnerBundle.properties",
+      "sha256": "c69547df5c66045bf3ea6864d0f7d2b3d202d2d1e9d4d9c6bedc1d9b4bad3b44"
+    },
+    {
+      "path": "plugins/maven/src/main/resources/messages/MavenSyncBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/plugins/maven/src/main/resources/messages/MavenSyncBundle.properties",
+      "sha256": "eb32b3ec59cb536dbfbe3722ab9cbc0b59af64bc607321ab950adae49fb4f65b"
+    },
+    {
+      "path": "plugins/maven/src/main/resources/messages/MavenTasksBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/plugins/maven/src/main/resources/messages/MavenTasksBundle.properties",
+      "sha256": "3e9580abc6314901d1aa726fd0b2b56f108f3c5e9f176a8125ac017bc23587a5"
+    },
+    {
+      "path": "plugins/maven/src/main/resources/messages/MavenWizardBundle.properties",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/plugins/maven/src/main/resources/messages/MavenWizardBundle.properties",
+      "sha256": "49dc6b3bcfed38acde66d1ea5f5729b448cb87e8418072c6b09b89ad70cc7881"
+    },
+    {
+      "path": "LICENSE.txt",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/LICENSE.txt",
+      "sha256": "3f382c8820a51e4d1e22b2f50408a52eb6fe6cfff36bcf8a8dfe104df00251a3"
+    },
+    {
+      "path": "NOTICE.txt",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/NOTICE.txt",
+      "sha256": "2262ebb5abcd81ca9d05581c37ad2ebbb9d431115fce1b23a5812b414415ebff"
+    },
+    {
+      "path": "plugins/kotlin/license/LICENSE.txt",
+      "url": "https://raw.githubusercontent.com/JetBrains/intellij-community/4fcd028215e968194411c34e105d80e0d3361b73/plugins/kotlin/license/LICENSE.txt",
+      "sha256": "8c4ea74c303b92b74674ed60c578b5a26bd83f60448b7839abea18c27e442e08"
+    }
+  ]
+}

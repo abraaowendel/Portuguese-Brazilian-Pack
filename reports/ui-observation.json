@@ -1,0 +1,30 @@
+{
+  "date": "2026-11-27",
+  "method": "Computer Use skill; native IDE window inspection",
+  "installed_version_on_disk": "0.6.0",
+  "installed_jar_matches_release": true,
+  "observed": [
+    "Portuguese project pane label and Settings dialog title",
+    "Portuguese settings and plugin controls mixed with English labels",
+    "Settings overview descriptions in English",
+    "Missing English labels: Appearance & Behavior; Build, Execution, Deployment; Languages & Frameworks; Menus and Toolbars; File Colors; Required Plugins; Trusted Locations; External Libraries; Search all plugins; Overview; Reviews; Suggested"
+  ],
+  "actions": [
+    "Opened Settings",
+    "Viewed Appearance & Behavior overview",
+    "Viewed Plugins page",
+    "Closed Settings using Cancel"
+  ],
+  "project_files_edited": false,
+  "settings_saved": false,
+  "screenshots_distributed": false,
+  "not_tested": [
+    "0.7.0 installation or interactive rendering",
+    "IDE language switching and restart",
+    "Creating/running/building projects",
+    "Git operations",
+    "Full debugger workflow",
+    "Performance benchmarks"
+  ],
+  "new_translation_file": "translations/messages-0.7.0.txt"
+}

@@ -1,0 +1,19 @@
+{
+  "file": ["arquivo"],
+  "folder": ["pasta"],
+  "directory": ["diretório"],
+  "project": ["projeto"],
+  "repository": ["repositório"],
+  "breakpoint": ["ponto de interrupção", "pontos de interrupção"],
+  "debugger": ["depurador"],
+  "dependency": ["dependência"],
+  "dependencies": ["dependências"],
+  "settings": ["configurações"],
+  "completion": ["complementação"],
+  "inspection": ["inspeção", "inspeções"],
+  "placeholder": ["placeholder", "marcador de posição"],
+  "branch": ["branch"],
+  "commit": ["commit"],
+  "rebase": ["rebase", "reposicionar", "reposicionado"],
+  "build": ["compilação", "compilar", "compilado", "recompilar"]
+}

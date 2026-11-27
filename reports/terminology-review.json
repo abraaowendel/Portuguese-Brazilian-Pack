@@ -1,0 +1,4 @@
+[
+  {"path":"messages/GradleBundle.properties","key":"gradle.settings.text.parallelModelFetch.warning","decision":"AI review: keep build.gradle unchanged; it is a filename, not a translatable occurrence of build."},
+  {"path":"messages/GradleBundle.properties","key":"gradle.run.configuration.command.line.hint","decision":"AI review: keep build --debug unchanged; it is a Gradle command."}
+]

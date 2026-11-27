@@ -1,0 +1,11 @@
+{
+  "source": "Read-only installed plugin descriptor and released JAR hash comparison",
+  "plugins": [
+    {
+      "id": "org.ptbr.independent.languagepack",
+      "version": "0.6.0",
+      "jar_sha256": "d99d9f9103176c1b1f0698b4f36899763594889ea2fa1bfa108e6971175f160e",
+      "matches_released_0.6.0_jar": true
+    }
+  ]
+}

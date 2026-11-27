@@ -1,0 +1,18 @@
+{
+  "version": "0.7.1",
+  "packed_icons": [
+    "pluginIcon.svg",
+    "pluginIcon_dark.svg"
+  ],
+  "format": "SVG paths only",
+  "dimensions": "40x40",
+  "native_jsvg_rendered_sizes": [
+    40,
+    80,
+    512
+  ],
+  "transparent_padding": true,
+  "embedded_bitmaps": false,
+  "external_fonts": false,
+  "rendered_preview": "assets/branding/pluginIcon-512.png"
+}
