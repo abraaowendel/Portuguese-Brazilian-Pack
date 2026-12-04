@@ -1,8 +1,8 @@
 {
-  "jars_examined": 2546,
-  "original": 76530,
-  "present": 10311,
-  "integrity_pass": 10311,
+  "jars_examined": 2550,
+  "original": 76737,
+  "present": 17692,
+  "integrity_pass": 17692,
   "conflicts": [
     [
       "messages/CoreBundle.properties",
@@ -49,8 +49,8 @@
     {
       "path": "messages/ActionsBundle.properties",
       "original": 2709,
-      "present": 1007,
-      "integrity_pass": 1007
+      "present": 1664,
+      "integrity_pass": 1664
     },
     {
       "path": "messages/ActionsDeprecatedMessagesBundle.properties",
@@ -96,7 +96,7 @@
     },
     {
       "path": "messages/AgentPromptBundle.properties",
-      "original": 375,
+      "original": 381,
       "present": 0,
       "integrity_pass": 0
     },
@@ -108,7 +108,7 @@
     },
     {
       "path": "messages/AgentPromptScreenCaptureBundle.properties",
-      "original": 16,
+      "original": 22,
       "present": 0,
       "integrity_pass": 0
     },
@@ -138,7 +138,7 @@
     },
     {
       "path": "messages/AgentSessionActionsBundle.properties",
-      "original": 64,
+      "original": 59,
       "present": 0,
       "integrity_pass": 0
     },
@@ -168,7 +168,7 @@
     },
     {
       "path": "messages/AgentThreadsBundle.properties",
-      "original": 893,
+      "original": 889,
       "present": 0,
       "integrity_pass": 0
     },
@@ -193,8 +193,8 @@
     {
       "path": "messages/AgreementsBundle.properties",
       "original": 14,
-      "present": 6,
-      "integrity_pass": 6
+      "present": 7,
+      "integrity_pass": 7
     },
     {
       "path": "messages/AirAcpBrowserAuthBundle.properties",
@@ -204,13 +204,13 @@
     },
     {
       "path": "messages/AirAcpBundle.properties",
-      "original": 95,
+      "original": 100,
       "present": 0,
       "integrity_pass": 0
     },
     {
       "path": "messages/AirAcpDebugBundle.properties",
-      "original": 432,
+      "original": 434,
       "present": 0,
       "integrity_pass": 0
     },
@@ -235,6 +235,12 @@
     {
       "path": "messages/AirAiAssistantBundle.properties",
       "original": 31,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/AirAppPlacesBundle.properties",
+      "original": 18,
       "present": 0,
       "integrity_pass": 0
     },
@@ -299,6 +305,12 @@
       "integrity_pass": 0
     },
     {
+      "path": "messages/AirFigmaAdvertiserBundle.properties",
+      "original": 3,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
       "path": "messages/AirGenUiAppsBundle.properties",
       "original": 36,
       "present": 0,
@@ -306,7 +318,7 @@
     },
     {
       "path": "messages/AirGenUiBundle.properties",
-      "original": 100,
+      "original": 104,
       "present": 0,
       "integrity_pass": 0
     },
@@ -324,7 +336,7 @@
     },
     {
       "path": "messages/AirLlmBundle.properties",
-      "original": 179,
+      "original": 195,
       "present": 0,
       "integrity_pass": 0
     },
@@ -342,19 +354,19 @@
     },
     {
       "path": "messages/AirMcpProxyBundle.properties",
-      "original": 31,
+      "original": 35,
       "present": 0,
       "integrity_pass": 0
     },
     {
       "path": "messages/AirMcpSettingsBundle.properties",
-      "original": 40,
+      "original": 47,
       "present": 0,
       "integrity_pass": 0
     },
     {
       "path": "messages/AirMobileControlBundle.properties",
-      "original": 161,
+      "original": 162,
       "present": 0,
       "integrity_pass": 0
     },
@@ -378,7 +390,7 @@
     },
     {
       "path": "messages/AirPromptComposerBundle.properties",
-      "original": 94,
+      "original": 108,
       "present": 0,
       "integrity_pass": 0
     },
@@ -390,25 +402,25 @@
     },
     {
       "path": "messages/AirSessionMcpBundle.properties",
-      "original": 36,
+      "original": 11,
       "present": 0,
       "integrity_pass": 0
     },
     {
       "path": "messages/AirSessionPreferencesBundle.properties",
-      "original": 52,
+      "original": 50,
       "present": 0,
       "integrity_pass": 0
     },
     {
       "path": "messages/AirSessionUiBundle.properties",
-      "original": 24,
+      "original": 28,
       "present": 0,
       "integrity_pass": 0
     },
     {
       "path": "messages/AirUiShowcaseBundle.properties",
-      "original": 1170,
+      "original": 1173,
       "present": 0,
       "integrity_pass": 0
     },
@@ -420,27 +432,27 @@
     },
     {
       "path": "messages/AirWorktreeBackendBundle.properties",
-      "original": 31,
+      "original": 30,
       "present": 0,
       "integrity_pass": 0
     },
     {
       "path": "messages/AirWorktreeBundle.properties",
-      "original": 175,
+      "original": 182,
       "present": 0,
       "integrity_pass": 0
     },
     {
       "path": "messages/AirWorktreeCommitBundle.properties",
-      "original": 70,
+      "original": 71,
       "present": 0,
       "integrity_pass": 0
     },
     {
       "path": "messages/AnalysisBundle.properties",
       "original": 245,
-      "present": 106,
-      "integrity_pass": 106
+      "present": 141,
+      "integrity_pass": 141
     },
     {
       "path": "messages/Angular2Bundle.properties",
@@ -474,9 +486,9 @@
     },
     {
       "path": "messages/ApplicationBundle.properties",
-      "original": 947,
-      "present": 282,
-      "integrity_pass": 282
+      "original": 950,
+      "present": 461,
+      "integrity_pass": 461
     },
     {
       "path": "messages/AquaCoreJsBundle.properties",
@@ -523,26 +535,26 @@
     {
       "path": "messages/BookmarkBundle.properties",
       "original": 73,
-      "present": 37,
-      "integrity_pass": 37
+      "present": 48,
+      "integrity_pass": 48
     },
     {
       "path": "messages/BootstrapBundle.properties",
       "original": 56,
-      "present": 10,
-      "integrity_pass": 10
+      "present": 19,
+      "integrity_pass": 19
     },
     {
       "path": "messages/BuildBundle.properties",
       "original": 11,
-      "present": 7,
-      "integrity_pass": 7
+      "present": 8,
+      "integrity_pass": 8
     },
     {
       "path": "messages/BuiltInServerBundle.properties",
       "original": 12,
-      "present": 2,
-      "integrity_pass": 2
+      "present": 3,
+      "integrity_pass": 3
     },
     {
       "path": "messages/BytecodeViewerBundle.properties",
@@ -581,6 +593,12 @@
       "integrity_pass": 0
     },
     {
+      "path": "messages/ChromeConnectMcpBundle.properties",
+      "original": 2,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
       "path": "messages/ClaudeThreadsBundle.properties",
       "original": 9,
       "present": 0,
@@ -595,8 +613,8 @@
     {
       "path": "messages/CloudBundle.properties",
       "original": 50,
-      "present": 17,
-      "integrity_pass": 17
+      "present": 25,
+      "integrity_pass": 25
     },
     {
       "path": "messages/CloudCompletionBundle.properties",
@@ -613,8 +631,8 @@
     {
       "path": "messages/CloudsBundle.properties",
       "original": 21,
-      "present": 8,
-      "integrity_pass": 8
+      "present": 14,
+      "integrity_pass": 14
     },
     {
       "path": "messages/CodeEngineBundle.properties",
@@ -625,8 +643,8 @@
     {
       "path": "messages/CodeInsightBundle.properties",
       "original": 559,
-      "present": 190,
-      "integrity_pass": 190
+      "present": 300,
+      "integrity_pass": 300
     },
     {
       "path": "messages/CodeNotesApiBundle.properties",
@@ -636,7 +654,7 @@
     },
     {
       "path": "messages/CodeNotesDataBackendApiBundle.properties",
-      "original": 6,
+      "original": 5,
       "present": 0,
       "integrity_pass": 0
     },
@@ -649,14 +667,14 @@
     {
       "path": "messages/CodeStyleBundle.properties",
       "original": 110,
-      "present": 29,
-      "integrity_pass": 29
+      "present": 36,
+      "integrity_pass": 36
     },
     {
       "path": "messages/CodeVisionBundle.properties",
       "original": 33,
-      "present": 16,
-      "integrity_pass": 16
+      "present": 18,
+      "integrity_pass": 18
     },
     {
       "path": "messages/CodeWithMeJavaPluginBundle.properties",
@@ -673,8 +691,8 @@
     {
       "path": "messages/CollaborationToolsBundle.properties",
       "original": 214,
-      "present": 58,
-      "integrity_pass": 58
+      "present": 104,
+      "integrity_pass": 104
     },
     {
       "path": "messages/CommandMonitorBundle.properties",
@@ -697,14 +715,14 @@
     {
       "path": "messages/CommonBundle.properties",
       "original": 89,
-      "present": 76,
-      "integrity_pass": 76
+      "present": 77,
+      "integrity_pass": 77
     },
     {
       "path": "messages/CommonFeedbackMessagesBundle.properties",
       "original": 44,
-      "present": 28,
-      "integrity_pass": 28
+      "present": 34,
+      "integrity_pass": 34
     },
     {
       "path": "messages/CommonNextEditBundle.properties",
@@ -721,8 +739,8 @@
     {
       "path": "messages/CommonQuickFixBundle.properties",
       "original": 28,
-      "present": 17,
-      "integrity_pass": 17
+      "present": 24,
+      "integrity_pass": 24
     },
     {
       "path": "messages/CompletionBundle.properties",
@@ -757,14 +775,14 @@
     {
       "path": "messages/ConfigurationStoreBundle.properties",
       "original": 49,
-      "present": 10,
-      "integrity_pass": 10
+      "present": 33,
+      "integrity_pass": 33
     },
     {
       "path": "messages/ConsoleViewBundle.properties",
       "original": 6,
-      "present": 3,
-      "integrity_pass": 3
+      "present": 4,
+      "integrity_pass": 4
     },
     {
       "path": "messages/CopyrightBundle.properties",
@@ -775,8 +793,8 @@
     {
       "path": "messages/CoreBundle.properties",
       "original": 153,
-      "present": 29,
-      "integrity_pass": 29
+      "present": 61,
+      "integrity_pass": 61
     },
     {
       "path": "messages/CoreDeprecatedMessagesBundle.properties",
@@ -799,8 +817,8 @@
     {
       "path": "messages/CredentialStoreBundle.properties",
       "original": 50,
-      "present": 11,
-      "integrity_pass": 11
+      "present": 22,
+      "integrity_pass": 22
     },
     {
       "path": "messages/CronBundle.properties",
@@ -811,8 +829,8 @@
     {
       "path": "messages/CsatFeedbackMessagesBundle.properties",
       "original": 11,
-      "present": 2,
-      "integrity_pass": 2
+      "present": 6,
+      "integrity_pass": 6
     },
     {
       "path": "messages/CssBundle.properties",
@@ -823,8 +841,8 @@
     {
       "path": "messages/DaemonBundle.properties",
       "original": 60,
-      "present": 18,
-      "integrity_pass": 18
+      "present": 24,
+      "integrity_pass": 24
     },
     {
       "path": "messages/DaemonClientBundle.properties",
@@ -834,19 +852,19 @@
     },
     {
       "path": "messages/DaemonConnectionBundle.properties",
-      "original": 208,
+      "original": 235,
       "present": 0,
       "integrity_pass": 0
     },
     {
       "path": "messages/DaemonDeploymentBundle.properties",
-      "original": 34,
+      "original": 44,
       "present": 0,
       "integrity_pass": 0
     },
     {
       "path": "messages/DaemonFrontendSplitBundle.properties",
-      "original": 13,
+      "original": 18,
       "present": 0,
       "integrity_pass": 0
     },
@@ -882,7 +900,7 @@
     },
     {
       "path": "messages/DatabaseAiToolsBundle.properties",
-      "original": 50,
+      "original": 58,
       "present": 0,
       "integrity_pass": 0
     },
@@ -900,7 +918,7 @@
     },
     {
       "path": "messages/DatabaseBundle.properties",
-      "original": 3456,
+      "original": 3459,
       "present": 0,
       "integrity_pass": 0
     },
@@ -961,14 +979,14 @@
     {
       "path": "messages/DemoFeedbackMessagesBundle.properties",
       "original": 27,
-      "present": 3,
-      "integrity_pass": 3
+      "present": 8,
+      "integrity_pass": 8
     },
     {
       "path": "messages/DependencyUpdaterBundle.properties",
       "original": 1,
-      "present": 0,
-      "integrity_pass": 0
+      "present": 1,
+      "integrity_pass": 1
     },
     {
       "path": "messages/DesignerBundle.properties",
@@ -1013,6 +1031,12 @@
       "integrity_pass": 0
     },
     {
+      "path": "messages/DfaAnalysisBundle.properties",
+      "original": 10,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
       "path": "messages/DfaBundle.properties",
       "original": 4,
       "present": 0,
@@ -1021,8 +1045,8 @@
     {
       "path": "messages/DiagnosticBundle.properties",
       "original": 167,
-      "present": 30,
-      "integrity_pass": 30
+      "present": 74,
+      "integrity_pass": 74
     },
     {
       "path": "messages/DiagnosticsBundle.properties",
@@ -1051,8 +1075,8 @@
     {
       "path": "messages/DiffBundle.properties",
       "original": 317,
-      "present": 91,
-      "integrity_pass": 91
+      "present": 162,
+      "integrity_pass": 162
     },
     {
       "path": "messages/DockerAgentBundle.properties",
@@ -1093,8 +1117,8 @@
     {
       "path": "messages/DupLocatorBundle.properties",
       "original": 44,
-      "present": 8,
-      "integrity_pass": 8
+      "present": 19,
+      "integrity_pass": 19
     },
     {
       "path": "messages/DuplicatesBundle.properties",
@@ -1104,15 +1128,15 @@
     },
     {
       "path": "messages/DvcsBundle.properties",
-      "original": 122,
-      "present": 32,
-      "integrity_pass": 32
+      "original": 123,
+      "present": 56,
+      "integrity_pass": 56
     },
     {
       "path": "messages/EAPFeedbackMessagesBundle.properties",
       "original": 4,
-      "present": 0,
-      "integrity_pass": 0
+      "present": 1,
+      "integrity_pass": 1
     },
     {
       "path": "messages/EclipseBundle.properties",
@@ -1123,8 +1147,8 @@
     {
       "path": "messages/EditorBundle.properties",
       "original": 177,
-      "present": 91,
-      "integrity_pass": 91
+      "present": 118,
+      "integrity_pass": 118
     },
     {
       "path": "messages/EditorConfigBundle.properties",
@@ -1177,8 +1201,8 @@
     {
       "path": "messages/ExecutionBundle.properties",
       "original": 670,
-      "present": 271,
-      "integrity_pass": 271
+      "present": 413,
+      "integrity_pass": 413
     },
     {
       "path": "messages/ExternalProcessAuthHelperBundle.properties",
@@ -1189,20 +1213,20 @@
     {
       "path": "messages/ExternalSystemBundle.properties",
       "original": 194,
-      "present": 60,
-      "integrity_pass": 60
+      "present": 90,
+      "integrity_pass": 90
     },
     {
       "path": "messages/FeaturePromoBundle.properties",
       "original": 27,
-      "present": 3,
-      "integrity_pass": 3
+      "present": 5,
+      "integrity_pass": 5
     },
     {
       "path": "messages/FeatureStatisticsBundle.properties",
       "original": 136,
-      "present": 44,
-      "integrity_pass": 44
+      "present": 76,
+      "integrity_pass": 76
     },
     {
       "path": "messages/FeatureSuggesterBundle.properties",
@@ -1219,8 +1243,8 @@
     {
       "path": "messages/FileTypesBundle.properties",
       "original": 63,
-      "present": 9,
-      "integrity_pass": 9
+      "present": 23,
+      "integrity_pass": 23
     },
     {
       "path": "messages/FindBundle.properties",
@@ -1249,8 +1273,8 @@
     {
       "path": "messages/FrontendDebuggerImplBundle.properties",
       "original": 4,
-      "present": 0,
-      "integrity_pass": 0
+      "present": 1,
+      "integrity_pass": 1
     },
     {
       "path": "messages/FrontendNextEditBundle.properties",
@@ -1279,24 +1303,24 @@
     {
       "path": "messages/GeneralFeedbackMessagesBundle.properties",
       "original": 6,
-      "present": 3,
-      "integrity_pass": 3
+      "present": 4,
+      "integrity_pass": 4
     },
     {
       "path": "messages/GitBundle.properties",
-      "original": 1854,
-      "present": 444,
-      "integrity_pass": 444
+      "original": 1862,
+      "present": 838,
+      "integrity_pass": 838
     },
     {
       "path": "messages/GitFrontendBundle.properties",
       "original": 4,
-      "present": 2,
-      "integrity_pass": 2
+      "present": 3,
+      "integrity_pass": 3
     },
     {
       "path": "messages/GitLabBundle.properties",
-      "original": 235,
+      "original": 239,
       "present": 0,
       "integrity_pass": 0
     },
@@ -1315,12 +1339,12 @@
     {
       "path": "messages/GitTerminalBundle.properties",
       "original": 46,
-      "present": 13,
-      "integrity_pass": 13
+      "present": 19,
+      "integrity_pass": 19
     },
     {
       "path": "messages/GithubBundle.properties",
-      "original": 342,
+      "original": 349,
       "present": 0,
       "integrity_pass": 0
     },
@@ -1357,14 +1381,14 @@
     {
       "path": "messages/GradleBundle.properties",
       "original": 301,
-      "present": 97,
-      "integrity_pass": 97
+      "present": 154,
+      "integrity_pass": 154
     },
     {
       "path": "messages/GradleCmdBundle.properties",
       "original": 67,
-      "present": 0,
-      "integrity_pass": 0
+      "present": 31,
+      "integrity_pass": 31
     },
     {
       "path": "messages/GradleDeprecatedMessagesBundle.properties",
@@ -1387,8 +1411,8 @@
     {
       "path": "messages/GradleInspectionBundle.properties",
       "original": 66,
-      "present": 6,
-      "integrity_pass": 6
+      "present": 23,
+      "integrity_pass": 23
     },
     {
       "path": "messages/GradleIntegrationBundle.properties",
@@ -1435,8 +1459,8 @@
     {
       "path": "messages/GroovyBundle.properties",
       "original": 1155,
-      "present": 336,
-      "integrity_pass": 336
+      "present": 505,
+      "integrity_pass": 505
     },
     {
       "path": "messages/GroovyDeprecatedMessagesBundle.properties",
@@ -1447,14 +1471,14 @@
     {
       "path": "messages/GroovyIntentionsBundle.properties",
       "original": 150,
-      "present": 78,
-      "integrity_pass": 78
+      "present": 129,
+      "integrity_pass": 129
     },
     {
       "path": "messages/GroovyJpsBundle.properties",
       "original": 20,
-      "present": 1,
-      "integrity_pass": 1
+      "present": 3,
+      "integrity_pass": 3
     },
     {
       "path": "messages/GroovyLiveTemplates.properties",
@@ -1465,8 +1489,8 @@
     {
       "path": "messages/GroovyRefactoringBundle.properties",
       "original": 109,
-      "present": 36,
-      "integrity_pass": 36
+      "present": 53,
+      "integrity_pass": 53
     },
     {
       "path": "messages/GrpcBundle.properties",
@@ -1500,33 +1524,33 @@
     },
     {
       "path": "messages/IdeBundle.properties",
-      "original": 3072,
-      "present": 1097,
-      "integrity_pass": 1097
+      "original": 3083,
+      "present": 1612,
+      "integrity_pass": 1612
     },
     {
       "path": "messages/IdeCoreBundle.properties",
       "original": 147,
-      "present": 45,
-      "integrity_pass": 45
+      "present": 62,
+      "integrity_pass": 62
     },
     {
       "path": "messages/IdeDeprecatedMessagesBundle.properties",
       "original": 328,
-      "present": 224,
-      "integrity_pass": 224
+      "present": 247,
+      "integrity_pass": 247
     },
     {
       "path": "messages/IdeUiInspectorBundle.properties",
       "original": 35,
-      "present": 4,
-      "integrity_pass": 4
+      "present": 13,
+      "integrity_pass": 13
     },
     {
       "path": "messages/IdeUtilIoBundle.properties",
       "original": 11,
-      "present": 2,
-      "integrity_pass": 2
+      "present": 7,
+      "integrity_pass": 7
     },
     {
       "path": "messages/IdeaAsyncProfilerBundle.properties",
@@ -1549,8 +1573,8 @@
     {
       "path": "messages/IjentImplBundle.properties",
       "original": 40,
-      "present": 3,
-      "integrity_pass": 3
+      "present": 9,
+      "integrity_pass": 9
     },
     {
       "path": "messages/IjentSshUiBundle.properties",
@@ -1573,14 +1597,14 @@
     {
       "path": "messages/IndexingBundle.properties",
       "original": 59,
-      "present": 17,
-      "integrity_pass": 17
+      "present": 18,
+      "integrity_pass": 18
     },
     {
       "path": "messages/InlineCompletionBundle.properties",
       "original": 4,
-      "present": 1,
-      "integrity_pass": 1
+      "present": 2,
+      "integrity_pass": 2
     },
     {
       "path": "messages/InlineCompletionMessageBundle.properties",
@@ -1591,8 +1615,8 @@
     {
       "path": "messages/InspectionGadgetsBundle.properties",
       "original": 2512,
-      "present": 320,
-      "integrity_pass": 320
+      "present": 1017,
+      "integrity_pass": 1017
     },
     {
       "path": "messages/InspectionKtsBundle.properties",
@@ -1609,8 +1633,8 @@
     {
       "path": "messages/InspectionsBundle.properties",
       "original": 308,
-      "present": 115,
-      "integrity_pass": 115
+      "present": 156,
+      "integrity_pass": 156
     },
     {
       "path": "messages/InspectionsDeprecatedMessagesBundle.properties",
@@ -1627,8 +1651,8 @@
     {
       "path": "messages/IntentionPowerPackBundle.properties",
       "original": 151,
-      "present": 50,
-      "integrity_pass": 50
+      "present": 122,
+      "integrity_pass": 122
     },
     {
       "path": "messages/InternalActionsBundle.properties",
@@ -1675,26 +1699,26 @@
     {
       "path": "messages/JavaAnalysisBundle.properties",
       "original": 629,
-      "present": 74,
-      "integrity_pass": 74
+      "present": 188,
+      "integrity_pass": 188
     },
     {
       "path": "messages/JavaBundle.properties",
       "original": 2016,
-      "present": 455,
-      "integrity_pass": 455
+      "present": 923,
+      "integrity_pass": 923
     },
     {
       "path": "messages/JavaCompilationErrorBundle.properties",
       "original": 498,
-      "present": 73,
-      "integrity_pass": 73
+      "present": 132,
+      "integrity_pass": 132
     },
     {
       "path": "messages/JavaCompilerBundle.properties",
       "original": 322,
-      "present": 72,
-      "integrity_pass": 72
+      "present": 138,
+      "integrity_pass": 138
     },
     {
       "path": "messages/JavaCoverageBundle.properties",
@@ -1705,8 +1729,8 @@
     {
       "path": "messages/JavaDebuggerBundle.properties",
       "original": 575,
-      "present": 95,
-      "integrity_pass": 95
+      "present": 208,
+      "integrity_pass": 208
     },
     {
       "path": "messages/JavaDebuggerImplFrontendBundle.properties",
@@ -1735,8 +1759,8 @@
     {
       "path": "messages/JavaErrorBundle.properties",
       "original": 176,
-      "present": 46,
-      "integrity_pass": 46
+      "present": 56,
+      "integrity_pass": 56
     },
     {
       "path": "messages/JavaFXBundle.properties",
@@ -1759,8 +1783,8 @@
     {
       "path": "messages/JavaFrontbackBundle.properties",
       "original": 104,
-      "present": 35,
-      "integrity_pass": 35
+      "present": 61,
+      "integrity_pass": 61
     },
     {
       "path": "messages/JavaFxCssBundle.properties",
@@ -1789,8 +1813,8 @@
     {
       "path": "messages/JavaLessonsBundle.properties",
       "original": 97,
-      "present": 4,
-      "integrity_pass": 4
+      "present": 32,
+      "integrity_pass": 32
     },
     {
       "path": "messages/JavaLogpointsInspectionBundle.properties",
@@ -1807,18 +1831,18 @@
     {
       "path": "messages/JavaPsiBundle.properties",
       "original": 302,
-      "present": 119,
-      "integrity_pass": 119
+      "present": 129,
+      "integrity_pass": 129
     },
     {
       "path": "messages/JavaRefactoringBundle.properties",
       "original": 829,
-      "present": 231,
-      "integrity_pass": 231
+      "present": 365,
+      "integrity_pass": 365
     },
     {
       "path": "messages/JavaScriptBundle.properties",
-      "original": 2792,
+      "original": 2794,
       "present": 0,
       "integrity_pass": 0
     },
@@ -1855,8 +1879,8 @@
     {
       "path": "messages/JavaStartersBundle.properties",
       "original": 69,
-      "present": 27,
-      "integrity_pass": 27
+      "present": 39,
+      "integrity_pass": 39
     },
     {
       "path": "messages/JavaStructureViewBundle.properties",
@@ -1867,20 +1891,20 @@
     {
       "path": "messages/JavaSyntaxBundle.properties",
       "original": 178,
-      "present": 61,
-      "integrity_pass": 61
+      "present": 62,
+      "integrity_pass": 62
     },
     {
       "path": "messages/JavaTerminalBundle.properties",
       "original": 19,
-      "present": 6,
-      "integrity_pass": 6
+      "present": 8,
+      "integrity_pass": 8
     },
     {
       "path": "messages/JavaUiBundle.properties",
       "original": 713,
-      "present": 199,
-      "integrity_pass": 199
+      "present": 332,
+      "integrity_pass": 332
     },
     {
       "path": "messages/JavaeeJpsBundle.properties",
@@ -1915,14 +1939,14 @@
     {
       "path": "messages/JcefBundle.properties",
       "original": 32,
-      "present": 9,
-      "integrity_pass": 9
+      "present": 14,
+      "integrity_pass": 14
     },
     {
       "path": "messages/JetBrainsAcademyWelcomeScreenBundle.properties",
       "original": 18,
-      "present": 4,
-      "integrity_pass": 4
+      "present": 7,
+      "integrity_pass": 7
     },
     {
       "path": "messages/JpaBundle.properties",
@@ -1998,7 +2022,7 @@
     },
     {
       "path": "messages/JunieRpcBundle.properties",
-      "original": 20,
+      "original": 18,
       "present": 0,
       "integrity_pass": 0
     },
@@ -2034,9 +2058,9 @@
     },
     {
       "path": "messages/KeyMapBundle.properties",
-      "original": 88,
-      "present": 42,
-      "integrity_pass": 42
+      "original": 115,
+      "present": 56,
+      "integrity_pass": 56
     },
     {
       "path": "messages/KonanBundle.properties",
@@ -2112,9 +2136,9 @@
     },
     {
       "path": "messages/KotlinBundle.properties",
-      "original": 2936,
-      "present": 691,
-      "integrity_pass": 691
+      "original": 2937,
+      "present": 1594,
+      "integrity_pass": 1594
     },
     {
       "path": "messages/KotlinCodeInsightBundle.properties",
@@ -2149,8 +2173,8 @@
     {
       "path": "messages/KotlinDebuggerFeedbackSurveyBundle.properties",
       "original": 13,
-      "present": 2,
-      "integrity_pass": 2
+      "present": 4,
+      "integrity_pass": 4
     },
     {
       "path": "messages/KotlinDevBundle.properties",
@@ -2406,7 +2430,7 @@
     },
     {
       "path": "messages/LLMInstallerBundle.properties",
-      "original": 120,
+      "original": 121,
       "present": 0,
       "integrity_pass": 0
     },
@@ -2425,14 +2449,14 @@
     {
       "path": "messages/LangBundle.properties",
       "original": 610,
-      "present": 245,
-      "integrity_pass": 245
+      "present": 341,
+      "integrity_pass": 341
     },
     {
       "path": "messages/LangCoreBundle.properties",
       "original": 7,
-      "present": 1,
-      "integrity_pass": 1
+      "present": 4,
+      "integrity_pass": 4
     },
     {
       "path": "messages/LanguageAndRegionBundle.properties",
@@ -2472,15 +2496,15 @@
     },
     {
       "path": "messages/LiquibaseBundle.properties",
-      "original": 357,
+      "original": 358,
       "present": 0,
       "integrity_pass": 0
     },
     {
       "path": "messages/LocalHistoryBundle.properties",
       "original": 91,
-      "present": 32,
-      "integrity_pass": 32
+      "present": 47,
+      "integrity_pass": 47
     },
     {
       "path": "messages/LocalLaunchBundle.properties",
@@ -2491,8 +2515,8 @@
     {
       "path": "messages/LocalizationFeedbackMessagesBundle.properties",
       "original": 36,
-      "present": 26,
-      "integrity_pass": 26
+      "present": 30,
+      "integrity_pass": 30
     },
     {
       "path": "messages/LogCaptureBundle.properties",
@@ -2514,9 +2538,9 @@
     },
     {
       "path": "messages/LspBundle.properties",
-      "original": 45,
-      "present": 9,
-      "integrity_pass": 9
+      "original": 48,
+      "present": 22,
+      "integrity_pass": 22
     },
     {
       "path": "messages/LspUiBundle.properties",
@@ -2533,14 +2557,14 @@
     {
       "path": "messages/MacroBundle.properties",
       "original": 7,
-      "present": 1,
-      "integrity_pass": 1
+      "present": 2,
+      "integrity_pass": 2
     },
     {
       "path": "messages/ManifestBundle.properties",
       "original": 19,
-      "present": 2,
-      "integrity_pass": 2
+      "present": 11,
+      "integrity_pass": 11
     },
     {
       "path": "messages/MarkdownBundle.properties",
@@ -2563,20 +2587,20 @@
     {
       "path": "messages/MavenConfigurableBundle.properties",
       "original": 173,
-      "present": 54,
-      "integrity_pass": 54
+      "present": 73,
+      "integrity_pass": 73
     },
     {
       "path": "messages/MavenConsoleBundle.properties",
       "original": 2,
-      "present": 0,
-      "integrity_pass": 0
+      "present": 2,
+      "integrity_pass": 2
     },
     {
       "path": "messages/MavenDomBundle.properties",
       "original": 93,
-      "present": 29,
-      "integrity_pass": 29
+      "present": 56,
+      "integrity_pass": 56
     },
     {
       "path": "messages/MavenExtBundle.properties",
@@ -2593,44 +2617,44 @@
     {
       "path": "messages/MavenIndicesBundle.properties",
       "original": 13,
-      "present": 2,
-      "integrity_pass": 2
+      "present": 3,
+      "integrity_pass": 3
     },
     {
       "path": "messages/MavenJpsBundle.properties",
       "original": 7,
-      "present": 2,
-      "integrity_pass": 2
+      "present": 3,
+      "integrity_pass": 3
     },
     {
       "path": "messages/MavenProjectBundle.properties",
       "original": 247,
-      "present": 96,
-      "integrity_pass": 96
+      "present": 141,
+      "integrity_pass": 141
     },
     {
       "path": "messages/MavenRunnerBundle.properties",
       "original": 107,
-      "present": 33,
-      "integrity_pass": 33
+      "present": 54,
+      "integrity_pass": 54
     },
     {
       "path": "messages/MavenSyncBundle.properties",
       "original": 99,
-      "present": 17,
-      "integrity_pass": 17
+      "present": 37,
+      "integrity_pass": 37
     },
     {
       "path": "messages/MavenTasksBundle.properties",
       "original": 15,
-      "present": 7,
-      "integrity_pass": 7
+      "present": 9,
+      "integrity_pass": 9
     },
     {
       "path": "messages/MavenWizardBundle.properties",
       "original": 53,
-      "present": 18,
-      "integrity_pass": 18
+      "present": 27,
+      "integrity_pass": 27
     },
     {
       "path": "messages/McpServerBundle.properties",
@@ -2665,8 +2689,8 @@
     {
       "path": "messages/MicroservicesBundle.properties",
       "original": 124,
-      "present": 22,
-      "integrity_pass": 22
+      "present": 46,
+      "integrity_pass": 46
     },
     {
       "path": "messages/MicroservicesConfigBundle.properties",
@@ -2713,20 +2737,20 @@
     {
       "path": "messages/NavBarFrontendBundle.properties",
       "original": 28,
-      "present": 13,
-      "integrity_pass": 13
+      "present": 21,
+      "integrity_pass": 21
     },
     {
       "path": "messages/NewUiOnboardingBundle.properties",
       "original": 29,
-      "present": 9,
-      "integrity_pass": 9
+      "present": 15,
+      "integrity_pass": 15
     },
     {
       "path": "messages/NewUsersOnboardingBundle.properties",
       "original": 11,
-      "present": 3,
-      "integrity_pass": 3
+      "present": 7,
+      "integrity_pass": 7
     },
     {
       "path": "messages/NextEditAgentDelegationCommonBundle.properties",
@@ -2754,15 +2778,15 @@
     },
     {
       "path": "messages/NonModalWelcomeScreenBundle.properties",
-      "original": 32,
-      "present": 19,
-      "integrity_pass": 19
+      "original": 37,
+      "present": 29,
+      "integrity_pass": 29
     },
     {
       "path": "messages/OptionsBundle.properties",
       "original": 555,
-      "present": 112,
-      "integrity_pass": 112
+      "present": 265,
+      "integrity_pass": 265
     },
     {
       "path": "messages/PackageCheckerBundle.properties",
@@ -2809,8 +2833,8 @@
     {
       "path": "messages/PlatformEditorBundle.properties",
       "original": 29,
-      "present": 12,
-      "integrity_pass": 12
+      "present": 13,
+      "integrity_pass": 13
     },
     {
       "path": "messages/PlatformFrontendSplitBaseBundle.properties",
@@ -2820,7 +2844,7 @@
     },
     {
       "path": "messages/PlatformFrontendSplitBundle.properties",
-      "original": 229,
+      "original": 228,
       "present": 0,
       "integrity_pass": 0
     },
@@ -2833,8 +2857,8 @@
     {
       "path": "messages/PlatformInternalBundle.properties",
       "original": 45,
-      "present": 14,
-      "integrity_pass": 14
+      "present": 27,
+      "integrity_pass": 27
     },
     {
       "path": "messages/PlatformSplitBundle.properties",
@@ -2857,14 +2881,14 @@
     {
       "path": "messages/PluginPageFeedbackMessagesBundle.properties",
       "original": 13,
-      "present": 4,
-      "integrity_pass": 4
+      "present": 5,
+      "integrity_pass": 5
     },
     {
       "path": "messages/PolySymbolsBundle.properties",
       "original": 21,
-      "present": 8,
-      "integrity_pass": 8
+      "present": 9,
+      "integrity_pass": 9
     },
     {
       "path": "messages/PostCssBundle.properties",
@@ -2887,8 +2911,8 @@
     {
       "path": "messages/ProblemsViewBundle.properties",
       "original": 14,
-      "present": 5,
-      "integrity_pass": 5
+      "present": 9,
+      "integrity_pass": 9
     },
     {
       "path": "messages/ProcessHandshakeBundle.properties",
@@ -2899,20 +2923,20 @@
     {
       "path": "messages/ProjectBundle.properties",
       "original": 281,
-      "present": 79,
-      "integrity_pass": 79
+      "present": 146,
+      "integrity_pass": 146
     },
     {
       "path": "messages/ProjectConceptBundle.properties",
       "original": 40,
-      "present": 23,
-      "integrity_pass": 23
+      "present": 28,
+      "integrity_pass": 28
     },
     {
       "path": "messages/ProjectModelBundle.properties",
       "original": 27,
-      "present": 11,
-      "integrity_pass": 11
+      "present": 15,
+      "integrity_pass": 15
     },
     {
       "path": "messages/ProjectViewBundle.properties",
@@ -2928,7 +2952,13 @@
     },
     {
       "path": "messages/QodanaBundle.properties",
-      "original": 501,
+      "original": 502,
+      "present": 0,
+      "integrity_pass": 0
+    },
+    {
+      "path": "messages/QodanaDartBundle.properties",
+      "original": 17,
       "present": 0,
       "integrity_pass": 0
     },
@@ -2947,8 +2977,14 @@
     {
       "path": "messages/QuickFixBundle.properties",
       "original": 376,
-      "present": 73,
-      "integrity_pass": 73
+      "present": 297,
+      "integrity_pass": 297
+    },
+    {
+      "path": "messages/ROIFeedbackBundle.properties",
+      "original": 3,
+      "present": 0,
+      "integrity_pass": 0
     },
     {
       "path": "messages/RSBundle.properties",
@@ -3007,8 +3043,8 @@
     {
       "path": "messages/RefactorJBundle.properties",
       "original": 40,
-      "present": 4,
-      "integrity_pass": 4
+      "present": 19,
+      "integrity_pass": 19
     },
     {
       "path": "messages/RefactorXBundle.properties",
@@ -3019,8 +3055,8 @@
     {
       "path": "messages/RefactoringBundle.properties",
       "original": 523,
-      "present": 181,
-      "integrity_pass": 181
+      "present": 259,
+      "integrity_pass": 259
     },
     {
       "path": "messages/RegExpBundle.properties",
@@ -3037,8 +3073,8 @@
     {
       "path": "messages/RemoteBundle.properties",
       "original": 5,
-      "present": 2,
-      "integrity_pass": 2
+      "present": 3,
+      "integrity_pass": 3
     },
     {
       "path": "messages/RemoteControllerBundle.properties",
@@ -3061,8 +3097,8 @@
     {
       "path": "messages/RemoteDevUtilBundle.properties",
       "original": 28,
-      "present": 6,
-      "integrity_pass": 6
+      "present": 16,
+      "integrity_pass": 16
     },
     {
       "path": "messages/RemoteDevelopmentServerBundle.properties",
@@ -3115,8 +3151,8 @@
     {
       "path": "messages/RuntimeBundle.properties",
       "original": 17,
-      "present": 5,
-      "integrity_pass": 5
+      "present": 7,
+      "integrity_pass": 7
     },
     {
       "path": "messages/SASSBundle.properties",
@@ -3127,20 +3163,20 @@
     {
       "path": "messages/SSRBundle.properties",
       "original": 293,
-      "present": 57,
-      "integrity_pass": 57
+      "present": 76,
+      "integrity_pass": 76
     },
     {
       "path": "messages/ScriptDebuggerBundle.properties",
       "original": 6,
-      "present": 3,
-      "integrity_pass": 3
+      "present": 4,
+      "integrity_pass": 4
     },
     {
       "path": "messages/SecurityProblemsViewBundle.properties",
       "original": 6,
-      "present": 1,
-      "integrity_pass": 1
+      "present": 2,
+      "integrity_pass": 2
     },
     {
       "path": "messages/SessionNotesBundle.properties",
@@ -3157,8 +3193,8 @@
     {
       "path": "messages/SettingsSyncBundle.properties",
       "original": 149,
-      "present": 37,
-      "integrity_pass": 37
+      "present": 72,
+      "integrity_pass": 72
     },
     {
       "path": "messages/SettingsSyncJbaBundle.properties",
@@ -3181,20 +3217,8 @@
     {
       "path": "messages/SmRunnerBundle.properties",
       "original": 48,
-      "present": 20,
-      "integrity_pass": 20
-    },
-    {
-      "path": "messages/SpecBundle.properties",
-      "original": 5,
-      "present": 0,
-      "integrity_pass": 0
-    },
-    {
-      "path": "messages/SpecMcpBundle.properties",
-      "original": 1,
-      "present": 0,
-      "integrity_pass": 0
+      "present": 32,
+      "integrity_pass": 32
     },
     {
       "path": "messages/SpellCheckerBundle.properties",
@@ -3336,7 +3360,7 @@
     },
     {
       "path": "messages/SpringModulithBundle.properties",
-      "original": 25,
+      "original": 29,
       "present": 0,
       "integrity_pass": 0
     },
@@ -3415,8 +3439,8 @@
     {
       "path": "messages/StatisticsBundle.properties",
       "original": 47,
-      "present": 3,
-      "integrity_pass": 3
+      "present": 26,
+      "integrity_pass": 26
     },
     {
       "path": "messages/StructureViewBundle.properties",
@@ -3457,14 +3481,14 @@
     {
       "path": "messages/TaskApiBundle.properties",
       "original": 18,
-      "present": 9,
-      "integrity_pass": 9
+      "present": 10,
+      "integrity_pass": 10
     },
     {
       "path": "messages/TaskBundle.properties",
       "original": 246,
-      "present": 63,
-      "integrity_pass": 63
+      "present": 99,
+      "integrity_pass": 99
     },
     {
       "path": "messages/TerminalBundle.properties",
@@ -3504,7 +3528,7 @@
     },
     {
       "path": "messages/ThreadGuiBundle.properties",
-      "original": 724,
+      "original": 781,
       "present": 0,
       "integrity_pass": 0
     },
@@ -3516,7 +3540,7 @@
     },
     {
       "path": "messages/ThreadGuiHtmlBundle.properties",
-      "original": 7,
+      "original": 11,
       "present": 0,
       "integrity_pass": 0
     },
@@ -3565,8 +3589,8 @@
     {
       "path": "messages/ToolsBundle.properties",
       "original": 38,
-      "present": 13,
-      "integrity_pass": 13
+      "present": 23,
+      "integrity_pass": 23
     },
     {
       "path": "messages/TraceConsentBundle.properties",
@@ -3589,8 +3613,8 @@
     {
       "path": "messages/TypeMigrationBundle.properties",
       "original": 14,
-      "present": 0,
-      "integrity_pass": 0
+      "present": 7,
+      "integrity_pass": 7
     },
     {
       "path": "messages/TypeScriptCompilerBundle.properties",
@@ -3607,8 +3631,8 @@
     {
       "path": "messages/UIBundle.properties",
       "original": 318,
-      "present": 137,
-      "integrity_pass": 137
+      "present": 176,
+      "integrity_pass": 176
     },
     {
       "path": "messages/UiDfaBundle.properties",
@@ -3649,14 +3673,14 @@
     {
       "path": "messages/UpgradeFeedbackMessagesBundle.properties",
       "original": 23,
-      "present": 2,
-      "integrity_pass": 2
+      "present": 9,
+      "integrity_pass": 9
     },
     {
       "path": "messages/UsageViewBundle.properties",
       "original": 152,
-      "present": 43,
-      "integrity_pass": 43
+      "present": 63,
+      "integrity_pass": 63
     },
     {
       "path": "messages/UtilBundle.properties",
@@ -3667,14 +3691,14 @@
     {
       "path": "messages/UtilUiBundle.properties",
       "original": 5,
-      "present": 2,
-      "integrity_pass": 2
+      "present": 4,
+      "integrity_pass": 4
     },
     {
       "path": "messages/VMOptionsBundle.properties",
       "original": 112,
-      "present": 11,
-      "integrity_pass": 11
+      "present": 30,
+      "integrity_pass": 30
     },
     {
       "path": "messages/VcsBackendSplitBundle.properties",
@@ -3685,8 +3709,8 @@
     {
       "path": "messages/VcsBundle.properties",
       "original": 1248,
-      "present": 429,
-      "integrity_pass": 429
+      "present": 679,
+      "integrity_pass": 679
     },
     {
       "path": "messages/VcsFrontendBundle.properties",
@@ -3703,14 +3727,14 @@
     {
       "path": "messages/VcsLogBundle.properties",
       "original": 303,
-      "present": 91,
-      "integrity_pass": 91
+      "present": 165,
+      "integrity_pass": 165
     },
     {
       "path": "messages/VcsProductivityFeatures.properties",
       "original": 6,
-      "present": 1,
-      "integrity_pass": 1
+      "present": 5,
+      "integrity_pass": 5
     },
     {
       "path": "messages/ViteBundle.properties",
@@ -3775,8 +3799,8 @@
     {
       "path": "messages/WorkspaceModelIdeBundle.properties",
       "original": 6,
-      "present": 0,
-      "integrity_pass": 0
+      "present": 2,
+      "integrity_pass": 2
     },
     {
       "path": "messages/WorkspaceModelJpsBundle.properties",
@@ -3787,32 +3811,26 @@
     {
       "path": "messages/WslSatisfactionFeedbackBundle.properties",
       "original": 41,
-      "present": 3,
-      "integrity_pass": 3
-    },
-    {
-      "path": "messages/WysiwygBundle.properties",
-      "original": 72,
-      "present": 0,
-      "integrity_pass": 0
+      "present": 6,
+      "integrity_pass": 6
     },
     {
       "path": "messages/XDebuggerBundle.properties",
       "original": 324,
-      "present": 138,
-      "integrity_pass": 138
+      "present": 196,
+      "integrity_pass": 196
     },
     {
       "path": "messages/XDebuggerImplBundle.properties",
       "original": 32,
-      "present": 12,
-      "integrity_pass": 12
+      "present": 18,
+      "integrity_pass": 18
     },
     {
       "path": "messages/XDebuggerUiBundle.properties",
       "original": 56,
-      "present": 14,
-      "integrity_pass": 14
+      "present": 37,
+      "integrity_pass": 37
     },
     {
       "path": "messages/XLogpointBackendBundle.properties",
@@ -3937,8 +3955,8 @@
     {
       "path": "messages/searchEverywhereFrontendBundle.properties",
       "original": 6,
-      "present": 1,
-      "integrity_pass": 1
+      "present": 6,
+      "integrity_pass": 6
     },
     {
       "path": "messages/searchEverywhereMlBundle.properties",

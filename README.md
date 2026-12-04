@@ -23,7 +23,7 @@ O **Portuguese Brazilian Pack** aproxima a experiência do IntelliJ IDEA de quem
 
 Funciona **offline após a instalação** e contém recursos de texto e ícones, sem código executável próprio do plugin.
 
-| Na versão 0.7.2 | Detalhes |
+| Na versão 0.10.0 | Detalhes |
 | --- | --- |
 | Traduções | **10.311 mensagens** em 153 bundles de recursos |
 | Áreas contempladas | Interface, Java, Kotlin, Git, Maven, Gradle e depuração |
@@ -34,7 +34,7 @@ Funciona **offline após a instalação** e contém recursos de texto e ícones,
 
 ## Instalação
 
-1. Acesse [Releases](https://github.com/abraaowendel/Portuguese-Brazilian-Pack/releases) e, quando disponível, baixe o **ZIP instalável**: `IntelliJ-PTBR-0.7.2.zip`.
+1. Acesse [Releases](https://github.com/abraaowendel/Portuguese-Brazilian-Pack/releases) e, quando disponível, baixe o **ZIP instalável**: `IntelliJ-PTBR-0.10.0.zip`.
 2. No IntelliJ IDEA, abra **Settings → Plugins**.
 3. Clique na **engrenagem → Install Plugin from Disk…**.
 4. Selecione o ZIP **sem extrair** e reinicie a IDE.

@@ -1,0 +1,18 @@
+{
+  "version": "0.7.2",
+  "build": "263.7307.353",
+  "jars_examined": 2546,
+  "bundles_cataloged": 659,
+  "original_entries": 76530,
+  "ambiguous_keys_excluded": 8,
+  "public_source_eligible": 34924,
+  "translated": 10311,
+  "pending": 66219,
+  "coverage_percent": 13.4731,
+  "public_coverage_percent": 29.5241,
+  "translated_bundles": 153,
+  "distinct_source_texts_translated": 5870,
+  "distinct_portuguese_texts": 5334,
+  "specifically_authored_entries": 778,
+  "human_reviewed": 0
+}

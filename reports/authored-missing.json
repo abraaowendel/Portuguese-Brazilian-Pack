@@ -1,1 +1,594 @@
-[]
+[
+  {
+    "path": "messages/EditorBundle.properties",
+    "key": "editor.accessible.name"
+  },
+  {
+    "path": "messages/GitBundle.properties",
+    "key": "common.no.active.branch"
+  },
+  {
+    "path": "messages/TerminalBundle.properties",
+    "key": "action.Terminal.SendShortcut.text"
+  },
+  {
+    "path": "messages/TerminalBundle.properties",
+    "key": "action.Terminal.SendShortcut.detailed.text"
+  },
+  {
+    "path": "messages/TerminalBundle.properties",
+    "key": "action.Terminal.NewTab.text"
+  },
+  {
+    "path": "messages/TerminalBundle.properties",
+    "key": "action.Terminal.NewTab.description"
+  },
+  {
+    "path": "messages/TerminalBundle.properties",
+    "key": "action.Terminal.CloseTab.text"
+  },
+  {
+    "path": "messages/TerminalBundle.properties",
+    "key": "action.Terminal.SwitchFocusToEditor.text"
+  },
+  {
+    "path": "messages/TerminalBundle.properties",
+    "key": "action.Terminal.MoveToolWindowTabRight.text"
+  },
+  {
+    "path": "messages/TerminalBundle.properties",
+    "key": "action.Terminal.MoveToolWindowTabLeft.text"
+  },
+  {
+    "path": "messages/TerminalBundle.properties",
+    "key": "action.Terminal.MoveToEditor.text"
+  },
+  {
+    "path": "messages/TerminalBundle.properties",
+    "key": "action.Terminal.RenameSession.text"
+  },
+  {
+    "path": "messages/TerminalBundle.properties",
+    "key": "action.Terminal.RenameSessionInEditor.text"
+  },
+  {
+    "path": "messages/TerminalBundle.properties",
+    "key": "action.Terminal.RenameSessionInEditor.description"
+  },
+  {
+    "path": "messages/ProjectBundle.properties",
+    "key": "sdk"
+  },
+  {
+    "path": "messages/ProjectBundle.properties",
+    "key": "sdk.java.name"
+  },
+  {
+    "path": "messages/IdeBundle.properties",
+    "key": "pull.option.ff.only"
+  },
+  {
+    "path": "messages/IdeBundle.properties",
+    "key": "pull.option.no.ff"
+  },
+  {
+    "path": "messages/IdeBundle.properties",
+    "key": "pull.option.squash.commit"
+  },
+  {
+    "path": "messages/IdeBundle.properties",
+    "key": "pull.option.rebase"
+  },
+  {
+    "path": "messages/IdeBundle.properties",
+    "key": "operation.action.message"
+  },
+  {
+    "path": "messages/IdeBundle.properties",
+    "key": "rebase.abort.and.rollback.dialog.message"
+  },
+  {
+    "path": "messages/IdeBundle.properties",
+    "key": "rebase.abort.notification.warning.rollback.failed.with.repo.message"
+  },
+  {
+    "path": "messages/IdeBundle.properties",
+    "key": "rebase.abort.rollback.successful.rebase.dialog.message"
+  },
+  {
+    "path": "messages/IdeBundle.properties",
+    "key": "rebase.confirmation.dialog.published.commits.message.first"
+  },
+  {
+    "path": "messages/IdeBundle.properties",
+    "key": "rebase.confirmation.dialog.published.commits.message.second"
+  },
+  {
+    "path": "messages/IdeBundle.properties",
+    "key": "rebase.conflict.diff.dialog.right.with.branch.title"
+  },
+  {
+    "path": "messages/IdeBundle.properties",
+    "key": "rebase.dialog.error.rebase.in.progress"
+  },
+  {
+    "path": "messages/IdeBundle.properties",
+    "key": "rebase.option.onto"
+  },
+  {
+    "path": "messages/IdeBundle.properties",
+    "key": "rebase.option.update.refs"
+  },
+  {
+    "path": "messages/IdeBundle.properties",
+    "key": "rebase.option.keep.empty"
+  },
+  {
+    "path": "messages/IdeBundle.properties",
+    "key": "rebase.option.autosquash"
+  },
+  {
+    "path": "messages/IdeBundle.properties",
+    "key": "rebase.option.no.autosquash"
+  },
+  {
+    "path": "messages/IdeBundle.properties",
+    "key": "rebase.help.rebase.branch"
+  },
+  {
+    "path": "messages/IdeBundle.properties",
+    "key": "rebase.log.commit.editing.action.commit.not.in.head.error.text"
+  },
+  {
+    "path": "messages/TerminalBundle.properties",
+    "key": "action.Terminal.OpenInTerminal.text"
+  },
+  {
+    "path": "messages/TerminalBundle.properties",
+    "key": "action.Terminal.OpenInTerminal.description"
+  },
+  {
+    "path": "messages/TerminalBundle.properties",
+    "key": "action.Terminal.CopySelectedText.text"
+  },
+  {
+    "path": "messages/TerminalBundle.properties",
+    "key": "action.Terminal.CopySelectedText.description"
+  },
+  {
+    "path": "messages/TerminalBundle.properties",
+    "key": "action.Terminal.Paste.text"
+  },
+  {
+    "path": "messages/TerminalBundle.properties",
+    "key": "action.Terminal.Paste.description"
+  },
+  {
+    "path": "messages/TerminalBundle.properties",
+    "key": "action.Terminal.PasteFromHistory.text"
+  },
+  {
+    "path": "messages/TerminalBundle.properties",
+    "key": "action.Terminal.PasteFromHistory.description"
+  },
+  {
+    "path": "messages/TerminalBundle.properties",
+    "key": "action.Terminal.PasteSelection.text"
+  },
+  {
+    "path": "messages/TerminalBundle.properties",
+    "key": "action.Terminal.PasteSelection.GoToAction.text"
+  },
+  {
+    "path": "messages/TerminalBundle.properties",
+    "key": "action.Terminal.PasteSelection.description"
+  },
+  {
+    "path": "messages/TerminalBundle.properties",
+    "key": "action.Terminal.SelectAll.text"
+  },
+  {
+    "path": "messages/TerminalBundle.properties",
+    "key": "action.Terminal.SelectAll.GoToAction.text"
+  },
+  {
+    "path": "messages/TerminalBundle.properties",
+    "key": "action.Terminal.SelectAll.description"
+  },
+  {
+    "path": "messages/TerminalBundle.properties",
+    "key": "action.Terminal.CreateRectangularSelectionOnMouseDrag.text"
+  },
+  {
+    "path": "messages/TerminalBundle.properties",
+    "key": "action.Terminal.SmartCommandExecution.Run.text"
+  },
+  {
+    "path": "messages/TerminalBundle.properties",
+    "key": "action.Terminal.SmartCommandExecution.Run.description"
+  },
+  {
+    "path": "messages/TerminalBundle.properties",
+    "key": "action.Terminal.SmartCommandExecution.Debug.text"
+  },
+  {
+    "path": "messages/TerminalBundle.properties",
+    "key": "action.Terminal.SmartCommandExecution.Debug.description"
+  },
+  {
+    "path": "messages/TerminalBundle.properties",
+    "key": "action.RenameSession.newSessionName.label"
+  },
+  {
+    "path": "messages/TerminalBundle.properties",
+    "key": "action.TerminalNewPredefinedSession.text"
+  },
+  {
+    "path": "messages/TerminalBundle.properties",
+    "key": "action.Terminal.ToggleEmulatorBadge.text"
+  },
+  {
+    "path": "messages/TerminalBundle.properties",
+    "key": "action.Terminal.ToggleEmulatorBadge.description"
+  },
+  {
+    "path": "messages/TerminalBundle.properties",
+    "key": "terminal.aiAgents.junie.installActionText"
+  },
+  {
+    "path": "messages/TerminalBundle.properties",
+    "key": "terminal.aiAgents.junie.secondaryText"
+  },
+  {
+    "path": "messages/TerminalBundle.properties",
+    "key": "action.Terminal.Find.text"
+  },
+  {
+    "path": "messages/TerminalBundle.properties",
+    "key": "action.Terminal.Find.GoToAction.text"
+  },
+  {
+    "path": "messages/TerminalBundle.properties",
+    "key": "action.Terminal.ClearBuffer.text"
+  },
+  {
+    "path": "messages/TerminalBundle.properties",
+    "key": "action.Terminal.CommandCompletion.text"
+  },
+  {
+    "path": "messages/TerminalBundle.properties",
+    "key": "action.Terminal.Completion.ShowFeedbackNotification.text"
+  },
+  {
+    "path": "messages/TerminalBundle.properties",
+    "key": "action.Terminal.Completion.ShowFeedbackNotification.description"
+  },
+  {
+    "path": "messages/TerminalBundle.properties",
+    "key": "action.Terminal.CommandCompletion.Invoke.text"
+  },
+  {
+    "path": "messages/TerminalBundle.properties",
+    "key": "action.Terminal.CommandCompletion.Invoke.GoToAction.text"
+  },
+  {
+    "path": "messages/TerminalBundle.properties",
+    "key": "action.Terminal.CommandCompletion.InsertSuggestion.text"
+  },
+  {
+    "path": "messages/TerminalBundle.properties",
+    "key": "action.Terminal.CommandCompletion.InsertSuggestion.GoToAction.text"
+  },
+  {
+    "path": "messages/TerminalBundle.properties",
+    "key": "action.Terminal.CommandCompletion.SelectSuggestionAbove.text"
+  },
+  {
+    "path": "messages/TerminalBundle.properties",
+    "key": "action.Terminal.CommandCompletion.SelectSuggestionAbove.GoToAction.text"
+  },
+  {
+    "path": "messages/TerminalBundle.properties",
+    "key": "action.Terminal.CommandCompletion.SelectSuggestionBelow.text"
+  },
+  {
+    "path": "messages/TerminalBundle.properties",
+    "key": "action.Terminal.CommandCompletion.SelectSuggestionBelow.GoToAction.text"
+  },
+  {
+    "path": "messages/TerminalBundle.properties",
+    "key": "action.Terminal.InsertInlineCompletion.text"
+  },
+  {
+    "path": "messages/TerminalBundle.properties",
+    "key": "action.Terminal.InsertInlineCompletion.GoToAction.text"
+  },
+  {
+    "path": "messages/TerminalBundle.properties",
+    "key": "action.Terminal.ShowDocumentation.text"
+  },
+  {
+    "path": "messages/TerminalBundle.properties",
+    "key": "action.Terminal.CloseSession.text"
+  },
+  {
+    "path": "messages/TerminalBundle.properties",
+    "key": "action.Terminal.CloseSession.description"
+  },
+  {
+    "path": "messages/TerminalBundle.properties",
+    "key": "action.Terminal.ClearPrompt.text"
+  },
+  {
+    "path": "messages/TerminalBundle.properties",
+    "key": "action.Terminal.CopyBlock.text"
+  },
+  {
+    "path": "messages/TerminalBundle.properties",
+    "key": "action.Terminal.InterruptCommand.text"
+  },
+  {
+    "path": "messages/TerminalBundle.properties",
+    "key": "action.Terminal.SelectLastBlock.text"
+  },
+  {
+    "path": "messages/TerminalBundle.properties",
+    "key": "action.Terminal.SelectPrompt.text"
+  },
+  {
+    "path": "messages/TerminalBundle.properties",
+    "key": "action.Terminal.SelectBlockAbove.text"
+  },
+  {
+    "path": "messages/TerminalBundle.properties",
+    "key": "action.Terminal.SelectBlockBelow.text"
+  },
+  {
+    "path": "messages/TerminalBundle.properties",
+    "key": "action.Terminal.ExpandBlockSelectionAbove.text"
+  },
+  {
+    "path": "messages/TerminalBundle.properties",
+    "key": "action.Terminal.ExpandBlockSelectionBelow.text"
+  },
+  {
+    "path": "messages/TerminalBundle.properties",
+    "key": "action.Terminal.MoveCaretToLineStart.text"
+  },
+  {
+    "path": "messages/TerminalBundle.properties",
+    "key": "action.Terminal.MoveCaretToLineEnd.text"
+  },
+  {
+    "path": "messages/TerminalBundle.properties",
+    "key": "action.Terminal.DeletePreviousWord.text"
+  },
+  {
+    "path": "messages/TerminalBundle.properties",
+    "key": "action.Terminal.SearchInCommandHistory.text"
+  },
+  {
+    "path": "messages/TerminalBundle.properties",
+    "key": "action.Terminal.LineUp.text"
+  },
+  {
+    "path": "messages/TerminalBundle.properties",
+    "key": "action.Terminal.LineUp.GoToAction.text"
+  },
+  {
+    "path": "messages/TerminalBundle.properties",
+    "key": "action.Terminal.LineDown.text"
+  },
+  {
+    "path": "messages/TerminalBundle.properties",
+    "key": "action.Terminal.LineDown.GoToAction.text"
+  },
+  {
+    "path": "messages/TerminalBundle.properties",
+    "key": "action.Terminal.PageUp.text"
+  },
+  {
+    "path": "messages/TerminalBundle.properties",
+    "key": "action.Terminal.PageUp.GoToAction.text"
+  },
+  {
+    "path": "messages/TerminalBundle.properties",
+    "key": "action.Terminal.PageDown.text"
+  },
+  {
+    "path": "messages/TerminalBundle.properties",
+    "key": "action.Terminal.PageDown.GoToAction.text"
+  },
+  {
+    "path": "messages/TerminalBundle.properties",
+    "key": "group.Terminal.PromptStyle.text"
+  },
+  {
+    "path": "messages/TerminalBundle.properties",
+    "key": "action.Terminal.UseSingleLinePrompt.text"
+  },
+  {
+    "path": "messages/TerminalBundle.properties",
+    "key": "action.Terminal.UseDoubleLinePrompt.text"
+  },
+  {
+    "path": "messages/TerminalBundle.properties",
+    "key": "action.Terminal.UseShellPrompt.text"
+  },
+  {
+    "path": "messages/TerminalBundle.properties",
+    "key": "group.Terminal.Engine.text"
+  },
+  {
+    "path": "messages/TerminalBundle.properties",
+    "key": "action.Terminal.Settings.text"
+  },
+  {
+    "path": "messages/TerminalBundle.properties",
+    "key": "action.Terminal.CommandCompletionSettings.text"
+  },
+  {
+    "path": "messages/TerminalBundle.properties",
+    "key": "local.terminal.default.name"
+  },
+  {
+    "path": "messages/TerminalBundle.properties",
+    "key": "remote.terminal.default.name"
+  },
+  {
+    "path": "messages/TerminalBundle.properties",
+    "key": "settings.enable.new.ui"
+  },
+  {
+    "path": "messages/TerminalBundle.properties",
+    "key": "settings.enforce.minimum.contrast.ratio"
+  },
+  {
+    "path": "messages/TerminalBundle.properties",
+    "key": "settings.show.separators.between.blocks"
+  },
+  {
+    "path": "messages/TerminalBundle.properties",
+    "key": "settings.prompt.style"
+  },
+  {
+    "path": "messages/TerminalBundle.properties",
+    "key": "settings.singleLine.prompt"
+  },
+  {
+    "path": "messages/TerminalBundle.properties",
+    "key": "settings.doubleLine.prompt"
+  },
+  {
+    "path": "messages/TerminalBundle.properties",
+    "key": "settings.shell.prompt"
+  },
+  {
+    "path": "messages/TerminalBundle.properties",
+    "key": "settings.start.directory"
+  },
+  {
+    "path": "messages/TerminalBundle.properties",
+    "key": "settings.start.directory.browseFolder.description"
+  },
+  {
+    "path": "messages/TerminalBundle.properties",
+    "key": "settings.environment.variables"
+  },
+  {
+    "path": "messages/TerminalBundle.properties",
+    "key": "settings.shell.path"
+  },
+  {
+    "path": "messages/TerminalBundle.properties",
+    "key": "settings.tab.name"
+  },
+  {
+    "path": "messages/TerminalBundle.properties",
+    "key": "settings.show.application.title"
+  },
+  {
+    "path": "messages/TerminalBundle.properties",
+    "key": "settings.show.application.title.command.running"
+  },
+  {
+    "path": "messages/TerminalBundle.properties",
+    "key": "settings.show.application.title.always"
+  },
+  {
+    "path": "messages/TerminalBundle.properties",
+    "key": "settings.font.name"
+  },
+  {
+    "path": "messages/TerminalBundle.properties",
+    "key": "settings.fallback.font.name"
+  },
+  {
+    "path": "messages/TerminalBundle.properties",
+    "key": "settings.font.size"
+  },
+  {
+    "path": "messages/TerminalBundle.properties",
+    "key": "settings.line.height"
+  },
+  {
+    "path": "messages/TerminalBundle.properties",
+    "key": "settings.column.width"
+  },
+  {
+    "path": "messages/TerminalBundle.properties",
+    "key": "settings.colors"
+  },
+  {
+    "path": "messages/TerminalBundle.properties",
+    "key": "settings.audible.bell"
+  },
+  {
+    "path": "messages/TerminalBundle.properties",
+    "key": "settings.close.session.when.it.ends"
+  },
+  {
+    "path": "messages/TerminalBundle.properties",
+    "key": "settings.mouse.reporting"
+  },
+  {
+    "path": "messages/TerminalBundle.properties",
+    "key": "settings.move.focus.to.editor.with"
+  },
+  {
+    "path": "messages/TerminalBundle.properties",
+    "key": "settings.copy.to.clipboard.on.selection"
+  },
+  {
+    "path": "messages/TerminalBundle.properties",
+    "key": "settings.paste.on.middle.mouse.button.click"
+  },
+  {
+    "path": "messages/TerminalBundle.properties",
+    "key": "settings.override.ide.shortcuts"
+  },
+  {
+    "path": "messages/TerminalBundle.properties",
+    "key": "settings.configure.terminal.keybindings"
+  },
+  {
+    "path": "messages/TerminalBundle.properties",
+    "key": "settings.shell.integration"
+  },
+  {
+    "path": "messages/TerminalBundle.properties",
+    "key": "settings.highlight.hyperlinks"
+  },
+  {
+    "path": "messages/TerminalBundle.properties",
+    "key": "settings.use.option.as.meta.key.label"
+  },
+  {
+    "path": "messages/TerminalBundle.properties",
+    "key": "settings.cursor.shape.label"
+  },
+  {
+    "path": "messages/TerminalBundle.properties",
+    "key": "settings.terminal.project.settings"
+  },
+  {
+    "path": "messages/TerminalBundle.properties",
+    "key": "settings.terminal.font.settings"
+  },
+  {
+    "path": "messages/TerminalBundle.properties",
+    "key": "settings.terminal.application.settings"
+  },
+  {
+    "path": "messages/TerminalBundle.properties",
+    "key": "settings.shell.language"
+  },
+  {
+    "path": "messages/TerminalBundle.properties",
+    "key": "settings.terminal.engine"
+  },
+  {
+    "path": "messages/InspectionGadgetsBundle.properties",
+    "key": "logger.name.option"
+  }
+]

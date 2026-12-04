@@ -1,11 +1,11 @@
 {
   "DatabaseTools": {
-    "original": 4894,
+    "original": 4905,
     "translated": 0
   },
   "Groovy": {
     "original": 1435,
-    "translated": 452
+    "translated": 691
   },
   "JPA": {
     "original": 328,
@@ -20,19 +20,19 @@
     "translated": 0
   },
   "Kotlin": {
-    "original": 4082,
-    "translated": 691
+    "original": 4083,
+    "translated": 1594
   },
   "Platform": {
-    "original": 18571,
-    "translated": 6057
+    "original": 18624,
+    "translated": 9241
   },
   "Spring": {
     "original": 664,
     "translated": 0
   },
   "air-plugin": {
-    "original": 6582,
+    "original": 6626,
     "translated": 0
   },
   "android-gradle-declarative-lang-ide": {
@@ -49,6 +49,10 @@
   },
   "charts-plugin": {
     "original": 154,
+    "translated": 0
+  },
+  "chromeConnect": {
+    "original": 2,
     "translated": 0
   },
   "clouds-docker-gateway": {
@@ -93,10 +97,10 @@
   },
   "dev": {
     "original": 198,
-    "translated": 4
+    "translated": 13
   },
   "dfa-analysis-plugin": {
-    "original": 307,
+    "original": 317,
     "translated": 0
   },
   "eclipse": {
@@ -116,7 +120,7 @@
     "translated": 0
   },
   "fullLine": {
-    "original": 784,
+    "original": 785,
     "translated": 0
   },
   "gateway-plugin": {
@@ -129,7 +133,7 @@
   },
   "gradle-plugin": {
     "original": 483,
-    "translated": 104
+    "translated": 209
   },
   "grazie": {
     "original": 158,
@@ -157,7 +161,7 @@
   },
   "java": {
     "original": 11141,
-    "translated": 1999
+    "translated": 4222
   },
   "java-byteCodeViewer": {
     "original": 9,
@@ -240,12 +244,12 @@
     "translated": 0
   },
   "javascript-plugin": {
-    "original": 3078,
+    "original": 3080,
     "translated": 0
   },
   "jcef-plugin": {
     "original": 32,
-    "translated": 9
+    "translated": 14
   },
   "json": {
     "original": 236,
@@ -272,7 +276,7 @@
     "translated": 0
   },
   "liquibase": {
-    "original": 357,
+    "original": 358,
     "translated": 0
   },
   "lombok": {
@@ -289,7 +293,7 @@
   },
   "maven-plugin": {
     "original": 820,
-    "translated": 258
+    "translated": 405
   },
   "mcpserver-plugin": {
     "original": 231,
@@ -328,12 +332,12 @@
     "translated": 0
   },
   "platform-daemon-plugin": {
-    "original": 279,
+    "original": 321,
     "translated": 0
   },
   "platform-execution-serviceView-plugin": {
     "original": 21,
-    "translated": 8
+    "translated": 14
   },
   "platform-images": {
     "original": 84,
@@ -341,11 +345,11 @@
   },
   "platform-navbar-plugin": {
     "original": 28,
-    "translated": 13
+    "translated": 21
   },
   "platform-problemView-plugin": {
     "original": 20,
-    "translated": 6
+    "translated": 11
   },
   "platform-ssh-plugin": {
     "original": 216,
@@ -353,7 +357,7 @@
   },
   "platform-structuralSearch-plugin": {
     "original": 293,
-    "translated": 57
+    "translated": 76
   },
   "platform-structureView-plugin": {
     "original": 16,
@@ -361,11 +365,11 @@
   },
   "platform-tasks-plugin": {
     "original": 264,
-    "translated": 72
+    "translated": 109
   },
   "platform-testRunner-plugin": {
     "original": 96,
-    "translated": 20
+    "translated": 32
   },
   "platform-todo-plugin": {
     "original": 4,
@@ -373,7 +377,7 @@
   },
   "platform-vcs-plugin": {
     "original": 317,
-    "translated": 92
+    "translated": 170
   },
   "postcss-plugin": {
     "original": 39,
@@ -392,7 +396,7 @@
     "translated": 0
   },
   "qodana": {
-    "original": 539,
+    "original": 557,
     "translated": 0
   },
   "quarkus": {
@@ -404,7 +408,7 @@
     "translated": 0
   },
   "remdev-plugin": {
-    "original": 739,
+    "original": 738,
     "translated": 0
   },
   "remote-dev-server": {
@@ -456,7 +460,7 @@
     "translated": 0
   },
   "spring-modulith": {
-    "original": 25,
+    "original": 29,
     "translated": 0
   },
   "spring-mvc-plugin": {
@@ -520,19 +524,19 @@
     "translated": 0
   },
   "vcs-git": {
-    "original": 1904,
-    "translated": 459
+    "original": 1912,
+    "translated": 860
   },
   "vcs-git-commit-modal": {
     "original": 2,
     "translated": 0
   },
   "vcs-github": {
-    "original": 452,
+    "original": 459,
     "translated": 0
   },
   "vcs-gitlab": {
-    "original": 265,
+    "original": 269,
     "translated": 0
   },
   "vitejs": {

@@ -1,7 +1,231 @@
 [
   {
     "path": "messages/ActionsBundle.properties",
+    "key": "action.Compare.SameVersion.text",
+    "issues": [
+      "mnemonic-_"
+    ]
+  },
+  {
+    "path": "messages/ActionsBundle.properties",
+    "key": "action.Compare.LastVersion.text",
+    "issues": [
+      "mnemonic-_"
+    ]
+  },
+  {
+    "path": "messages/ActionsBundle.properties",
+    "key": "group.VcsGroups.text",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/ActionsBundle.properties",
+    "key": "action.FindNext.text",
+    "issues": [
+      "mnemonic-_"
+    ]
+  },
+  {
+    "path": "messages/ActionsBundle.properties",
+    "key": "action.FindPrevious.text",
+    "issues": [
+      "mnemonic-_"
+    ]
+  },
+  {
+    "path": "messages/ActionsBundle.properties",
+    "key": "group.ExpandToLevel.text",
+    "issues": [
+      "mnemonic-_"
+    ]
+  },
+  {
+    "path": "messages/ActionsBundle.properties",
+    "key": "group.ExpandAllToLevel.text",
+    "issues": [
+      "mnemonic-_"
+    ]
+  },
+  {
+    "path": "messages/ActionsBundle.properties",
+    "key": "action.ExpandRegionRecursively.text",
+    "issues": [
+      "mnemonic-_"
+    ]
+  },
+  {
+    "path": "messages/ActionsBundle.properties",
+    "key": "action.ExpandDocComments.text",
+    "issues": [
+      "mnemonic-_"
+    ]
+  },
+  {
+    "path": "messages/ActionsBundle.properties",
+    "key": "action.CollapseDocComments.text",
+    "issues": [
+      "mnemonic-_"
+    ]
+  },
+  {
+    "path": "messages/ActionsBundle.properties",
+    "key": "action.VcsShowNextChangeMarker.text",
+    "issues": [
+      "mnemonic-_"
+    ]
+  },
+  {
+    "path": "messages/ActionsBundle.properties",
+    "key": "action.VcsShowPrevChangeMarker.text",
+    "issues": [
+      "mnemonic-_"
+    ]
+  },
+  {
+    "path": "messages/ActionsBundle.properties",
+    "key": "action.MoveStatementDown.text",
+    "issues": [
+      "mnemonic-_"
+    ]
+  },
+  {
+    "path": "messages/ActionsBundle.properties",
+    "key": "action.MoveStatementUp.text",
+    "issues": [
+      "mnemonic-_"
+    ]
+  },
+  {
+    "path": "messages/ActionsBundle.properties",
+    "key": "action.MoveLineDown.text",
+    "issues": [
+      "mnemonic-_"
+    ]
+  },
+  {
+    "path": "messages/ActionsBundle.properties",
+    "key": "action.MoveLineUp.text",
+    "issues": [
+      "mnemonic-_"
+    ]
+  },
+  {
+    "path": "messages/ActionsBundle.properties",
+    "key": "action.MakeModule.text",
+    "issues": [
+      "mnemonic-_"
+    ]
+  },
+  {
+    "path": "messages/ActionsBundle.properties",
+    "key": "group.Runner.Layout.text",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/ActionsBundle.properties",
+    "key": "action.GenerateDTD.text",
+    "issues": [
+      "mnemonic-_"
+    ]
+  },
+  {
+    "path": "messages/ActionsBundle.properties",
+    "key": "action.OpenInBrowser.text",
+    "issues": [
+      "mnemonic-_"
+    ]
+  },
+  {
+    "path": "messages/ActionsBundle.properties",
+    "key": "group.NewXml.text",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/ActionsBundle.properties",
+    "key": "action.Resume.text",
+    "issues": [
+      "mnemonic-_"
+    ]
+  },
+  {
+    "path": "messages/ActionsBundle.properties",
+    "key": "action.ChangeToolWindowLayout.text",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/ActionsBundle.properties",
+    "key": "action.ChangeSplitOrientation.text",
+    "issues": [
+      "mnemonic-_"
+    ]
+  },
+  {
+    "path": "messages/ActionsBundle.properties",
+    "key": "action.CompareClipboardWithSelection.text",
+    "issues": [
+      "mnemonic-_"
+    ]
+  },
+  {
+    "path": "messages/ActionsBundle.properties",
+    "key": "action.CodeInspection.OnEditor.text",
+    "issues": [
+      "mnemonic-_"
+    ]
+  },
+  {
+    "path": "messages/ActionsBundle.properties",
+    "key": "action.ShowLog.text",
+    "issues": [
+      "mnemonic-_"
+    ]
+  },
+  {
+    "path": "messages/ActionsBundle.properties",
+    "key": "action.ShowLog.Explorer.text",
+    "issues": [
+      "mnemonic-_"
+    ]
+  },
+  {
+    "path": "messages/ActionsBundle.properties",
+    "key": "action.ShowLog.Finder.text",
+    "issues": [
+      "mnemonic-_"
+    ]
+  },
+  {
+    "path": "messages/ActionsBundle.properties",
+    "key": "action.ShowPlugins.text",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/ActionsBundle.properties",
     "key": "action.WelcomeScreen.Branches.text",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/ActionsBundle.properties",
+    "key": "group.Graph.NeighborhoodViewPopup.LayoutGroup.text",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/ActionsBundle.properties",
+    "key": "group.Graph.CommonLayoutGroup.text",
     "issues": [
       "unchanged"
     ]
@@ -11,6 +235,20 @@
     "key": "group.Internal.Editor.text",
     "issues": [
       "unchanged"
+    ]
+  },
+  {
+    "path": "messages/ActionsBundle.properties",
+    "key": "group.Internal.Java.text",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/AgreementsBundle.properties",
+    "key": "dataSharing.revoke.hint",
+    "issues": [
+      "mnemonic-&"
     ]
   },
   {
@@ -29,9 +267,93 @@
   },
   {
     "path": "messages/ApplicationBundle.properties",
+    "key": "checkbox.show.import.popup",
+    "issues": [
+      "mnemonic-&"
+    ]
+  },
+  {
+    "path": "messages/ApplicationBundle.properties",
+    "key": "settings.editor.font.none",
+    "issues": [
+      "tokens"
+    ]
+  },
+  {
+    "path": "messages/ApplicationBundle.properties",
+    "key": "group.advanced.settings.ide",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/ApplicationBundle.properties",
     "key": "group.advanced.settings.editor",
     "issues": [
       "unchanged"
+    ]
+  },
+  {
+    "path": "messages/ApplicationBundle.properties",
+    "key": "group.advanced.settings.terminal",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/BootstrapBundle.properties",
+    "key": "import.chooser.ok",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/CloudsBundle.properties",
+    "key": "ConsoleTab.title",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/CodeInsightBundle.properties",
+    "key": "process.scope.changed.files",
+    "issues": [
+      "mnemonic-&"
+    ]
+  },
+  {
+    "path": "messages/CodeInsightBundle.properties",
+    "key": "checkbox.apply.to.the.&topmost.expression",
+    "issues": [
+      "mnemonic-&"
+    ]
+  },
+  {
+    "path": "messages/CodeInsightBundle.properties",
+    "key": "unknown.node.text",
+    "issues": [
+      "tokens"
+    ]
+  },
+  {
+    "path": "messages/CodeInsightBundle.properties",
+    "key": "module.dependencies.scope.dialog.module.button",
+    "issues": [
+      "mnemonic-&"
+    ]
+  },
+  {
+    "path": "messages/CodeInsightBundle.properties",
+    "key": "module.dependencies.scope.dialog.project.button",
+    "issues": [
+      "mnemonic-&"
+    ]
+  },
+  {
+    "path": "messages/CodeInsightBundle.properties",
+    "key": "scope.option.analyze.injected.code",
+    "issues": [
+      "mnemonic-&"
     ]
   },
   {
@@ -49,6 +371,20 @@
     ]
   },
   {
+    "path": "messages/CodeInsightBundle.properties",
+    "key": "do.not.keep.line.breaks",
+    "issues": [
+      "mnemonic-&"
+    ]
+  },
+  {
+    "path": "messages/CodeInsightBundle.properties",
+    "key": "command.completion.tag",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
     "path": "messages/CodeStyleBundle.properties",
     "key": "arrangement.settings.text.entry.type.interface",
     "issues": [
@@ -56,8 +392,78 @@
     ]
   },
   {
+    "path": "messages/CodeStyleBundle.properties",
+    "key": "arrangement.settings.text.entry.type.xml.tag",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/CommonBundle.properties",
+    "key": "button.ok",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/CommonBundle.properties",
+    "key": "title.console",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/CommonFeedbackMessagesBundle.properties",
+    "key": "dialog.feedback.system.info.panel.app.version.build",
+    "issues": [
+      "newlines"
+    ]
+  },
+  {
+    "path": "messages/CoreBundle.properties",
+    "key": "plugin.loading.problem.side.host",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/CsatFeedbackMessagesBundle.properties",
+    "key": "dialog.title",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/DiagnosticBundle.properties",
+    "key": "error.dialog.disable.plugin.action.disableAndRestart",
+    "issues": [
+      "mnemonic-&"
+    ]
+  },
+  {
     "path": "messages/DiffBundle.properties",
     "key": "diff.content.editor.content.title",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/DiffBundle.properties",
+    "key": "merge.save.and.finish.button",
+    "issues": [
+      "mnemonic-&"
+    ]
+  },
+  {
+    "path": "messages/DvcsBundle.properties",
+    "key": "clone.repository.url.label",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/DvcsBundle.properties",
+    "key": "compare.branches.tab.name.log",
     "issues": [
       "unchanged"
     ]
@@ -71,7 +477,175 @@
   },
   {
     "path": "messages/EvaluationFeedbackMessagesBundle.properties",
+    "key": "evaluation.dialog.top.title",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/EvaluationFeedbackMessagesBundle.properties",
     "key": "evaluation.dialog.rating.block.label.1",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/ExecutionBundle.properties",
+    "key": "run.configuration.java.vm.parameters.name",
+    "issues": [
+      "mnemonic-&"
+    ]
+  },
+  {
+    "path": "messages/ExecutionBundle.properties",
+    "key": "run.configuration.allow.running.parallel.tag",
+    "issues": [
+      "mnemonic-&"
+    ]
+  },
+  {
+    "path": "messages/ExecutionBundle.properties",
+    "key": "action.presentation.RunnerContentUi.text",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/ExecutionBundle.properties",
+    "key": "use.module.classpath",
+    "issues": [
+      "mnemonic-&"
+    ]
+  },
+  {
+    "path": "messages/ExecutionBundle.properties",
+    "key": "group.java.options",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/ExecutionBundle.properties",
+    "key": "label.search.sources.using.module.classpath",
+    "issues": [
+      "mnemonic-&"
+    ]
+  },
+  {
+    "path": "messages/ExternalSystemBundle.properties",
+    "key": "external.system.java.home.env",
+    "issues": [
+      "mnemonic-_"
+    ]
+  },
+  {
+    "path": "messages/FeaturePromoBundle.properties",
+    "key": "promo.configurable.kubernetes",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/FeaturePromoBundle.properties",
+    "key": "promo.configurable.javascript",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/FeaturePromoBundle.properties",
+    "key": "promo.configurable.typescript",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/FileTypesBundle.properties",
+    "key": "filetype.edit.add.pattern.prompt",
+    "issues": [
+      "mnemonic-&"
+    ]
+  },
+  {
+    "path": "messages/GeneralFeedbackMessagesBundle.properties",
+    "key": "general.dialog.top.title",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/GitBundle.properties",
+    "key": "git4idea.vcs.name",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/GitBundle.properties",
+    "key": "git4idea.vcs.name.with.mnemonic",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/GitBundle.properties",
+    "key": "common.no.active.branch",
+    "issues": [
+      "tokens"
+    ]
+  },
+  {
+    "path": "messages/GitBundle.properties",
+    "key": "reset.type",
+    "issues": [
+      "mnemonic-&"
+    ]
+  },
+  {
+    "path": "messages/GitBundle.properties",
+    "key": "stash.keep.index",
+    "issues": [
+      "mnemonic-&"
+    ]
+  },
+  {
+    "path": "messages/GitBundle.properties",
+    "key": "tag.action.name",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/GitBundle.properties",
+    "key": "tag.commit.label",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/GitBundle.properties",
+    "key": "tag.title",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/GitBundle.properties",
+    "key": "exportable.Git.Application.Settings.presentable.name",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/GitBundle.properties",
+    "key": "group.Git.ContextMenu.text",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/GitBundle.properties",
+    "key": "group.Git.Menu.text",
     "issues": [
       "unchanged"
     ]
@@ -99,7 +673,56 @@
   },
   {
     "path": "messages/GitBundle.properties",
+    "key": "checkbox.run.git.hooks",
+    "issues": [
+      "mnemonic-&"
+    ]
+  },
+  {
+    "path": "messages/GitBundle.properties",
+    "key": "settings.git.option.group",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/GitBundle.properties",
+    "key": "settings.commit.group.title",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/GitBundle.properties",
+    "key": "git.status.bar.widget.text.unknown",
+    "issues": [
+      "tokens"
+    ]
+  },
+  {
+    "path": "messages/GitBundle.properties",
+    "key": "git.light.status.bar.display.name",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/GitBundle.properties",
     "key": "stage.content.local",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/GitBundle.properties",
+    "key": "action.Git.Commit.Stage.text",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/GitBundle.properties",
+    "key": "group.Git.Stage.Index.File.Menu.text",
     "issues": [
       "unchanged"
     ]
@@ -113,6 +736,13 @@
   },
   {
     "path": "messages/GitBundle.properties",
+    "key": "new.branch.dialog.set.tracking.branch.checkbox",
+    "issues": [
+      "mnemonic-&"
+    ]
+  },
+  {
+    "path": "messages/GitBundle.properties",
     "key": "git.log.diff.handler.local.version.content.title",
     "issues": [
       "unchanged"
@@ -121,6 +751,55 @@
   {
     "path": "messages/GitBundle.properties",
     "key": "git.log.refGroup.local",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/GitBundle.properties",
+    "key": "remotes.remote.column.url",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/GitBundle.properties",
+    "key": "remotes.define.remote.url",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/GitBundle.properties",
+    "key": "checkbox.set.config.property.globally",
+    "issues": [
+      "mnemonic-&"
+    ]
+  },
+  {
+    "path": "messages/GitBundle.properties",
+    "key": "search.everywhere.group.name",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/GitBundle.properties",
+    "key": "search.everywhere.items.tag",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/GitBundle.properties",
+    "key": "git.toolbar.widget.no.loaded.repo",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/GitFrontendBundle.properties",
+    "key": "MainToolbarQuickActions.Git.Commit.text",
     "issues": [
       "unchanged"
     ]
@@ -168,6 +847,34 @@
     ]
   },
   {
+    "path": "messages/GradleBundle.properties",
+    "key": "gradle.dsl.new.project.wizard.kotlin",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/GradleBundle.properties",
+    "key": "gradle.dsl.new.project.wizard.groovy",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/GroovyBundle.properties",
+    "key": "language.groovy",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/GroovyBundle.properties",
+    "key": "file.template.group.title.groovy",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
     "path": "messages/GroovyBundle.properties",
     "key": "groovy.term.interface",
     "issues": [
@@ -177,6 +884,62 @@
   {
     "path": "messages/GroovyBundle.properties",
     "key": "new.class.list.item.interface",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/GroovyBundle.properties",
+    "key": "debug.option",
+    "issues": [
+      "mnemonic-&"
+    ]
+  },
+  {
+    "path": "messages/GroovyBundle.properties",
+    "key": "groovy.debug.caption",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/GroovyBundle.properties",
+    "key": "intention.category.groovy",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/GroovyBundle.properties",
+    "key": "expression.type.unknown",
+    "issues": [
+      "tokens"
+    ]
+  },
+  {
+    "path": "messages/GroovyBundle.properties",
+    "key": "script.runner.display.name",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/GroovyBundle.properties",
+    "key": "postfix.template.provider.name",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/GroovyBundle.properties",
+    "key": "run.configuration.module.classpath.checkbox",
+    "issues": [
+      "mnemonic-&"
+    ]
+  },
+  {
+    "path": "messages/GroovyBundle.properties",
+    "key": "attribute.descriptor.groovydoc.tag",
     "issues": [
       "unchanged"
     ]
@@ -196,8 +959,113 @@
     ]
   },
   {
+    "path": "messages/GroovyBundle.properties",
+    "key": "attribute.descriptor.string",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/GroovyRefactoringBundle.properties",
+    "key": "all.invocations.and.remove.the.method",
+    "issues": [
+      "mnemonic-&"
+    ]
+  },
+  {
+    "path": "messages/GroovyRefactoringBundle.properties",
+    "key": "this.invocation.only.and.keep.the.method",
+    "issues": [
+      "mnemonic-&"
+    ]
+  },
+  {
+    "path": "messages/IdeBundle.properties",
+    "key": "task.browser.url",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/IdeBundle.properties",
+    "key": "button.ok",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/IdeBundle.properties",
+    "key": "button.restore.all",
+    "issues": [
+      "mnemonic-&"
+    ]
+  },
+  {
+    "path": "messages/IdeBundle.properties",
+    "key": "action.close.projects.in.current.window",
+    "issues": [
+      "mnemonic-_"
+    ]
+  },
+  {
+    "path": "messages/IdeBundle.properties",
+    "key": "action.close.all.editors.in.tab.group",
+    "issues": [
+      "mnemonic-_"
+    ]
+  },
+  {
+    "path": "messages/IdeBundle.properties",
+    "key": "action.close.all.unmodified.editors.in.tab.group",
+    "issues": [
+      "mnemonic-_"
+    ]
+  },
+  {
+    "path": "messages/IdeBundle.properties",
+    "key": "title.plugins",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/IdeBundle.properties",
+    "key": "default.icons.none.text",
+    "issues": [
+      "tokens"
+    ]
+  },
+  {
+    "path": "messages/IdeBundle.properties",
+    "key": "checkbox.copy.javadoc",
+    "issues": [
+      "mnemonic-&"
+    ]
+  },
+  {
+    "path": "messages/IdeBundle.properties",
+    "key": "checkbox.insert.at.override",
+    "issues": [
+      "mnemonic-&"
+    ]
+  },
+  {
     "path": "messages/IdeBundle.properties",
     "key": "add.local.scope.action.text",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/IdeBundle.properties",
+    "key": "whats.new.timeout.action",
+    "issues": [
+      "mnemonic-_"
+    ]
+  },
+  {
+    "path": "messages/IdeBundle.properties",
+    "key": "label.text.antialiasing.scope.ide",
     "issues": [
       "unchanged"
     ]
@@ -218,7 +1086,63 @@
   },
   {
     "path": "messages/IdeBundle.properties",
+    "key": "searcheverywhere.ide.search.tab.name",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/IdeBundle.properties",
     "key": "undo.command.local.name",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/IdeBundle.properties",
+    "key": "configurable.TerminalOptionsConfigurable.display.name",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/IdeBundle.properties",
+    "key": "configurable.Console.display.name",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/IdeBundle.properties",
+    "key": "notifications.configurable.column.log",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/IdeBundle.properties",
+    "key": "settings.file.colors.enable.file.colors",
+    "issues": [
+      "mnemonic-&"
+    ]
+  },
+  {
+    "path": "messages/IdeBundle.properties",
+    "key": "settings.file.colors.use.in.editor.tabs",
+    "issues": [
+      "mnemonic-&"
+    ]
+  },
+  {
+    "path": "messages/IdeBundle.properties",
+    "key": "settings.file.colors.use.in.project.view",
+    "issues": [
+      "mnemonic-&"
+    ]
+  },
+  {
+    "path": "messages/IdeBundle.properties",
+    "key": "plugins.configurable.filter.tag",
     "issues": [
       "unchanged"
     ]
@@ -239,6 +1163,27 @@
   },
   {
     "path": "messages/IdeBundle.properties",
+    "key": "plugin.permission.button.allow.always",
+    "issues": [
+      "mnemonic-&"
+    ]
+  },
+  {
+    "path": "messages/IdeBundle.properties",
+    "key": "desktop.entry.for.all.cb",
+    "issues": [
+      "mnemonic-&"
+    ]
+  },
+  {
+    "path": "messages/IdeBundle.properties",
+    "key": "welcome.screen.plugins.title",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/IdeBundle.properties",
     "key": "icon.nodes.interface.tooltip",
     "issues": [
       "unchanged"
@@ -247,6 +1192,20 @@
   {
     "path": "messages/IdeBundle.properties",
     "key": "tab.title.editor.only",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/IdeBundle.properties",
+    "key": "scheme.ide",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/IdeBundle.properties",
+    "key": "start.browser.panel.url.label",
     "issues": [
       "unchanged"
     ]
@@ -266,10 +1225,52 @@
     ]
   },
   {
+    "path": "messages/IdeCoreBundle.properties",
+    "key": "node.default",
+    "issues": [
+      "tokens"
+    ]
+  },
+  {
+    "path": "messages/IdeDeprecatedMessagesBundle.properties",
+    "key": "filetype.description.xml",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
     "path": "messages/IdeDeprecatedMessagesBundle.properties",
     "key": "java.terms.interface",
     "issues": [
       "unchanged"
+    ]
+  },
+  {
+    "path": "messages/IdeDeprecatedMessagesBundle.properties",
+    "key": "intention.create.test.dialog.java",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/IdeDeprecatedMessagesBundle.properties",
+    "key": "livetemplate.description.st",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/IdeDeprecatedMessagesBundle.properties",
+    "key": "default.package.presentable.name",
+    "issues": [
+      "tokens"
+    ]
+  },
+  {
+    "path": "messages/InspectionGadgetsBundle.properties",
+    "key": "logger.name.option",
+    "issues": [
+      "mnemonic-&"
     ]
   },
   {
@@ -280,8 +1281,239 @@
     ]
   },
   {
+    "path": "messages/InspectionGadgetsBundle.properties",
+    "key": "method.only.used.from.inner.class.ignore.option",
+    "issues": [
+      "mnemonic-&"
+    ]
+  },
+  {
+    "path": "messages/InspectionGadgetsBundle.properties",
+    "key": "ignore.guard.clauses.option",
+    "issues": [
+      "mnemonic-&"
+    ]
+  },
+  {
+    "path": "messages/InspectionGadgetsBundle.properties",
+    "key": "ignore.for.equals.methods.option",
+    "issues": [
+      "mnemonic-&"
+    ]
+  },
+  {
+    "path": "messages/InspectionGadgetsBundle.properties",
+    "key": "ignore.single.field.static.imports.option",
+    "issues": [
+      "mnemonic-&"
+    ]
+  },
+  {
+    "path": "messages/InspectionGadgetsBundle.properties",
+    "key": "ignore.single.method.static.imports.option",
+    "issues": [
+      "mnemonic-&"
+    ]
+  },
+  {
+    "path": "messages/InspectionGadgetsBundle.properties",
+    "key": "ignore.methods.with.boolean.return.type.option",
+    "issues": [
+      "mnemonic-&"
+    ]
+  },
+  {
+    "path": "messages/InspectionGadgetsBundle.properties",
+    "key": "ignore.boolean.methods.in.an.interface.option",
+    "issues": [
+      "mnemonic-&"
+    ]
+  },
+  {
+    "path": "messages/InspectionGadgetsBundle.properties",
+    "key": "ignore.methods.overriding.super.method",
+    "issues": [
+      "mnemonic-&"
+    ]
+  },
+  {
+    "path": "messages/InspectionGadgetsBundle.properties",
+    "key": "ignore.exceptions.declared.on.library.override.option",
+    "issues": [
+      "mnemonic-&"
+    ]
+  },
+  {
+    "path": "messages/InspectionGadgetsBundle.properties",
+    "key": "overly.broad.throws.clause.ignore.thrown.option",
+    "issues": [
+      "mnemonic-&"
+    ]
+  },
+  {
+    "path": "messages/InspectionGadgetsBundle.properties",
+    "key": "implicit.default.charset.usage.fix.family.name",
+    "issues": [
+      "mnemonic-_"
+    ]
+  },
+  {
+    "path": "messages/InspectionGadgetsBundle.properties",
+    "key": "implicit.default.charset.usage.implicit.tostring.family.name",
+    "issues": [
+      "mnemonic-_"
+    ]
+  },
+  {
+    "path": "messages/InspectionGadgetsBundle.properties",
+    "key": "collections.field.access.replaceable.by.method.call.fix.family.name",
+    "issues": [
+      "mnemonic-_"
+    ]
+  },
+  {
+    "path": "messages/InspectionsBundle.properties",
+    "key": "inspection.reference.default.package",
+    "issues": [
+      "tokens"
+    ]
+  },
+  {
+    "path": "messages/InspectionsBundle.properties",
+    "key": "group.names.xml",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/InspectionsBundle.properties",
+    "key": "xml.goto.group",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/JavaAnalysisBundle.properties",
+    "key": "inspection.reference.default.package",
+    "issues": [
+      "tokens"
+    ]
+  },
+  {
+    "path": "messages/JavaAnalysisBundle.properties",
+    "key": "deprecated.class.usage.group.xml",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/JavaBundle.properties",
+    "key": "default.package.presentable.name",
+    "issues": [
+      "tokens"
+    ]
+  },
+  {
+    "path": "messages/JavaBundle.properties",
+    "key": "dialog.edit.template.checkbox.use.static.import",
+    "issues": [
+      "mnemonic-&"
+    ]
+  },
+  {
+    "path": "messages/JavaBundle.properties",
+    "key": "export.to.html.generate.hyperlinks.checkbox",
+    "issues": [
+      "mnemonic-&"
+    ]
+  },
+  {
+    "path": "messages/JavaBundle.properties",
+    "key": "external.annotations.external.option",
+    "issues": [
+      "mnemonic-&"
+    ]
+  },
+  {
+    "path": "messages/JavaBundle.properties",
+    "key": "external.annotations.in.code.option",
+    "issues": [
+      "mnemonic-&"
+    ]
+  },
+  {
+    "path": "messages/JavaBundle.properties",
+    "key": "find.options.include.accessors.checkbox",
+    "issues": [
+      "mnemonic-&"
+    ]
+  },
+  {
+    "path": "messages/JavaBundle.properties",
+    "key": "generate.equals.hashcode.non.null.fields.chooser.title",
+    "issues": [
+      "mnemonic-&"
+    ]
+  },
+  {
+    "path": "messages/JavaBundle.properties",
+    "key": "generate.equals.hashcode.use.getters",
+    "issues": [
+      "mnemonic-&"
+    ]
+  },
+  {
+    "path": "messages/JavaBundle.properties",
+    "key": "insert.override.annotation",
+    "issues": [
+      "mnemonic-&"
+    ]
+  },
+  {
     "path": "messages/JavaBundle.properties",
     "key": "inspection.unused.symbol.check.classes",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/JavaBundle.properties",
+    "key": "intention.create.test.dialog.java",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/JavaBundle.properties",
+    "key": "intention.create.test.dialog.show.inherited",
+    "issues": [
+      "mnemonic-&"
+    ]
+  },
+  {
+    "path": "messages/JavaBundle.properties",
+    "key": "javadoc.generate.open.in.browser",
+    "issues": [
+      "mnemonic-&"
+    ]
+  },
+  {
+    "path": "messages/JavaBundle.properties",
+    "key": "jvm.logging.configurable.java.group.display.name",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/JavaBundle.properties",
+    "key": "options.java.display.name",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/JavaBundle.properties",
+    "key": "settings.completion.ml.java.display.name",
     "issues": [
       "unchanged"
     ]
@@ -294,8 +1526,183 @@
     ]
   },
   {
+    "path": "messages/JavaBundle.properties",
+    "key": "use.external.annotations",
+    "issues": [
+      "mnemonic-&"
+    ]
+  },
+  {
+    "path": "messages/JavaBundle.properties",
+    "key": "livetemplate.description.st",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/JavaBundle.properties",
+    "key": "generate.getter.setter.generate.all.annotations",
+    "issues": [
+      "mnemonic-&"
+    ]
+  },
+  {
+    "path": "messages/JavaBundle.properties",
+    "key": "postfix.template.provider.name",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/JavaBundle.properties",
+    "key": "advanced.settings.group.java",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/JavaCompilationErrorBundle.properties",
+    "key": "underscore.identifier.lambda",
+    "issues": [
+      "mnemonic-_"
+    ]
+  },
+  {
+    "path": "messages/JavaCompilerBundle.properties",
+    "key": "action.make.selected.modules.text",
+    "issues": [
+      "mnemonic-_"
+    ]
+  },
+  {
+    "path": "messages/JavaCompilerBundle.properties",
+    "key": "action.make.single.module.text",
+    "issues": [
+      "mnemonic-_"
+    ]
+  },
+  {
+    "path": "messages/JavaCompilerBundle.properties",
+    "key": "action.make.few.modules.text",
+    "issues": [
+      "mnemonic-_"
+    ]
+  },
+  {
+    "path": "messages/JavaCompilerBundle.properties",
+    "key": "label.unknown.value",
+    "issues": [
+      "tokens"
+    ]
+  },
+  {
+    "path": "messages/JavaCompilerBundle.properties",
+    "key": "label.host",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/JavaDebuggerBundle.properties",
+    "key": "label.array.renderer.configurable.max.count1",
+    "issues": [
+      "mnemonic-&"
+    ]
+  },
+  {
+    "path": "messages/JavaDebuggerBundle.properties",
+    "key": "label.base.renderer.configurable.alternate.view",
+    "issues": [
+      "mnemonic-&"
+    ]
+  },
+  {
+    "path": "messages/JavaDebuggerBundle.properties",
+    "key": "label.base.renderer.configurable.enable.toString",
+    "issues": [
+      "mnemonic-&"
+    ]
+  },
+  {
+    "path": "messages/JavaDebuggerBundle.properties",
+    "key": "label.debugger.general.configurable.step.filters.list.header",
+    "issues": [
+      "mnemonic-&"
+    ]
+  },
+  {
+    "path": "messages/JavaDebuggerBundle.properties",
+    "key": "label.threads.view.configurable.show.line.number",
+    "issues": [
+      "mnemonic-&"
+    ]
+  },
+  {
+    "path": "messages/JavaDebuggerBundle.properties",
+    "key": "label.threads.view.configurable.show.stack.frames.for.synthetic.methods",
+    "issues": [
+      "mnemonic-&"
+    ]
+  },
+  {
+    "path": "messages/JavaDebuggerBundle.properties",
+    "key": "label.threads.view.configurable.show.thread.groups",
+    "issues": [
+      "mnemonic-&"
+    ]
+  },
+  {
+    "path": "messages/JavaDebuggerBundle.properties",
+    "key": "default.package.name",
+    "issues": [
+      "tokens"
+    ]
+  },
+  {
+    "path": "messages/JavaDebuggerBundle.properties",
+    "key": "label.unknown.value",
+    "issues": [
+      "tokens"
+    ]
+  },
+  {
+    "path": "messages/JavaDebuggerBundle.properties",
+    "key": "debugger.attach.group.name.java",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/JavaErrorBundle.properties",
+    "key": "underscore.identifier.warn",
+    "issues": [
+      "mnemonic-_"
+    ]
+  },
+  {
+    "path": "messages/JavaOptionBundle.properties",
+    "key": "options.java.display.name",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/JavaPsiBundle.properties",
+    "key": "context.type.string",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
     "path": "messages/JavaPsiBundle.properties",
     "key": "element.interface",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/JavaPsiBundle.properties",
+    "key": "filetype.java.description",
     "issues": [
       "unchanged"
     ]
@@ -315,8 +1722,344 @@
     ]
   },
   {
+    "path": "messages/JavaPsiBundle.properties",
+    "key": "task.background.title.maven",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/JavaRefactoringBundle.properties",
+    "key": "add.object.as.a.parameter.to.constructors.with.name",
+    "issues": [
+      "mnemonic-&"
+    ]
+  },
+  {
+    "path": "messages/JavaRefactoringBundle.properties",
+    "key": "add.parameters.for.fields",
+    "issues": [
+      "mnemonic-&"
+    ]
+  },
+  {
+    "path": "messages/JavaRefactoringBundle.properties",
+    "key": "add.parameters.for.fields.to.constructors",
+    "issues": [
+      "mnemonic-&"
+    ]
+  },
+  {
+    "path": "messages/JavaRefactoringBundle.properties",
+    "key": "all.invocations.keep.the.method",
+    "issues": [
+      "mnemonic-&"
+    ]
+  },
+  {
+    "path": "messages/JavaRefactoringBundle.properties",
+    "key": "all.references.and.remove.the.field",
+    "issues": [
+      "mnemonic-&"
+    ]
+  },
+  {
+    "path": "messages/JavaRefactoringBundle.properties",
+    "key": "all.invocations.and.remove.the.method",
+    "issues": [
+      "mnemonic-&"
+    ]
+  },
+  {
+    "path": "messages/JavaRefactoringBundle.properties",
+    "key": "this.invocation.only.and.keep.the.method",
+    "issues": [
+      "mnemonic-&"
+    ]
+  },
+  {
+    "path": "messages/JavaRefactoringBundle.properties",
+    "key": "all.references.keep.field",
+    "issues": [
+      "mnemonic-&"
+    ]
+  },
+  {
+    "path": "messages/JavaRefactoringBundle.properties",
+    "key": "anonymousToInner.make.class.static.checkbox.text",
+    "issues": [
+      "mnemonic-&"
+    ]
+  },
+  {
+    "path": "messages/JavaRefactoringBundle.properties",
+    "key": "extract.chained.constructor.checkbox",
+    "issues": [
+      "mnemonic-&"
+    ]
+  },
+  {
+    "path": "messages/JavaRefactoringBundle.properties",
+    "key": "extract.method.object.create.anonymous.class",
+    "issues": [
+      "mnemonic-&"
+    ]
+  },
+  {
+    "path": "messages/JavaRefactoringBundle.properties",
+    "key": "generate.getter.for.delegated.component",
+    "issues": [
+      "mnemonic-&"
+    ]
+  },
+  {
+    "path": "messages/JavaRefactoringBundle.properties",
+    "key": "introduce.constant.enum.cb",
+    "issues": [
+      "mnemonic-&"
+    ]
+  },
+  {
+    "path": "messages/JavaRefactoringBundle.properties",
+    "key": "move.enum.constant.cb",
+    "issues": [
+      "mnemonic-&"
+    ]
+  },
+  {
+    "path": "messages/JavaRefactoringBundle.properties",
+    "key": "move.inner.class.to.upper.level",
+    "issues": [
+      "mnemonic-&"
+    ]
+  },
+  {
+    "path": "messages/JavaRefactoringBundle.properties",
+    "key": "ok.button",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/JavaRefactoringBundle.properties",
+    "key": "replace.fields.used.in.expressions.with.their.getters",
+    "issues": [
+      "mnemonic-&"
+    ]
+  },
+  {
+    "path": "messages/JavaRefactoringBundle.properties",
+    "key": "this.reference.only.and.keep.super.class",
+    "issues": [
+      "mnemonic-&"
+    ]
+  },
+  {
+    "path": "messages/JavaRefactoringBundle.properties",
+    "key": "this.reference.only.and.keep.the.class",
+    "issues": [
+      "mnemonic-&"
+    ]
+  },
+  {
+    "path": "messages/JavaRefactoringBundle.properties",
+    "key": "this.reference.only.and.keep.the.field",
+    "issues": [
+      "mnemonic-&"
+    ]
+  },
+  {
+    "path": "messages/JavaRefactoringBundle.properties",
+    "key": "use.variable.initializer.to.initialize.parameter",
+    "issues": [
+      "mnemonic-&"
+    ]
+  },
+  {
+    "path": "messages/JavaStartersBundle.properties",
+    "key": "message.only.latin.characters.digits.spaces.and.some.other.symbols.are.allowed.here",
+    "issues": [
+      "mnemonic-_"
+    ]
+  },
+  {
+    "path": "messages/JavaStartersBundle.properties",
+    "key": "message.only.latin.characters.digits.and.some.other.symbols.are.allowed.here",
+    "issues": [
+      "mnemonic-_"
+    ]
+  },
+  {
+    "path": "messages/JavaStartersBundle.properties",
+    "key": "message.only.lowercase.latin.characters.digits.and.some.other.symbols.are.allowed.here",
+    "issues": [
+      "mnemonic-_"
+    ]
+  },
+  {
+    "path": "messages/JavaStartersBundle.properties",
+    "key": "message.allowed.symbols.for.check.artifact.simple.format",
+    "issues": [
+      "mnemonic-_"
+    ]
+  },
+  {
+    "path": "messages/JavaStartersBundle.properties",
+    "key": "message.allows.first.symbol.for.check.artifact.simple.format",
+    "issues": [
+      "mnemonic-_"
+    ]
+  },
+  {
+    "path": "messages/JavaStartersBundle.properties",
+    "key": "title.project.java.version.label",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/JavaUiBundle.properties",
+    "key": "project.new.wizard.from.existent.sources.title",
+    "issues": [
+      "mnemonic-&"
+    ]
+  },
+  {
+    "path": "messages/JavaUiBundle.properties",
+    "key": "jdk.combo.box.none.item",
+    "issues": [
+      "tokens"
+    ]
+  },
+  {
+    "path": "messages/JavaUiBundle.properties",
+    "key": "label.text.specify.artifact.name",
+    "issues": [
+      "mnemonic-&"
+    ]
+  },
+  {
+    "path": "messages/JavaUiBundle.properties",
+    "key": "create.default.library.type.action.name",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
     "path": "messages/JavaUiBundle.properties",
     "key": "library.classes.node",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/JavaUiBundle.properties",
+    "key": "project.new.wizard.import.title",
+    "issues": [
+      "mnemonic-&"
+    ]
+  },
+  {
+    "path": "messages/JavaUiBundle.properties",
+    "key": "unnamed.title",
+    "issues": [
+      "tokens"
+    ]
+  },
+  {
+    "path": "messages/JavaUiBundle.properties",
+    "key": "checkbox.create.project.from.template",
+    "issues": [
+      "mnemonic-&"
+    ]
+  },
+  {
+    "path": "messages/JavaUiBundle.properties",
+    "key": "label.copy.downloaded.files.to",
+    "issues": [
+      "mnemonic-&"
+    ]
+  },
+  {
+    "path": "messages/JavaUiBundle.properties",
+    "key": "label.maven",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/JavaUiBundle.properties",
+    "key": "radio.button.set.up.library.later",
+    "issues": [
+      "mnemonic-&"
+    ]
+  },
+  {
+    "path": "messages/JavaUiBundle.properties",
+    "key": "label.select.artifact.type",
+    "issues": [
+      "mnemonic-&"
+    ]
+  },
+  {
+    "path": "messages/JavaUiBundle.properties",
+    "key": "action.PromoEndpoints.text",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/JavaUiBundle.properties",
+    "key": "action.PromoKubernetes.text",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/KeyMapBundle.properties",
+    "key": "plugins.group.title",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/KeyMapBundle.properties",
+    "key": "enable.mnemonic.in.menu.check.box",
+    "issues": [
+      "mnemonic-&"
+    ]
+  },
+  {
+    "path": "messages/KotlinBundle.properties",
+    "key": "advanced.settings.kotlin",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/KotlinBundle.properties",
+    "key": "group.names.kotlin",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/KotlinBundle.properties",
+    "key": "group.names.maven",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/KotlinBundle.properties",
+    "key": "intention.create.test.dialog.kotlin",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/KotlinBundle.properties",
+    "key": "code.insight.workspace.settings.title",
     "issues": [
       "unchanged"
     ]
@@ -337,9 +2080,65 @@
   },
   {
     "path": "messages/KotlinBundle.properties",
+    "key": "editor.title.kotlin",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/KotlinBundle.properties",
+    "key": "button.text.move.nested.class.0.to.upper.level",
+    "issues": [
+      "mnemonic-&"
+    ]
+  },
+  {
+    "path": "messages/KotlinBundle.properties",
+    "key": "checkbox.text.search.references",
+    "issues": [
+      "mnemonic-&"
+    ]
+  },
+  {
+    "path": "messages/KotlinBundle.properties",
     "key": "text.interface",
     "issues": [
       "unchanged"
+    ]
+  },
+  {
+    "path": "messages/KotlinBundle.properties",
+    "key": "remove.unused.underscore.declaration",
+    "issues": [
+      "mnemonic-_"
+    ]
+  },
+  {
+    "path": "messages/KotlinBundle.properties",
+    "key": "add.underscore.as.context.parameter.name",
+    "issues": [
+      "mnemonic-_"
+    ]
+  },
+  {
+    "path": "messages/KotlinBundle.properties",
+    "key": "replace.with.parameter.name",
+    "issues": [
+      "mnemonic-_"
+    ]
+  },
+  {
+    "path": "messages/KotlinBundle.properties",
+    "key": "replace.with.explicit.type",
+    "issues": [
+      "mnemonic-_"
+    ]
+  },
+  {
+    "path": "messages/KotlinBundle.properties",
+    "key": "replace.with.underscore",
+    "issues": [
+      "mnemonic-_"
     ]
   },
   {
@@ -358,7 +2157,77 @@
   },
   {
     "path": "messages/KotlinBundle.properties",
+    "key": "group.KotlinInternalGroup.text",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/KotlinBundle.properties",
+    "key": "group.KotlinToolsGroup.text",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/KotlinBundle.properties",
+    "key": "codestyle.name.kotlin",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/KotlinBundle.properties",
     "key": "find.usages.interface",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/KotlinBundle.properties",
+    "key": "usage.provider.text.unnamed",
+    "issues": [
+      "tokens"
+    ]
+  },
+  {
+    "path": "messages/KotlinDebuggerFeedbackSurveyBundle.properties",
+    "key": "kotlin.debugger.feedback.dialog.top.title",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/LangBundle.properties",
+    "key": "label.export.plugin.url",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/LangBundle.properties",
+    "key": "PerFileConfigurableBase.null.text",
+    "issues": [
+      "tokens"
+    ]
+  },
+  {
+    "path": "messages/LangBundle.properties",
+    "key": "action.set.system.default.encoding.text",
+    "issues": [
+      "tokens"
+    ]
+  },
+  {
+    "path": "messages/LangBundle.properties",
+    "key": "dialog.message.choose.ide.runtime.no.file.part",
+    "issues": [
+      "tokens"
+    ]
+  },
+  {
+    "path": "messages/LangBundle.properties",
+    "key": "configurable.ConsoleConfigurable.display.name",
     "issues": [
       "unchanged"
     ]
@@ -371,8 +2240,162 @@
     ]
   },
   {
+    "path": "messages/LocalizationFeedbackMessagesBundle.properties",
+    "key": "dialog.top.title",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/LocalizationFeedbackMessagesBundle.properties",
+    "key": "dialog.feedback.system.info.panel.app.version.build",
+    "issues": [
+      "newlines"
+    ]
+  },
+  {
+    "path": "messages/MavenConfigurableBundle.properties",
+    "key": "group.advanced.settings.maven",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/MavenConfigurableBundle.properties",
+    "key": "maven.settings.environment.show.advanced.settings",
+    "issues": [
+      "mnemonic-&"
+    ]
+  },
+  {
+    "path": "messages/MavenConfigurableBundle.properties",
+    "key": "maven.settings.importing.use.output.directories",
+    "issues": [
+      "mnemonic-&"
+    ]
+  },
+  {
+    "path": "messages/MavenConfigurableBundle.properties",
+    "key": "maven.settings.importing.keep.folders.on.reimport",
+    "issues": [
+      "mnemonic-&"
+    ]
+  },
+  {
+    "path": "messages/MavenConfigurableBundle.properties",
+    "key": "maven.settings.archetype.create.from.archetype",
+    "issues": [
+      "mnemonic-&"
+    ]
+  },
+  {
+    "path": "messages/MavenConfigurableBundle.properties",
+    "key": "maven.run.configuration.general.options.group",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/MavenConfigurableBundle.properties",
+    "key": "maven.run.configuration.runner.options.group",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/MavenDomBundle.properties",
+    "key": "inspection.group",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/MavenProjectBundle.properties",
+    "key": "maven.name",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/MavenProjectBundle.properties",
+    "key": "view.node.plugins",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/MavenProjectBundle.properties",
+    "key": "configurable.MavenSettings.display.name",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/MavenProjectBundle.properties",
+    "key": "group.Maven.GlobalProjectMenu.text",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/MavenProjectBundle.properties",
+    "key": "group.Maven.Internal.text",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/MavenProjectBundle.properties",
+    "key": "maven.parent.label.none",
+    "issues": [
+      "tokens"
+    ]
+  },
+  {
+    "path": "messages/MavenProjectBundle.properties",
+    "key": "notification.group.maven",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/MavenRunnerBundle.properties",
+    "key": "maven.run.configuration.name",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/MavenTasksBundle.properties",
+    "key": "maven.tasks.action.group.name",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
     "path": "messages/MavenWizardBundle.properties",
     "key": "maven.new.project.wizard.archetype.catalog.table.type.local",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/MicroservicesBundle.properties",
+    "key": "http.code.description.200",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/NewUsersOnboardingBundle.properties",
+    "key": "settings.popup.step.header",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/OptionsBundle.properties",
+    "key": "options.custom.attribute.descriptor.string",
     "issues": [
       "unchanged"
     ]
@@ -392,10 +2415,164 @@
     ]
   },
   {
+    "path": "messages/OptionsBundle.properties",
+    "key": "exportable.XmlSettings.presentable.name",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/PlatformInternalBundle.properties",
+    "key": "action.HidpiInfo.text",
+    "issues": [
+      "mnemonic-&"
+    ]
+  },
+  {
+    "path": "messages/PlatformInternalBundle.properties",
+    "key": "properties.component.type.string",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/PluginPageFeedbackMessagesBundle.properties",
+    "key": "dialog.top.title",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/ProjectBundle.properties",
+    "key": "sdk",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/ProjectBundle.properties",
+    "key": "sdk.java.name",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/ProjectBundle.properties",
+    "key": "module.paths.add.content.action",
+    "issues": [
+      "mnemonic-_"
+    ]
+  },
+  {
+    "path": "messages/ProjectBundle.properties",
+    "key": "unknown.sdk.with.no.name",
+    "issues": [
+      "tokens"
+    ]
+  },
+  {
+    "path": "messages/RefactoringBundle.properties",
+    "key": "moveInstanceMethod.select.an.instance.parameter",
+    "issues": [
+      "mnemonic-&"
+    ]
+  },
+  {
+    "path": "messages/RefactoringBundle.properties",
+    "key": "extract.to.directory",
+    "issues": [
+      "mnemonic-&"
+    ]
+  },
+  {
     "path": "messages/RefactoringBundle.properties",
     "key": "extractSuperInterface.interface",
     "issues": [
       "unchanged"
+    ]
+  },
+  {
+    "path": "messages/RefactoringBundle.properties",
+    "key": "add.object.as.a.parameter.with.name",
+    "issues": [
+      "mnemonic-&"
+    ]
+  },
+  {
+    "path": "messages/RefactoringBundle.properties",
+    "key": "all.references.and.remove.the.local",
+    "issues": [
+      "mnemonic-&"
+    ]
+  },
+  {
+    "path": "messages/RefactoringBundle.properties",
+    "key": "this.reference.only.and.keep.the.variable",
+    "issues": [
+      "mnemonic-&"
+    ]
+  },
+  {
+    "path": "messages/RefactoringBundle.properties",
+    "key": "all.invocations.and.remove.the.method",
+    "issues": [
+      "mnemonic-&"
+    ]
+  },
+  {
+    "path": "messages/RefactoringBundle.properties",
+    "key": "this.invocation.only.and.keep.the.method",
+    "issues": [
+      "mnemonic-&"
+    ]
+  },
+  {
+    "path": "messages/RefactoringBundle.properties",
+    "key": "move.classes.move.to.another.source.folder",
+    "issues": [
+      "mnemonic-&"
+    ]
+  },
+  {
+    "path": "messages/RefactoringBundle.properties",
+    "key": "change.signature.use.selected.value",
+    "issues": [
+      "mnemonic-&"
+    ]
+  },
+  {
+    "path": "messages/RefactoringBundle.properties",
+    "key": "search.for.references",
+    "issues": [
+      "mnemonic-&"
+    ]
+  },
+  {
+    "path": "messages/RefactoringBundle.properties",
+    "key": "search.for.references.dumb.mode",
+    "issues": [
+      "mnemonic-&"
+    ]
+  },
+  {
+    "path": "messages/RefactoringBundle.properties",
+    "key": "search.for.references.light.mode",
+    "issues": [
+      "mnemonic-&"
+    ]
+  },
+  {
+    "path": "messages/RefactoringBundle.properties",
+    "key": "checkbox.introduce.parameter.object.keep.method.as.delegate",
+    "issues": [
+      "mnemonic-&"
+    ]
+  },
+  {
+    "path": "messages/SSRBundle.properties",
+    "key": "use.static.import.checkbox",
+    "issues": [
+      "mnemonic-&"
     ]
   },
   {
@@ -406,8 +2583,239 @@
     ]
   },
   {
+    "path": "messages/SettingsSyncBundle.properties",
+    "key": "settings.category.plugins.name",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/SettingsSyncBundle.properties",
+    "key": "ui.toolwindow.change.category.plugins",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/TaskApiBundle.properties",
+    "key": "use.http.authentication",
+    "issues": [
+      "mnemonic-&"
+    ]
+  },
+  {
+    "path": "messages/TaskApiBundle.properties",
+    "key": "use.personal.access.token",
+    "issues": [
+      "mnemonic-&"
+    ]
+  },
+  {
+    "path": "messages/TaskBundle.properties",
+    "key": "settings.always.display.task.combo.in.toolbar",
+    "issues": [
+      "mnemonic-&"
+    ]
+  },
+  {
+    "path": "messages/TaskBundle.properties",
+    "key": "checkbox.restore.workspace.on.branch.switching",
+    "issues": [
+      "mnemonic-&"
+    ]
+  },
+  {
+    "path": "messages/TaskBundle.properties",
+    "key": "checkbox.show.notification.with.ability.to.restore.previous.workspace",
+    "issues": [
+      "mnemonic-&"
+    ]
+  },
+  {
+    "path": "messages/TaskBundle.properties",
+    "key": "action.open.in.browser.text",
+    "issues": [
+      "mnemonic-_"
+    ]
+  },
+  {
+    "path": "messages/TaskBundle.properties",
+    "key": "action.show.description.text",
+    "issues": [
+      "mnemonic-_"
+    ]
+  },
+  {
+    "path": "messages/ToolsBundle.properties",
+    "key": "tools.list.item.none",
+    "issues": [
+      "tokens"
+    ]
+  },
+  {
+    "path": "messages/UIBundle.properties",
+    "key": "replace.prompt.all.in.this.file.button",
+    "issues": [
+      "mnemonic-&"
+    ]
+  },
+  {
+    "path": "messages/UIBundle.properties",
+    "key": "kotlin.dsl.validation.name.leading.symbols",
+    "issues": [
+      "mnemonic-_"
+    ]
+  },
+  {
+    "path": "messages/UIBundle.properties",
+    "key": "kotlin.dsl.validation.name.allowed.symbols",
+    "issues": [
+      "mnemonic-_"
+    ]
+  },
+  {
+    "path": "messages/VcsBundle.properties",
+    "key": "toolwindow.stripe.Commit",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/VcsBundle.properties",
+    "key": "none.vcs.presentation",
+    "issues": [
+      "tokens"
+    ]
+  },
+  {
     "path": "messages/VcsBundle.properties",
     "key": "diff.title.local",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/VcsBundle.properties",
+    "key": "settings.changelists.create.automatically.checkbox",
+    "issues": [
+      "mnemonic-&"
+    ]
+  },
+  {
+    "path": "messages/VcsBundle.properties",
+    "key": "settings.partial.changelists.enable.checkbox",
+    "issues": [
+      "mnemonic-&"
+    ]
+  },
+  {
+    "path": "messages/VcsBundle.properties",
+    "key": "settings.show.conflict.resolve.dialog.checkbox",
+    "issues": [
+      "mnemonic-&"
+    ]
+  },
+  {
+    "path": "messages/VcsBundle.properties",
+    "key": "vcs.console.toolwindow.display.name",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/VcsBundle.properties",
+    "key": "commit.dialog.configurable",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/VcsBundle.properties",
+    "key": "commit.editor.diff.preview.empty.title",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/VcsBundle.properties",
+    "key": "committed.changes.filter.none",
+    "issues": [
+      "tokens"
+    ]
+  },
+  {
+    "path": "messages/VcsBundle.properties",
+    "key": "waiting.changelists.update.for.show.commit.dialog.message",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/VcsBundle.properties",
+    "key": "radio.restore.workspace.on.branch.switching",
+    "issues": [
+      "mnemonic-&"
+    ]
+  },
+  {
+    "path": "messages/VcsBundle.properties",
+    "key": "checkbox.select.current.file.only",
+    "issues": [
+      "mnemonic-&"
+    ]
+  },
+  {
+    "path": "messages/VcsBundle.properties",
+    "key": "vcs.common.labels.url",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/VcsBundle.properties",
+    "key": "changes.none",
+    "issues": [
+      "tokens"
+    ]
+  },
+  {
+    "path": "messages/VcsBundle.properties",
+    "key": "commit.progress.title",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/VcsBundle.properties",
+    "key": "tab.title.commit",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/VcsLogBundle.properties",
+    "key": "group.Vcs.Log.LayoutConfiguration.separator.text",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/VcsLogBundle.properties",
+    "key": "group.Log.KeymapGroup.text",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/VcsLogBundle.properties",
+    "key": "vcs.log.tab.name",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/VcsLogBundle.properties",
+    "key": "vcs.log.settings.group.title",
     "issues": [
       "unchanged"
     ]
@@ -421,7 +2829,42 @@
   },
   {
     "path": "messages/XDebuggerBundle.properties",
+    "key": "xdebugger.docker.attach.button.name",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/XDebuggerBundle.properties",
+    "key": "suspend.policy.panel.makeDefault",
+    "issues": [
+      "mnemonic-&"
+    ]
+  },
+  {
+    "path": "messages/XDebuggerBundle.properties",
+    "key": "xbreakpoints.log.message.label",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/XDebuggerBundle.properties",
+    "key": "xbreakpoint.master.breakpoint.none",
+    "issues": [
+      "tokens"
+    ]
+  },
+  {
+    "path": "messages/XDebuggerBundle.properties",
     "key": "debugger.session.tab.threads.title",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/XDebuggerBundle.properties",
+    "key": "debugger.session.tab.console.content.name",
     "issues": [
       "unchanged"
     ]
@@ -435,6 +2878,20 @@
   },
   {
     "path": "messages/XDebuggerBundle.properties",
+    "key": "setting.sort.alphabetically.label",
+    "issues": [
+      "mnemonic-&"
+    ]
+  },
+  {
+    "path": "messages/XDebuggerBundle.properties",
+    "key": "settings.show.window.label",
+    "issues": [
+      "mnemonic-&"
+    ]
+  },
+  {
+    "path": "messages/XDebuggerBundle.properties",
     "key": "data.views.configurable.panel.title",
     "issues": [
       "unchanged"
@@ -442,7 +2899,28 @@
   },
   {
     "path": "messages/XDebuggerBundle.properties",
+    "key": "label.host",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/XDebuggerBundle.properties",
     "key": "debug.threads.and.frames.threads.tree.layout.option",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/XDebuggerBundle.properties",
+    "key": "xdebugger.visualized.text.name.xml",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/XDebuggerBundle.properties",
+    "key": "xdebugger.visualized.text.name.json",
     "issues": [
       "unchanged"
     ]
