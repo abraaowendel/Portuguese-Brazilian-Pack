@@ -89,6 +89,72 @@ def main():
         ("Share ", "Compartilhar "), ("Publish ", "Publicar "),
         ("Ensure ", "Garantir "), ("Specify ", "Especificar "),
         ("Configure ", "Configurar "),
+        ("Error ", "Erro "), ("New ", "Novo "),
+        ("File ", "Arquivo "), ("Files ", "Arquivos "),
+        ("Changes ", "Alterações "),
+        ("Unable to ", "Não foi possível "),
+        ("Are you ", "Você está "), ("Do you ", "Você "),
+        ("Move ", "Mover "), ("Current ", "Atual "),
+        ("Recent ", "Recente "), ("Path ", "Caminho "),
+        ("Could not ", "Não foi possível "),
+        ("Unable ", "Não foi possível "),
+        ("Failed ", "Falha "),
+        ("Your project ", "Seu projeto "), ("Your ", "Seu "),
+        ("Before ", "Antes "), ("After ", "Depois "),
+        ("Available ", "Disponível "), ("Remote ", "Remoto "),
+        ("Selected ", "Selecionado "), ("Existing ", "Existente "),
+        ("Project ", "Projeto "), ("Plugin ", "Plugin "),
+        ("Setting ", "Configuração "), ("Settings ", "Configurações "),
+        ("Option ", "Opção "), ("Options ", "Opções "),
+        ("Action ", "Ação "), ("Actions ", "Ações "),
+        ("Operation ", "Operação "), ("Operations ", "Operações "),
+        ("Directory ", "Diretório "), ("Directories ", "Diretórios "),
+        ("Folder ", "Pasta "), ("Folders ", "Pastas "),
+        ("Module ", "Módulo "), ("Repository ", "Repositório "),
+        ("Repositories ", "Repositórios "), ("Branch ", "Branch "),
+        ("Branches ", "Branches "), ("Class ", "Classe "),
+        ("Method ", "Método "), ("Function ", "Função "),
+        ("Variable ", "Variável "), ("Parameter ", "Parâmetro "),
+        ("Property ", "Propriedade "), ("Properties ", "Propriedades "),
+        ("Language ", "Idioma "), ("Theme ", "Tema "),
+        ("Color ", "Cor "), ("Font ", "Fonte "),
+        ("Tool ", "Ferramenta "), ("Window ", "Janela "),
+        ("Windows ", "Janelas "), ("Tab ", "Aba "), ("Tabs ", "Abas "),
+        ("Message ", "Mensagem "), ("Messages ", "Mensagens "),
+        ("Text ", "Texto "), ("Code ", "Código "), ("Codes ", "Códigos "),
+        ("Editor ", "Editor "), ("Editors ", "Editores "),
+        ("Inspection ", "Inspeção "), ("Inspections ", "Inspeções "),
+        ("Warning ", "Aviso "), ("Warnings ", "Avisos "),
+        ("Information ", "Informação "), ("Informations ", "Informações "),
+        ("Notification ", "Notificação "), ("Notifications ", "Notificações "),
+        ("Source ", "Código-fonte "), ("Sources ", "Códigos-fonte "),
+        ("Target ", "Destino "), ("Targets ", "Destinos "),
+        ("Server ", "Servidor "), ("Servers ", "Servidores "),
+        ("Client ", "Cliente "), ("Clients ", "Clientes "),
+        ("Connection ", "Conexão "), ("Connections ", "Conexões "),
+        ("Database ", "Banco de dados "), ("Databases ", "Bancos de dados "),
+        ("Query ", "Consulta "), ("Queries ", "Consultas "),
+        ("Template ", "Modelo "), ("Templates ", "Modelos "),
+        ("An error occurred", "Ocorreu um erro"),
+        ("An error ", "Um erro "),
+        ("Could not find ", "Não foi possível localizar "),
+        ("Could not load ", "Não foi possível carregar "),
+        ("Could not save ", "Não foi possível salvar "),
+        ("Cannot find ", "Não foi possível localizar "),
+        ("Cannot load ", "Não foi possível carregar "),
+        ("Failed to load ", "Falha ao carregar "),
+        ("Failed to save ", "Falha ao salvar "),
+        ("Failed to start ", "Falha ao iniciar "),
+        ("No such ", "Não existe "), ("No file ", "Nenhum arquivo "),
+        ("No project ", "Nenhum projeto "),
+        ("Are you sure ", "Tem certeza de que "),
+        ("Do you want ", "Você deseja "),
+        ("Would you like ", "Você gostaria de "),
+        ("Please enter ", "Digite "), ("Please select ", "Selecione "),
+        ("Please choose ", "Escolha "), ("Try again ", "Tente novamente "),
+        ("Try to ", "Tente "),
+        ("Unable to find ", "Não foi possível localizar "),
+        ("Unable to load ", "Não foi possível carregar "),
     ]
     existing = set()
     previous_generated = []
@@ -107,10 +173,10 @@ def main():
         for key, source in descriptor["variants"][0]["values"].items():
             if key in ledger.get(bundle, {}) or public.get((bundle, key)) != {source}:
                 continue
-            if not source or "\n" in source or "<html" in source.lower() or "%" in source:
+            if not source or "\n" in source or "<html" in source.lower():
                 continue
             for prefix, translated in prefixes:
-                if source.startswith(prefix) and len(source) <= 100:
+                if source.startswith(prefix) and len(source) <= 160:
                     target = translated + source[len(prefix):]
                     if target.casefold() != source.casefold() and source.casefold() not in existing:
                         generated.append((source, target))

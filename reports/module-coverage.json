@@ -5,7 +5,7 @@
   },
   "Groovy": {
     "original": 1435,
-    "translated": 691
+    "translated": 764
   },
   "JPA": {
     "original": 328,
@@ -21,11 +21,11 @@
   },
   "Kotlin": {
     "original": 4083,
-    "translated": 1594
+    "translated": 1711
   },
   "Platform": {
     "original": 18624,
-    "translated": 9241
+    "translated": 10203
   },
   "Spring": {
     "original": 664,
@@ -97,7 +97,7 @@
   },
   "dev": {
     "original": 198,
-    "translated": 13
+    "translated": 14
   },
   "dfa-analysis-plugin": {
     "original": 317,
@@ -129,11 +129,11 @@
   },
   "gradle-java-plugin": {
     "original": 5,
-    "translated": 2
+    "translated": 4
   },
   "gradle-plugin": {
     "original": 483,
-    "translated": 209
+    "translated": 232
   },
   "grazie": {
     "original": 158,
@@ -161,7 +161,7 @@
   },
   "java": {
     "original": 11141,
-    "translated": 4222
+    "translated": 4788
   },
   "java-byteCodeViewer": {
     "original": 9,
@@ -293,7 +293,7 @@
   },
   "maven-plugin": {
     "original": 820,
-    "translated": 405
+    "translated": 433
   },
   "mcpserver-plugin": {
     "original": 231,
@@ -337,7 +337,7 @@
   },
   "platform-execution-serviceView-plugin": {
     "original": 21,
-    "translated": 14
+    "translated": 15
   },
   "platform-images": {
     "original": 84,
@@ -349,7 +349,7 @@
   },
   "platform-problemView-plugin": {
     "original": 20,
-    "translated": 11
+    "translated": 12
   },
   "platform-ssh-plugin": {
     "original": 216,
@@ -357,7 +357,7 @@
   },
   "platform-structuralSearch-plugin": {
     "original": 293,
-    "translated": 76
+    "translated": 90
   },
   "platform-structureView-plugin": {
     "original": 16,
@@ -365,11 +365,11 @@
   },
   "platform-tasks-plugin": {
     "original": 264,
-    "translated": 109
+    "translated": 118
   },
   "platform-testRunner-plugin": {
     "original": 96,
-    "translated": 32
+    "translated": 36
   },
   "platform-todo-plugin": {
     "original": 4,
@@ -377,7 +377,7 @@
   },
   "platform-vcs-plugin": {
     "original": 317,
-    "translated": 170
+    "translated": 184
   },
   "postcss-plugin": {
     "original": 39,
@@ -525,7 +525,7 @@
   },
   "vcs-git": {
     "original": 1912,
-    "translated": 860
+    "translated": 971
   },
   "vcs-git-commit-modal": {
     "original": 2,

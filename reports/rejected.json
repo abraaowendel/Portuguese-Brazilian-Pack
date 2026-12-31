@@ -36,6 +36,13 @@
   },
   {
     "path": "messages/ActionsBundle.properties",
+    "key": "action.ShowFilePath.popup",
+    "issues": [
+      "mnemonic-_"
+    ]
+  },
+  {
+    "path": "messages/ActionsBundle.properties",
     "key": "group.ExpandToLevel.text",
     "issues": [
       "mnemonic-_"
@@ -72,13 +79,6 @@
   {
     "path": "messages/ActionsBundle.properties",
     "key": "action.VcsShowNextChangeMarker.text",
-    "issues": [
-      "mnemonic-_"
-    ]
-  },
-  {
-    "path": "messages/ActionsBundle.properties",
-    "key": "action.VcsShowPrevChangeMarker.text",
     "issues": [
       "mnemonic-_"
     ]
@@ -149,6 +149,13 @@
   {
     "path": "messages/ActionsBundle.properties",
     "key": "action.Resume.text",
+    "issues": [
+      "mnemonic-_"
+    ]
+  },
+  {
+    "path": "messages/ActionsBundle.properties",
+    "key": "group.LayoutsGroup.text",
     "issues": [
       "mnemonic-_"
     ]
@@ -399,6 +406,13 @@
     ]
   },
   {
+    "path": "messages/CodeStyleBundle.properties",
+    "key": "excluded.files.glob.patterns.hint",
+    "issues": [
+      "mnemonic-_"
+    ]
+  },
+  {
     "path": "messages/CommonBundle.properties",
     "key": "button.ok",
     "issues": [
@@ -522,6 +536,13 @@
     "key": "group.java.options",
     "issues": [
       "unchanged"
+    ]
+  },
+  {
+    "path": "messages/ExecutionBundle.properties",
+    "key": "label.path.to.jar",
+    "issues": [
+      "mnemonic-&"
     ]
   },
   {
@@ -904,9 +925,23 @@
   },
   {
     "path": "messages/GroovyBundle.properties",
+    "key": "dynamic.method.property.type",
+    "issues": [
+      "mnemonic-&"
+    ]
+  },
+  {
+    "path": "messages/GroovyBundle.properties",
     "key": "intention.category.groovy",
     "issues": [
       "unchanged"
+    ]
+  },
+  {
+    "path": "messages/GroovyBundle.properties",
+    "key": "settings.compiler.path.to.configscript",
+    "issues": [
+      "mnemonic-&"
     ]
   },
   {
@@ -1033,6 +1068,13 @@
     "key": "default.icons.none.text",
     "issues": [
       "tokens"
+    ]
+  },
+  {
+    "path": "messages/IdeBundle.properties",
+    "key": "label.project.files.location",
+    "issues": [
+      "mnemonic-&"
     ]
   },
   {
@@ -1199,6 +1241,13 @@
   {
     "path": "messages/IdeBundle.properties",
     "key": "scheme.ide",
+    "issues": [
+      "unchanged"
+    ]
+  },
+  {
+    "path": "messages/IdeBundle.properties",
+    "key": "search.everywhere.command.plugins",
     "issues": [
       "unchanged"
     ]
@@ -1541,7 +1590,21 @@
   },
   {
     "path": "messages/JavaBundle.properties",
+    "key": "edit.contract.dialog.hint",
+    "issues": [
+      "mnemonic-_"
+    ]
+  },
+  {
+    "path": "messages/JavaBundle.properties",
     "key": "generate.getter.setter.generate.all.annotations",
+    "issues": [
+      "mnemonic-&"
+    ]
+  },
+  {
+    "path": "messages/JavaBundle.properties",
+    "key": "edit.contract.dialog.checkbox.impure.method",
     "issues": [
       "mnemonic-&"
     ]
@@ -1586,6 +1649,13 @@
     "key": "action.make.few.modules.text",
     "issues": [
       "mnemonic-_"
+    ]
+  },
+  {
+    "path": "messages/JavaCompilerBundle.properties",
+    "key": "label.text.class.path",
+    "issues": [
+      "mnemonic-&"
     ]
   },
   {
@@ -1656,6 +1726,20 @@
     "key": "default.package.name",
     "issues": [
       "tokens"
+    ]
+  },
+  {
+    "path": "messages/JavaDebuggerBundle.properties",
+    "key": "label.method.breakpoint.properties.panel.method.entry",
+    "issues": [
+      "mnemonic-&"
+    ]
+  },
+  {
+    "path": "messages/JavaDebuggerBundle.properties",
+    "key": "label.method.breakpoint.properties.panel.method.exit",
+    "issues": [
+      "mnemonic-&"
     ]
   },
   {
@@ -1842,6 +1926,13 @@
   },
   {
     "path": "messages/JavaRefactoringBundle.properties",
+    "key": "parameter.of.type",
+    "issues": [
+      "mnemonic-&"
+    ]
+  },
+  {
+    "path": "messages/JavaRefactoringBundle.properties",
     "key": "replace.fields.used.in.expressions.with.their.getters",
     "issues": [
       "mnemonic-&"
@@ -1871,6 +1962,13 @@
   {
     "path": "messages/JavaRefactoringBundle.properties",
     "key": "use.variable.initializer.to.initialize.parameter",
+    "issues": [
+      "mnemonic-&"
+    ]
+  },
+  {
+    "path": "messages/JavaRefactoringBundle.properties",
+    "key": "variable.of.type",
     "issues": [
       "mnemonic-&"
     ]
@@ -2366,6 +2464,13 @@
     ]
   },
   {
+    "path": "messages/MavenRunnerBundle.properties",
+    "key": "maven.options.description.llr",
+    "issues": [
+      "mnemonic-_"
+    ]
+  },
+  {
     "path": "messages/MavenTasksBundle.properties",
     "key": "maven.tasks.action.group.name",
     "issues": [
@@ -2563,6 +2668,13 @@
   },
   {
     "path": "messages/RefactoringBundle.properties",
+    "key": "target.destination.folder",
+    "issues": [
+      "mnemonic-&"
+    ]
+  },
+  {
+    "path": "messages/RefactoringBundle.properties",
     "key": "checkbox.introduce.parameter.object.keep.method.as.delegate",
     "issues": [
       "mnemonic-&"
@@ -2612,6 +2724,13 @@
   },
   {
     "path": "messages/TaskBundle.properties",
+    "key": "settings.connection.timeout",
+    "issues": [
+      "mnemonic-&"
+    ]
+  },
+  {
+    "path": "messages/TaskBundle.properties",
     "key": "settings.always.display.task.combo.in.toolbar",
     "issues": [
       "mnemonic-&"
@@ -2655,6 +2774,13 @@
   {
     "path": "messages/UIBundle.properties",
     "key": "replace.prompt.all.in.this.file.button",
+    "issues": [
+      "mnemonic-&"
+    ]
+  },
+  {
+    "path": "messages/UIBundle.properties",
+    "key": "proxy.manual.port",
     "issues": [
       "mnemonic-&"
     ]
@@ -2853,6 +2979,13 @@
     "key": "xbreakpoint.master.breakpoint.none",
     "issues": [
       "tokens"
+    ]
+  },
+  {
+    "path": "messages/XDebuggerBundle.properties",
+    "key": "button.text.code.fragment.mode",
+    "issues": [
+      "mnemonic-&"
     ]
   },
   {
